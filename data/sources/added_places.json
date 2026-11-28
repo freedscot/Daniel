@@ -1895,5 +1895,45 @@
   "seasonal_notes": "",
   "my_notes": "Rated 4.9 (79 reviews). Close to Ein Kobi, Mount Kitron and the Mount Refaim loop.",
   "visited": false
+ },
+ {
+  "id": "pergo-tzur-hadassah",
+  "type": "restaurant",
+  "name_he": "פרגו צור הדסה",
+  "name_en": "Pergo (Dror 2, Tzur Hadassah)",
+  "lat": 31.7152,
+  "lng": 35.0989,
+  "coords_confidence": "approx (Tzur Hadassah – Dror centre not pinned)",
+  "area": "Jerusalem hills",
+  "kashrut_body": "Local rabbanut per Easy; 'Rabbi Machpud' per another directory",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Easy listing title: 'מסעדת פרגו - דרור 2, צור הדסה - רשת פיצה • כשר רבנות מקומית'. Another directory mentions Rabbi Machpud's supervision. A voucher-site list marks 'פרגו צור הדסה' as כשר למהדרין. Sources disagree – check the certificate.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": ""
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%A8%D7%92%D7%95%20%D7%93%D7%A8%D7%95%D7%A8%202%20%D7%A6%D7%95%D7%A8%20%D7%94%D7%93%D7%A1%D7%94",
+  "source_urls": [
+   "https://easy.co.il/page/10123838",
+   "https://k-map.co.il/rest/%D7%9E%D7%A1%D7%A2%D7%93%D7%AA-%D7%A4%D7%A8%D7%92%D7%95-%D7%A6%D7%95%D7%A8-%D7%94%D7%93%D7%A1%D7%94/"
+  ],
+  "last_checked": "2026-11-28",
+  "seasonal_notes": "",
+  "my_notes": "Pizza & Asian restaurant chain branch, at the Dror centre where Waffle Bar used to be.",
+  "visited": false
  }
 ]
