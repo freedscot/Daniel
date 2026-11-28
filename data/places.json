@@ -8359,10 +8359,10 @@
       "lng": 35.0989,
       "coords_confidence": "approx (Tzur Hadassah – Dror centre not pinned)",
       "area": "Jerusalem hills",
-      "kashrut_body": "Local rabbanut per Easy; 'Rabbi Machpud' per another directory",
-      "kashrut_level": "unconfirmed",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Easy listing title: 'מסעדת פרגו - דרור 2, צור הדסה - רשת פיצה • כשר רבנות מקומית'. Another directory mentions Rabbi Machpud's supervision. A voucher-site list marks 'פרגו צור הדסה' as כשר למהדרין. Sources disagree – check the certificate.",
+      "kashrut_body": "Mehadrin – Rabbanut Mehadrin or Badatz Beit Yosef (not sure which)",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "user_reported",
+      "kashrut_note": "Reported by the map's author (28 Nov 2026), from several visits: Mehadrin, either Badatz Beit Yosef or Rabbanut Mehadrin. Directories differ: Easy 'כשר רבנות מקומית'; another mentions Rabbi Machpud; a voucher list says 'כשר למהדרין'. Check the certificate on site.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
