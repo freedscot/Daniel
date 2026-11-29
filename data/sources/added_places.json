@@ -245,7 +245,7 @@
   "website": "https://drivecafe.co.il/",
   "phone": null,
   "visited": false,
-  "last_checked": "2026-11-27",
+  "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "A separate business from Mashav Food Trucks, ~200 m away.",
   "id": "drive-cafe-shoresh",
@@ -258,21 +258,21 @@
   "area": "Jerusalem hills / Mateh Yehuda",
   "kashrut_body": "רבנות מטה יהודה (Rabbanut Mateh Yehuda), meat and dairy trucks",
   "kashrut_level": "rabbanut_regular",
-  "kashrut_status": "owner_stated",
-  "kashrut_note": "Own site: 'כשרים (בהשגחת רבנות מטה יהודה, בשרי וחלבי)'. Mehadrin not stated. Certificate not seen.",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "The map's author saw the Rabbanut Mateh Yehuda certificate in person (Nov 2026). Own site: 'כשרים (בהשגחת רבנות מטה יהודה, בשרי וחלבי)'. Mehadrin isn't stated; a Google review (1 year ago) says the meat side isn't Mehadrin.",
   "dairy_meat": "both (coffee & taboon pizza dairy; hot dogs/asado meat)",
   "hours": {
    "by_day": {
-    "sun": "05:00-23:00",
-    "mon": "05:00-23:00",
-    "tue": "05:00-23:00",
-    "wed": "05:00-23:00",
-    "thu": "05:00-23:00",
-    "fri": "06:00-15:00",
-    "sat": null
+    "sun": "05:00-19:00",
+    "mon": "05:00-19:00",
+    "tue": "05:00-19:00",
+    "wed": "05:00-19:00",
+    "thu": "05:00-19:00",
+    "fri": "06:00-14:00",
+    "sat": "closed"
    },
    "status": "third_party",
-   "notes": "Hours from a search snippet of the site; the site's page didn't show them when read. Opens very early."
+   "notes": "Google Maps (29 Nov 2026). Opens very early."
   },
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%93%D7%A8%D7%99%D7%99%D7%91%20%D7%A7%D7%A4%D7%94%20%D7%9E%D7%97%D7%9C%D7%A3%20%D7%A9%D7%95%D7%A8%D7%A9",
   "source_urls": [
@@ -2055,6 +2055,84 @@
   "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
+  "visited": false
+ },
+ {
+  "id": "motzale-motza-illit",
+  "type": "cafe",
+  "name_he": "מוצא'לה",
+  "name_en": "Motzale (Motza Illit)",
+  "lat": 31.79389,
+  "lng": 35.16828,
+  "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+  "area": "Jerusalem hills",
+  "kashrut_body": "Rabbanut Mehadrin (Jerusalem Mehadrin Rabbanut per a review)",
+  "kashrut_level": "rabbanut_mehadrin",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "Seen in person by the map's author: Rabbanut Mehadrin. A Google review (1 year ago): 'kosher Mehadrin (Jerusalem Mehadrin Rabbinate)'. Certificate date not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "08:00-16:00",
+    "mon": "08:00-16:00",
+    "tue": "08:00-16:00",
+    "wed": "08:00-16:00",
+    "thu": "08:00-16:00",
+    "fri": "08:00-14:00",
+    "sat": "closed"
+   },
+   "status": "third_party",
+   "notes": "Google Maps (29 Nov 2026)."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=292048730997651473",
+  "source_urls": [
+   "https://maps.google.com/?cid=292048730997651473"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Rated 4.8 (327). Close to Nahal Halilim, Ein Mevasser and the Beit Zayit dam walk.",
+  "visited": false
+ },
+ {
+  "id": "harim-bakery-kiryat-anavim",
+  "type": "cafe",
+  "name_he": "הרים בייקרי קריית ענבים",
+  "name_en": "Harim Bakery (Kiryat Anavim)",
+  "lat": 31.81092,
+  "lng": 35.1231,
+  "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+  "area": "Jerusalem hills",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Six Google reviews call it kosher (e.g. 2 months ago: 'Kosher'); none names the certifying body. No certificate checked.",
+  "dairy_meat": "dairy (unconfirmed)",
+  "hours": {
+   "by_day": {
+    "sun": "08:00-16:00",
+    "mon": "08:00-16:00",
+    "tue": "08:00-16:00",
+    "wed": "08:00-16:00",
+    "thu": "08:00-16:00",
+    "fri": "08:00-13:30",
+    "sat": "closed"
+   },
+   "status": "third_party",
+   "notes": "Google Maps (29 Nov 2026). Busy on Fridays."
+  },
+  "instagram": null,
+  "website": "https://harimbakery.co.il",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=16031089187345444052",
+  "source_urls": [
+   "https://maps.google.com/?cid=16031089187345444052"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
   "visited": false
  }
 ]

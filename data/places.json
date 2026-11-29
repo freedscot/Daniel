@@ -81,46 +81,6 @@
       "visited": false
     },
     {
-      "id": "mashav-foodtrucks",
-      "type": "food_truck",
-      "name_he": "משב פוד טראקס",
-      "name_en": "Mashav Food Trucks (Shoresh interchange)",
-      "lat": 31.80149,
-      "lng": 35.07702,
-      "coords_confidence": "exact (CoffeeTrail pin)",
-      "area": "Jerusalem hills / Mateh Yehuda",
-      "kashrut_body": "Rabbanut Mateh Yehuda",
-      "kashrut_level": "unconfirmed",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Only social posts say 'בהשגחת רבנות מטה יהודה'; CoffeeTrail listing is not owner-verified and shows no kashrut. Level (Mehadrin or not) unknown.",
-      "dairy_meat": "both (coffee/pizza dairy; burger truck meat)",
-      "hours": {
-        "by_day": {
-          "sun": "08:00-22:00",
-          "mon": "08:00-22:00",
-          "tue": "08:00-22:00",
-          "wed": "08:00-22:00",
-          "thu": "08:00-22:00",
-          "fri": "08:00-16:00",
-          "sat": "Motzei Shabbat until 00:00 (2024 post)"
-        },
-        "status": "third_party",
-        "notes": "Per social posts; older listings say 08:00-16:00. Call 054-608-3698."
-      },
-      "seasonal_notes": "Some trucks are summer-only. Nov 2026: ChatGPT research says a listing flags it as possibly permanently closed – call before going.",
-      "instagram": null,
-      "website": "https://www.facebook.com/MashsavFoodTrucks",
-      "phone": "054-608-3698",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%91%20%D7%A4%D7%95%D7%93%20%D7%98%D7%A8%D7%90%D7%A7%D7%A1",
-      "source_urls": [
-        "https://coffeetrail.co.il/coffeecart/%D7%9E%D7%A9%D7%91-%D7%A4%D7%95%D7%93-%D7%98%D7%A8%D7%90%D7%A7%D7%A1/",
-        "https://www.tiktok.com/@travelee97/video/7383214147737111815"
-      ],
-      "last_checked": "2026-11-26",
-      "my_notes": "",
-      "visited": false
-    },
-    {
       "id": "meshek-segal",
       "type": "cart",
       "name_he": "משק סגל",
@@ -549,7 +509,7 @@
         "https://coffeetrail.co.il/coffeecart/galita-coffee-cart/"
       ],
       "last_checked": "2026-11-26",
-      "my_notes": "A chocolate factory with a chocolate shop and workshops, plus the coffee cart – a great stop with kids. Next to Ein Hemed and Sataf.",
+      "my_notes": "A chocolate factory with a chocolate shop and workshops, plus the coffee cart – a great stop with kids. Next to Ein Hemed and Sataf. Hours shown are the coffee cart's; Google lists the chocolate shop as Sun–Thu 10–15, Fri 10–14. The entrance sign says 'כשר למהדרין' without naming the issuer.",
       "visited": false
     },
     {
@@ -588,7 +548,7 @@
         "https://coffeetrail.co.il/coffeecart/mchtipatly212/"
       ],
       "last_checked": "2026-11-26",
-      "my_notes": "About 500 m from Ein Lavan — natural pairing.",
+      "my_notes": "About 500 m from Ein Lavan — natural pairing. A Google review (4 months ago) says 'מקום כשר למהדרין'.",
       "visited": false
     },
     {
@@ -6679,21 +6639,21 @@
       "area": "Jerusalem hills / Mateh Yehuda",
       "kashrut_body": "רבנות מטה יהודה (Rabbanut Mateh Yehuda), meat and dairy trucks",
       "kashrut_level": "rabbanut_regular",
-      "kashrut_status": "owner_stated",
-      "kashrut_note": "Own site: 'כשרים (בהשגחת רבנות מטה יהודה, בשרי וחלבי)'. Mehadrin not stated. Certificate not seen.",
+      "kashrut_status": "user_reported",
+      "kashrut_note": "The map's author saw the Rabbanut Mateh Yehuda certificate in person (Nov 2026). Own site: 'כשרים (בהשגחת רבנות מטה יהודה, בשרי וחלבי)'. Mehadrin isn't stated; a Google review (1 year ago) says the meat side isn't Mehadrin.",
       "dairy_meat": "both (coffee & taboon pizza dairy; hot dogs/asado meat)",
       "hours": {
         "by_day": {
-          "sun": "05:00-23:00",
-          "mon": "05:00-23:00",
-          "tue": "05:00-23:00",
-          "wed": "05:00-23:00",
-          "thu": "05:00-23:00",
-          "fri": "06:00-15:00",
-          "sat": null
+          "sun": "05:00-19:00",
+          "mon": "05:00-19:00",
+          "tue": "05:00-19:00",
+          "wed": "05:00-19:00",
+          "thu": "05:00-19:00",
+          "fri": "06:00-14:00",
+          "sat": "closed"
         },
         "status": "third_party",
-        "notes": "Hours from a search snippet of the site; the site's page didn't show them when read. Opens very early."
+        "notes": "Google Maps (29 Nov 2026). Opens very early."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/drive_cafe/",
@@ -6704,7 +6664,7 @@
         "https://drivecafe.co.il/",
         "https://drivecafe.co.il/foodtruck"
       ],
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-11-29",
       "my_notes": "A separate business from Mashav Food Trucks, ~200 m away.",
       "visited": false
     },
@@ -8511,6 +8471,84 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
+      "visited": false
+    },
+    {
+      "id": "motzale-motza-illit",
+      "type": "cafe",
+      "name_he": "מוצא'לה",
+      "name_en": "Motzale (Motza Illit)",
+      "lat": 31.79389,
+      "lng": 35.16828,
+      "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "Rabbanut Mehadrin (Jerusalem Mehadrin Rabbanut per a review)",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "user_reported",
+      "kashrut_note": "Seen in person by the map's author: Rabbanut Mehadrin. A Google review (1 year ago): 'kosher Mehadrin (Jerusalem Mehadrin Rabbinate)'. Certificate date not seen.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": "08:00-16:00",
+          "mon": "08:00-16:00",
+          "tue": "08:00-16:00",
+          "wed": "08:00-16:00",
+          "thu": "08:00-16:00",
+          "fri": "08:00-14:00",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps (29 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=292048730997651473",
+      "source_urls": [
+        "https://maps.google.com/?cid=292048730997651473"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Rated 4.8 (327). Close to Nahal Halilim, Ein Mevasser and the Beit Zayit dam walk.",
+      "visited": false
+    },
+    {
+      "id": "harim-bakery-kiryat-anavim",
+      "type": "cafe",
+      "name_he": "הרים בייקרי קריית ענבים",
+      "name_en": "Harim Bakery (Kiryat Anavim)",
+      "lat": 31.81092,
+      "lng": 35.1231,
+      "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Six Google reviews call it kosher (e.g. 2 months ago: 'Kosher'); none names the certifying body. No certificate checked.",
+      "dairy_meat": "dairy (unconfirmed)",
+      "hours": {
+        "by_day": {
+          "sun": "08:00-16:00",
+          "mon": "08:00-16:00",
+          "tue": "08:00-16:00",
+          "wed": "08:00-16:00",
+          "thu": "08:00-16:00",
+          "fri": "08:00-13:30",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps (29 Nov 2026). Busy on Fridays."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://harimbakery.co.il",
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=16031089187345444052",
+      "source_urls": [
+        "https://maps.google.com/?cid=16031089187345444052"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
       "visited": false
     }
   ]
