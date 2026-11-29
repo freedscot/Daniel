@@ -1947,10 +1947,10 @@
   "lng": 34.8973,
   "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
   "area": "Shfela / Nahal Sorek",
-  "kashrut_body": "not stated",
-  "kashrut_level": "unconfirmed",
-  "kashrut_status": "third_party",
-  "kashrut_note": "Google reviews: 'סגור בימי א ושבת כשרות מהדרין' (5 months ago), 'המקום כשר' (10 months), '(חלבי וכשר)' (9 months). No certificate among its 142 photos; the certifying body isn't named.",
+  "kashrut_body": "בד\"ץ בית יוסף (Badatz Beit Yosef)",
+  "kashrut_level": "badatz",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "Reported by the map's author from a visit some years ago: Badatz Beit Yosef. Recent Google reviews agree it's Mehadrin ('כשרות מהדרין', 5 months ago). No certificate among its Google photos – check that it's still current.",
   "dairy_meat": "dairy",
   "hours": {
    "by_day": {
@@ -2015,6 +2015,46 @@
   "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "Gilboa 2, Shilat junction area. Rated 4.3 (289).",
+  "visited": false
+ },
+ {
+  "id": "ikea-eshtaol",
+  "type": "restaurant",
+  "name_he": "איקאה אשתאול – מסעדה וקפה",
+  "name_en": "IKEA Eshtaol restaurant & café",
+  "lat": 31.77448,
+  "lng": 35.00093,
+  "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+  "area": "Beit Shemesh / Mateh Yehuda",
+  "kashrut_body": "Rabbanut Mehadrin (local rabbanut; exact body for this branch not confirmed)",
+  "kashrut_level": "rabbanut_mehadrin",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "Reported by the map's author: a good Mehadrin hechsher, the same as all IKEA branches in Israel. Press reports say IKEA's Israeli restaurants hold local-rabbanut Mehadrin certificates (e.g. Netanya). An older source says the kitchen is dairy until about 11:00, then meat and parve. Check the certificate on site.",
+  "dairy_meat": "both (dairy mornings, then meat – unconfirmed)",
+  "hours": {
+   "by_day": {
+    "sun": "09:30-19:00",
+    "mon": "09:30-19:00",
+    "tue": "09:30-19:00",
+    "wed": "09:30-19:00",
+    "thu": "09:30-20:00",
+    "fri": "08:30-14:30",
+    "sat": "closed"
+   },
+   "status": "third_party",
+   "notes": "Google Maps 'IKEA Cafe' listing (29 Nov 2026)."
+  },
+  "instagram": null,
+  "website": "https://www.ikea.com/il/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=3968603649815508200",
+  "source_urls": [
+   "https://maps.google.com/?cid=3968603649815508200",
+   "https://www.ynet.co.il/articles/mobile/0,7340,L-4939198,00.html"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
   "visited": false
  }
 ]
