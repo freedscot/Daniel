@@ -2066,10 +2066,10 @@
   "lng": 35.16828,
   "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
   "area": "Jerusalem hills",
-  "kashrut_body": "Rabbanut Mehadrin (Jerusalem Mehadrin Rabbanut per a review)",
+  "kashrut_body": "Rabbanut Mehadrin",
   "kashrut_level": "rabbanut_mehadrin",
   "kashrut_status": "user_reported",
-  "kashrut_note": "Seen in person by the map's author: Rabbanut Mehadrin. A Google review (1 year ago): 'kosher Mehadrin (Jerusalem Mehadrin Rabbinate)'. Certificate date not seen.",
+  "kashrut_note": "The map's author was there and saw it is Rabbanut Mehadrin (Nov 2026). A Google review says the Jerusalem Mehadrin Rabbanut. Certificate expiry date not recorded.",
   "dairy_meat": "unconfirmed",
   "hours": {
    "by_day": {
@@ -2105,10 +2105,10 @@
   "lng": 35.1231,
   "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
   "area": "Jerusalem hills",
-  "kashrut_body": "not stated",
-  "kashrut_level": "unconfirmed",
-  "kashrut_status": "third_party",
-  "kashrut_note": "Six Google reviews call it kosher (e.g. 2 months ago: 'Kosher'); none names the certifying body. No certificate checked.",
+  "kashrut_body": "Rabbanut (regular)",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "The map's author was there: regular Rabbanut (not Mehadrin) (Nov 2026). Certificate expiry date not recorded.",
   "dairy_meat": "dairy (unconfirmed)",
   "hours": {
    "by_day": {
