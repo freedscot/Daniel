@@ -86,6 +86,8 @@ def main():
     print_summary(found, calls)
 
 def save(found):
+    if not found:
+        return
     OUT.write_text(json.dumps(found, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 def print_summary(found, calls):
