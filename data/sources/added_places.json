@@ -1584,7 +1584,7 @@
   "website": "https://agrocafe.co.il/",
   "phone": "054-4941226",
   "visited": false,
-  "last_checked": "2026-11-28",
+  "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "Coffee roastery with tours, terrace seating. Near Park Britannia, Tel Azeka and Hurvat Midras.",
   "hours": {
@@ -1608,10 +1608,10 @@
   "lng": 34.9356,
   "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
   "area": "Emek HaEla",
-  "kashrut_body": "רבנות מקומית • בד\"צ בית יוסף (local rabbanut; Badatz Beit Yosef)",
+  "kashrut_body": "Rabbanut (regular)",
   "kashrut_level": "rabbanut_regular",
-  "kashrut_status": "third_party",
-  "kashrut_note": "Found by AI research (Gemini/ChatGPT). Quoted from an easy.co.il listing, which I couldn't open; AgroCafe's own site doesn't state kashrut. Check the certificate. A Google review calls it kosher; Google's AI says Rabbanut Mateh Yehuda, not Mehadrin (AI answers have proved unreliable).",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "Reported by the map's author, who saw it there in Nov 2026: regular Rabbanut. An Easy listing (via AI) said 'כשר רבנות מקומית • בד\"צ בית יוסף'.",
   "dairy_meat": "dairy",
   "google_maps_url": "https://maps.google.com/?cid=8307146636647425769",
   "source_urls": [
@@ -1829,7 +1829,7 @@
   "kashrut_body": "רבנות מטה יהודה (Rabbanut Mateh Yehuda)",
   "kashrut_level": "rabbanut_mehadrin",
   "kashrut_status": "third_party",
-  "kashrut_note": "Certificate photo posted by a Google Maps visitor (~2025), read via the Claude extension: 'הרבנות מטה יהודה – מחלקת הכשרות', 'תעודת הכשר למהדרין', 'כשר למהדרין · חלבי', for 'קפה ארץ'. Valid 21.09.2025 – 04.06.2026 (last digit unclear) – that certificate has EXPIRED; a current one hasn't been seen. A Google visitor update also says 'התעודת כשרות למהדרין מטה יהודה'. Check the certificate on site.",
+  "kashrut_note": "Certificate photo in a Google Maps visitor update (by 'Mike'), read via the Claude extension: 'הרבנות מטה יהודה – מחלקת הכשרות', 'תעודת הכשר למהדרין', כשר למהדרין · חלבי, owner חן שקד, cert no. 1255, signed הרב גד אטיאס. Valid ח' סיון – כ\"ח אלול התשפ\"ה (04.06–21.09.2025) – EXPIRED; no newer certificate seen. A visitor update also says 'התעודת כשרות למהדרין מטה יהודה'.",
   "dairy_meat": "dairy",
   "hours": {
    "by_day": {
@@ -1850,12 +1850,14 @@
   "google_maps_url": "https://maps.google.com/?cid=16233717212377703143",
   "source_urls": [
    "https://maps.google.com/?cid=16233717212377703143",
-   "https://coffeetrail.co.il/coffeecart/cafe-eretz/"
+   "https://coffeetrail.co.il/coffeecart/cafe-eretz/",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeRXVOS5tvQLlkfHPHQ5lO5Fvu1PpHEL9HT_7FvlREaWy1ZsW4phOWoFFl82wmjKuKDgMdKALCwDl97YfAPQ2Az9_aS4uz7V6kJWpObcJOXKxMTHTxOBWf6OD-6nUkIpyFId1EqjQFcAo8L=s2000"
   ],
-  "last_checked": "2026-11-28",
+  "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "Café / coffee truck in Moshav Agur; the 'Eretz Kedem' breakfast & events venue is in the same complex (a review there also says Mehadrin).",
-  "visited": false
+  "visited": false,
+  "kashrut_valid_until": "2025-09-21"
  },
  {
   "id": "lali-cafe-mevo-beitar",
@@ -1868,8 +1870,8 @@
   "area": "Jerusalem hills",
   "kashrut_body": "רבנות מטה יהודה (Rabbanut Mateh Yehuda)",
   "kashrut_level": "rabbanut_mehadrin",
-  "kashrut_status": "third_party",
-  "kashrut_note": "Google reviews: 'כשרות מהדרין מטה יהודה' (5 months ago), 'עגלת קפה מקסימה וכשרה' (3 months), 'כשר!' (1 month). Certificate not seen.",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "Confirmed in person by the map's author (Nov 2026): Mehadrin, Rabbanut Mateh Yehuda. Google reviews agree: 'כשרות מהדרין מטה יהודה' (5 months ago), 'עגלת קפה מקסימה וכשרה', 'כשר!'.",
   "dairy_meat": "unconfirmed",
   "hours": {
    "by_day": {
@@ -1891,7 +1893,7 @@
   "source_urls": [
    "https://maps.google.com/?cid=1219352204738451083"
   ],
-  "last_checked": "2026-11-28",
+  "last_checked": "2026-11-29",
   "seasonal_notes": "",
   "my_notes": "Rated 4.9 (79 reviews). Close to Ein Kobi, Mount Kitron and the Mount Refaim loop.",
   "visited": false
@@ -1934,6 +1936,85 @@
   "last_checked": "2026-11-28",
   "seasonal_notes": "",
   "my_notes": "Pizza & Asian restaurant chain branch, at the Dror centre where Waffle Bar used to be.",
+  "visited": false
+ },
+ {
+  "id": "cafe-sparrow-tal-shahar",
+  "type": "cafe",
+  "name_he": "קפה ספארו טל שחר",
+  "name_en": "Cafe Sparrow (Tal Shahar)",
+  "lat": 31.80482,
+  "lng": 34.8973,
+  "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+  "area": "Shfela / Nahal Sorek",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google reviews: 'סגור בימי א ושבת כשרות מהדרין' (5 months ago), 'המקום כשר' (10 months), '(חלבי וכשר)' (9 months). No certificate among its 142 photos; the certifying body isn't named.",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-14:30",
+    "mon": "08:30-14:30",
+    "tue": "08:30-14:30",
+    "wed": "08:30-14:30",
+    "thu": "08:30-14:30",
+    "fri": "closed",
+    "sat": "closed"
+   },
+   "status": "third_party",
+   "notes": "Google Maps (29 Nov 2026). One review says it's closed on Sundays."
+  },
+  "instagram": null,
+  "website": "https://cafesparro.wixsite.com/sparro",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=7234212902654722962",
+  "source_urls": [
+   "https://maps.google.com/?cid=7234212902654722962",
+   "https://tal-shahar.org.il/business/23/"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Café in Moshav Tal Shahar, rated 4.2 (996 reviews). Near Cyclamen Hill and Nahal Sorek.",
+  "visited": false
+ },
+ {
+  "id": "lalush-bakery-shilat",
+  "type": "cafe",
+  "name_he": "ללוש מאפייה וקונדיטוריה שילת",
+  "name_en": "Lalush bakery & patisserie (Shilat)",
+  "lat": 31.91585,
+  "lng": 35.02328,
+  "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
+  "area": "Modiin area",
+  "kashrut_body": "שארית ישראל (Badatz Sheerit Yisrael)",
+  "kashrut_level": "badatz",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google reviews: 'כשרות מהדרין שארית ישראל' (3 months ago), 'כשרות מהודרת' (3 months), 'כשרות מהודרת מאד' (1 year). No certificate in its 12 photos.",
+  "dairy_meat": "dairy (unconfirmed)",
+  "hours": {
+   "by_day": {
+    "sun": "07:00-20:00",
+    "mon": "07:00-20:00",
+    "tue": "07:00-20:00",
+    "wed": "07:00-20:00",
+    "thu": "07:00-20:00",
+    "fri": "07:00-15:00",
+    "sat": "closed"
+   },
+   "status": "third_party",
+   "notes": "Google Maps (29 Nov 2026)."
+  },
+  "instagram": null,
+  "website": "https://fb.me/LalushBakery",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=6404887269519548044",
+  "source_urls": [
+   "https://maps.google.com/?cid=6404887269519548044"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Gilboa 2, Shilat junction area. Rated 4.3 (289).",
   "visited": false
  }
 ]
