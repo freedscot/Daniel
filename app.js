@@ -165,6 +165,12 @@
   }
 
   // ---------- filtering ----------
+  // Loose matching so spelling variants still match: "gepetto" ~ "Geppetto", "ג׳פטו" ~ "ג'פטו", "cafe" ~ "café".
+  const FINALS = { "ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ" };
+  function fold(x) {
+    return String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "")
+      .replace(/[ךםןףץ]/g, c => FINALS[c]).replace(/[^a-z0-9\u05d0-\u05ea]/g, "").replace(/(.)\1+/g, "$1");
+  }
   function matches(p) {
     const f = S.f, food = isFood(p);
     if (f.types.length && !f.types.includes(p.type)) return false;
@@ -172,8 +178,8 @@
     if (f.visited === "hide" && visited(p)) return false;
     if (f.visited === "only" && !visited(p)) return false;
     if (S.q) {
-      const q = S.q.toLowerCase();
-      if (![p.name_en, p.name_he, p.area, p.kashrut_body].some(x => String(x || "").toLowerCase().includes(q))) return false;
+      const q = fold(S.q);
+      if (q && ![p.name_en, p.name_he, p.area, p.kashrut_body, p.id].some(x => fold(x).includes(q))) return false;
     }
     if (food) {
       if (f.levels.length && !f.levels.includes(p.kashrut_level)) return false;
