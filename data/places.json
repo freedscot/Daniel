@@ -39,7 +39,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "5 min drive from Beit Shemesh (own site).",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "mamo-tzur-hadassah",
@@ -78,7 +79,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "meshek-segal",
@@ -117,7 +119,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Nahal Sorek 82, Tal Shahar. Friday market day when open.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-la-maya",
@@ -157,7 +160,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "babustan-kfar-uria",
@@ -196,7 +200,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Warning: 'Farm Cafe' in the same Eretz Tova compound is a SEPARATE business, open on Shabbat only, with no hechsher listed.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "bar-nes",
@@ -235,7 +240,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "At the Nahal Katlav trailhead.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-yuda",
@@ -274,7 +280,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-rachel",
@@ -313,7 +320,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Horse farm, 7 min from Modiin.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "katerina",
@@ -352,7 +360,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "juha-har-gilo",
@@ -391,7 +400,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Evenings only, opposite the Har Gilo field school.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "ella-valley-coffee",
@@ -431,7 +441,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Full gluten-free menu, kept separate. Near Beit Guvrin. Note: one Google review (about a year old) says it is open on Shabbat – this conflicts with its Saturday-closed hours and may refer to another place; check the certificate.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-nachshon",
@@ -471,6 +482,7 @@
       "last_checked": "2026-11-29",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "kashrut_valid_until": "2026-09-10"
     },
     {
@@ -510,7 +522,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "A chocolate factory with a chocolate shop and workshops, plus the coffee cart – a great stop with kids. Next to Ein Hemed and Sataf. Hours shown are the coffee cart's; Google lists the chocolate shop as Sun–Thu 10–15, Fri 10–14. The entrance sign says 'כשר למהדרין' without naming the issuer.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "machtipatly-ora",
@@ -549,7 +562,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "About 500 m from Ein Lavan — natural pairing. A Google review (4 months ago) says 'מקום כשר למהדרין'.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "siftach-efrat",
@@ -588,7 +602,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "pastatria-har-herzl",
@@ -627,7 +642,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "At the Red Sculpture plaza. Closed Fridays.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "tanto-shilat",
@@ -667,6 +683,7 @@
       "last_checked": "2026-11-29",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "kashrut_valid_until": "2026-09-12"
     },
     {
@@ -706,7 +723,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-nelly",
@@ -745,7 +763,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Thursday and Friday only.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "ein-mata-ein-tanur",
@@ -785,6 +804,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Trailhead: KKL picnic area at Hurvat Hanut, Route 375 near km 11. Blue dirt road, then black trail.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 2,
       "difficulty": "moderate",
@@ -838,6 +858,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Drive in through British Park off Route 383. Pairs with Ella Valley Coffee and MAM'O.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -904,6 +925,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Into Jerusalem: Ein Kobe to Ein Lavan\" – 8.5 km, one-way, Moderate - Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -970,6 +992,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 8.0,
       "duration_hrs": 3.0,
       "difficulty": "Moderate - Strenuous",
@@ -1036,6 +1059,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Sataf – Choose Your Own Adventure Walk\" – 3-7 km, loop, Moderate- Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 3.5,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -1102,6 +1126,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Mostly a park — picnics and wading in the stream. Waze: 'גן לאומי עין חמד'.",
       "visited": false,
+      "inpa": true,
       "length_km": 1,
       "duration_hrs": 1.5,
       "difficulty": "easy",
@@ -1156,6 +1181,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Pairs with Machtipatly 212 in Ora.",
       "visited": false,
+      "inpa": false,
       "length_km": 1.0,
       "duration_hrs": 2.5,
       "difficulty": "Easy",
@@ -1220,7 +1246,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Field school parking lot. Waze: 'נפוליטנית בקיבוץ עגלת קפה'. Taboon pizza.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "baba-yaga-sde-boaz",
@@ -1259,7 +1286,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Evening meat option, not for Friday morning.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "himalaya-sde-boaz",
@@ -1298,7 +1326,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "geona-oz-vegaon",
@@ -1338,7 +1367,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Inside the Oz VeGaon reserve: playground, wading pool.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "yani-rosh-tzurim",
@@ -1377,7 +1407,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Next to the Ein Tzurim pools.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "lachmasha-tekoa",
@@ -1416,7 +1447,8 @@
       ],
       "last_checked": "2026-11-26",
       "my_notes": "Sourdough bakery and village cafe looking out over the desert.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "soreq-cave",
@@ -1456,6 +1488,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Cave visit, not a hike. ~10 min from Beit Shemesh.",
       "visited": false,
+      "inpa": true,
       "length_km": 0.5,
       "duration_hrs": 1,
       "difficulty": "easy (steps down to the cave)",
@@ -1510,6 +1543,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Pairs with Ella Valley Coffee (~10 min).",
       "visited": false,
+      "inpa": true,
       "length_km": 2.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -1574,6 +1608,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "KKL: 'Basic', 6 km, 3-5 hrs. Pairs with BaBustan (Fridays).",
       "visited": false,
+      "inpa": false,
       "length_km": 6,
       "duration_hrs": 4,
       "difficulty": "easy",
@@ -1628,6 +1663,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Turn left before the Rosh Tzurim gate, down to the chicken coops, then follow the signs.",
       "visited": false,
+      "inpa": false,
       "length_km": 0.2,
       "duration_hrs": 1,
       "difficulty": "easy",
@@ -1683,6 +1719,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Geona cafe is on site.",
       "visited": false,
+      "inpa": false,
       "length_km": 1.5,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -1747,6 +1784,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Givat HaDagan to Ein Biar, one-way. Starts right by Siftach (HaDagan 1).",
       "visited": false,
+      "inpa": false,
       "length_km": 3.5,
       "duration_hrs": 2.5,
       "difficulty": "moderate",
@@ -1801,6 +1839,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Through the Bat Ayin entrance, right at the roundabout, right again (hairpin). Park by the turn into the wadi; follow the green trail.",
       "visited": false,
+      "inpa": false,
       "length_km": 1.2,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -1865,6 +1904,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Toward Bat Ayin, right before the chicken coops, follow the blue trail. Distance is an estimate.",
       "visited": false,
+      "inpa": false,
       "length_km": 1,
       "duration_hrs": 1,
       "difficulty": "easy",
@@ -1918,6 +1958,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "In Bat Ayin take the first right; the road turns to dirt and you drive almost to the spring.",
       "visited": false,
+      "inpa": false,
       "length_km": 0.5,
       "duration_hrs": 1,
       "difficulty": "easy",
@@ -1971,6 +2012,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Starts at the Bar Bahar café lot.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -2036,6 +2078,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.8,
       "duration_hrs": 2.5,
       "difficulty": "Strenuous",
@@ -2101,6 +2144,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 0.8,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -2167,6 +2211,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Har Giora\" – 6.5-7.5 km, loop, Moderate-Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 5.3,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -2233,6 +2278,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Mount Eitan: The Summit and the Watering Hole\" – 6.5 km, loop, Moderate-Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 8.0,
       "duration_hrs": 1.5,
       "difficulty": "Moderate",
@@ -2298,6 +2344,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.5,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -2363,6 +2410,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 1.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate - Strenuous",
@@ -2428,6 +2476,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 4.7,
       "duration_hrs": 1.0,
       "difficulty": "Easy-Moderate",
@@ -2494,6 +2543,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Beyond Kobi Bridge\" – 3.8 km, loop, Easy.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 1.0,
       "difficulty": "Easy-Moderate",
@@ -2559,6 +2609,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.25,
       "duration_hrs": 2.5,
       "difficulty": "Moderate",
@@ -2627,6 +2678,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"The Springs Trail – Jerusalem (Shvil HaMaayanot)\" – 3 each way km, out-and-back, Easy-Moderate. Also on Hiking the Holyland: \"Jerusalem Springs Loop Trail\" – 3.75 km, loop, Moderate. Also on Hiking the Holyland: \"Through a Forested Mountain to Havat HaGitot\" – 7.8 km, loop, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 4.7,
       "duration_hrs": 3.0,
       "difficulty": "Moderate - Strenuous",
@@ -2692,6 +2744,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 8.5,
       "duration_hrs": 4.0,
       "difficulty": "Moderate",
@@ -2757,6 +2810,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 1.7,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -2822,6 +2876,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.5,
       "duration_hrs": 1.5,
       "difficulty": "Easy-Moderate",
@@ -2887,6 +2942,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 2.5,
       "difficulty": "Easy",
@@ -2952,6 +3008,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 3.0,
       "difficulty": "Moderate",
@@ -3017,6 +3074,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 50.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -3083,6 +3141,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Walk starts at a small lot in Ein Karem. Also on Hiking the Holyland: \"Cheater's Hike – Ein Karem to Beit Zayit\" – 3 each way km, out-and-back, Easy.",
       "visited": false,
+      "inpa": false,
       "length_km": 6.0,
       "duration_hrs": 3.0,
       "difficulty": "Moderate",
@@ -3148,6 +3207,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.6,
       "duration_hrs": 3.0,
       "difficulty": "Moderate",
@@ -3214,6 +3274,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Tel Kisalon – Wild Beauty\" – 3.1 km, loop, Easy-Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 4.0,
       "difficulty": "Strenuous",
@@ -3281,6 +3342,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Nahal Yitla – Neve Ilan Forest\" – 7.6 km, not stated, Strenuous. Also on Hiking the Holyland: \"Nahal Yitla – The Long Way Around\" – 13.8 km, loop, Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 1.5,
       "duration_hrs": 1.5,
       "difficulty": "Easy",
@@ -3346,6 +3408,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 11.2,
       "duration_hrs": 4.5,
       "difficulty": "Strenuous",
@@ -3412,6 +3475,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Nahal Halilim\" – 2 each way km, out-and-back, Easy.",
       "visited": false,
+      "inpa": false,
       "length_km": 6.5,
       "duration_hrs": 4.0,
       "difficulty": "Moderate",
@@ -3477,6 +3541,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 5.0,
       "duration_hrs": 2.5,
       "difficulty": "Easy-Moderate",
@@ -3542,6 +3607,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -3607,6 +3673,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": true,
       "length_km": 1.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -3672,6 +3739,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 4.2,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -3737,6 +3805,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.7,
       "duration_hrs": 3.0,
       "difficulty": "Moderate-Strenuous",
@@ -3802,6 +3871,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 7.5,
       "duration_hrs": 3.0,
       "difficulty": "Moderate",
@@ -3867,6 +3937,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.5,
       "duration_hrs": 3.0,
       "difficulty": "Strenuous",
@@ -3933,6 +4004,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Mount Ya'ale Summit and Ancient Ruins at the Sorek Reserve\" – 7.5 km, loop, Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.25,
       "duration_hrs": 1.5,
       "difficulty": "Easy",
@@ -3998,6 +4070,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4065,6 +4138,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Nahal HaMeara – The Best Local Hike\" – 6.5 km, one-way, Moderate-Strenuous. Also on Hiking the Holyland: \"Sweet and Simple in Nes Harim – Beit Itab\" – 3.3 km, loop, Easy.",
       "visited": false,
+      "inpa": false,
       "length_km": 5.0,
       "duration_hrs": 2.5,
       "difficulty": "Easy",
@@ -4130,6 +4204,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -4196,6 +4271,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Climb to Shimshon's Cave\" – 2.6 km, out-and-back, Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 7.2,
       "duration_hrs": 3.5,
       "difficulty": "Moderate",
@@ -4262,6 +4338,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Nahal Dolev\" – 9.5 km, loop, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 5.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4328,6 +4405,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Beyond Ein Mata\" – 6 km, loop, Moderate - Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 6.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4393,6 +4471,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4458,6 +4537,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 4.5,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4523,6 +4603,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 6.4,
       "duration_hrs": 2.0,
       "difficulty": "Easy - Moderate",
@@ -4588,6 +4669,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 7.2,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4653,6 +4735,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 4.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate - Strenuous",
@@ -4720,6 +4803,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Burma Road\" – 6-9.5 km, loop, Moderate. Also on Hiking the Holyland: \"Burma Road and Sha'ar HaGai, Part One\" – 11.5 km, one-way, Strenuous.",
       "visited": false,
+      "inpa": false,
       "length_km": 4.5,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4785,6 +4869,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -4852,6 +4937,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Adulam: Hurvat Yonim\" – 7.7 km, out-and-back, Moderate. Also on Hiking the Holyland: \"Little Loop in Adulam\" – 5 km, loop, Easy.",
       "visited": false,
+      "inpa": false,
       "length_km": 6.4,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4917,6 +5003,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -4984,6 +5071,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Borot and Be'erot in Park Britannia\" – 4.8 (text says ~5) km, loop, Easy. Also on Hiking the Holyland: \"Simple Pleasures – Einav Trail in Park Britannia\" – 10 km, loop, Easy-Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 2.0,
       "difficulty": "Easy-Moderate",
@@ -5049,6 +5137,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 1.0,
       "difficulty": "Moderate",
@@ -5115,6 +5204,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Park Britannia: Tel Goded and Hurvat Tabak\" – 6.4 km, loop, moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 7.7,
       "duration_hrs": 3.0,
       "difficulty": "Moderate-Strenuous",
@@ -5180,6 +5270,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "AgroCafe's kashrut is only stated by the blog post ('kosher') – not verified; not on the food list.",
       "visited": false,
+      "inpa": false,
       "length_km": 4.4,
       "duration_hrs": 2.0,
       "difficulty": "Easy- Moderate",
@@ -5245,6 +5336,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy - Moderate",
@@ -5311,6 +5403,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Haruvit Forest Loop\" – 5.2 km, loop, Easy-Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.6,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -5376,6 +5469,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": true,
       "length_km": 2.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -5442,6 +5536,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Gevaot Gad: Hills and Tunnels\" – 8.3 km, loop, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.3,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -5507,6 +5602,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 3.0,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -5574,6 +5670,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Ayalon Forest 7K Loop Trail\" – 7 km, loop, Moderate. Also on Hiking the Holyland: \"Exploring Park Canada – The Ayalon Trail\" – 10 km, loop, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 4.8,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -5640,6 +5737,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Ben Shemen Forest: Tel Hadid to Hurvat Gimzu\" – 6.4 km, one-way, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 5.7,
       "duration_hrs": 2.5,
       "difficulty": "Easy",
@@ -5705,6 +5803,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -5771,6 +5870,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Woodland Hike in HaMeginim Forest\" – 6.7 km, loop, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.8,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -5836,6 +5936,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 10.0,
       "duration_hrs": 3.0,
       "difficulty": "Moderate",
@@ -5901,6 +6002,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 1.5,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -5966,6 +6068,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy-Moderate",
@@ -6031,6 +6134,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 4.5,
       "duration_hrs": 2.0,
       "difficulty": "Easy-Moderate",
@@ -6096,6 +6200,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "The farm café's kashrut isn't stated – not on the food list.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.0,
       "duration_hrs": 1.0,
       "difficulty": "Easy-Modereate [sic]",
@@ -6161,6 +6266,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 7.2,
       "duration_hrs": 2.0,
       "difficulty": "Moderate - Strenuous",
@@ -6226,6 +6332,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
+      "inpa": false,
       "length_km": 0.15,
       "duration_hrs": 1.0,
       "difficulty": "Easy",
@@ -6294,6 +6401,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Nahal Tekoa – Valley of Monks and Kings\" – 4.3 km, one-way, Moderate - Strenuous. Also on Hiking the Holyland: \"Nahal Tekoa and the Haritoun Cave\" – 1 each way km, out-and-back, Moderate. Also on Hiking the Holyland: \"Tekoa Canyon Autumn Crocus Trail\" – 4.8 km, one-way, Moderate.",
       "visited": false,
+      "inpa": false,
       "length_km": 2.5,
       "duration_hrs": 2.0,
       "difficulty": "Moderate",
@@ -6360,6 +6468,7 @@
       "last_checked": "2026-11-26",
       "my_notes": "Also on Hiking the Holyland: \"Herodion to Nahal Tekoa\" – 3.5 each way km, one-way, Strenuous.",
       "visited": false,
+      "inpa": true,
       "length_km": 1.5,
       "duration_hrs": 2.0,
       "difficulty": "Easy",
@@ -6426,7 +6535,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Yigal Alon 3, Big Fashion mall. Sit-down dairy café.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-greg-beit-shemesh",
@@ -6466,7 +6576,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "aroma-big-fashion-beit-shemesh",
@@ -6505,7 +6616,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cofix-bar-beit-shemesh",
@@ -6546,7 +6658,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Yitzhak Rabin 2.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "holy-bagel-rbs",
@@ -6587,7 +6700,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Nahal Dolev 19, Ramat Bet Shemesh A.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "waffle-bar-beit-shemesh",
@@ -6626,7 +6740,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "drive-cafe-shoresh",
@@ -6666,7 +6781,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "A separate business from Mashav Food Trucks, ~200 m away.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-greg-gush-etzion",
@@ -6705,7 +6821,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Balcony with a view; kids' menu.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "katzefet-gush-etzion",
@@ -6744,7 +6861,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Ice cream, frozen yogurt, waffles. End of the Path of the Patriarchs.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "gush-etzion-winery-restaurant",
@@ -6783,7 +6901,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Dairy chef restaurant at the Gush junction.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "hummus-haaretz-kfar-etzion",
@@ -6822,7 +6941,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Kfar Etzion commercial centre; balcony with a view.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "shalom-falafel-kfar-etzion",
@@ -6861,7 +6981,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cofix-rbs-a",
@@ -6900,7 +7021,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "wax-cafe-naimi",
@@ -6939,7 +7061,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "golda-big-fashion",
@@ -6978,7 +7101,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "bagel-cafe-efrat",
@@ -7017,7 +7141,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "scoop-cafe-efrat",
@@ -7056,7 +7181,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "katzefet-efrat",
@@ -7095,7 +7221,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "b-fresh-harel-mall",
@@ -7134,7 +7261,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "luciana-mevaseret",
@@ -7173,7 +7301,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "teller-bakery-mevaseret",
@@ -7212,7 +7341,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "senses-bar-mevaseret",
@@ -7251,7 +7381,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "roladin-harel-mall",
@@ -7290,7 +7421,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "roladin-rami-levy-mevaseret",
@@ -7329,7 +7461,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "bar-bresco-modiin",
@@ -7368,7 +7501,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-paris-modiin",
@@ -7407,7 +7541,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "aroma-azrieli-modiin",
@@ -7446,7 +7581,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "biga-modiin",
@@ -7485,7 +7621,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "bagel-cafe-azrieli-modiin",
@@ -7524,7 +7661,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "jacobs-modiin",
@@ -7563,7 +7701,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "deja-vu-modiin",
@@ -7602,7 +7741,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "mocha-modiin",
@@ -7641,7 +7781,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-nof-modiin",
@@ -7680,7 +7821,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "english-cake-modiin",
@@ -7719,7 +7861,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "ana-bakery-modiin",
@@ -7758,7 +7901,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "bleecker-bakery-modiin",
@@ -7797,7 +7941,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "halechem-shel-tomer-modiin",
@@ -7836,7 +7981,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "perlin-cake-modiin",
@@ -7875,7 +8021,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "pralines-yishpro-modiin",
@@ -7914,7 +8061,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "maafeh-habayit-kfar-etzion",
@@ -7953,7 +8101,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Bakery, patisserie and café with salads and sandwiches in Hatzar HaKfar.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "waffle-bar-efrat",
@@ -7992,7 +8141,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "agrocafe-srigim",
@@ -8032,7 +8182,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Coffee roastery with tours, terrace seating. Near Park Britannia, Tel Azeka and Hurvat Midras.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-bamishtala-nes-harim",
@@ -8071,7 +8222,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Friday bakery café among nursery plants, ~2 km from Nahal Katlav.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "geppetto-bar-giora",
@@ -8110,7 +8262,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Sit-down dairy pizza; ~1 km from the Nahal Katlav trailhead.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-shai-sha-mevo-horon",
@@ -8149,7 +8302,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "siftach-san-simon",
@@ -8188,7 +8342,8 @@
       ],
       "last_checked": "2026-11-27",
       "my_notes": "Lawn seating in San Simon Park.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "chava-baela-tzafririm",
@@ -8231,6 +8386,7 @@
       "last_checked": "2026-11-28",
       "my_notes": "New farm café (2026), at the spot of the former 'Cafe Lul'. Evenings Mon–Thu, Friday daytime.",
       "visited": false,
+      "inpa": false,
       "kashrut_valid_until": "2027-01-29"
     },
     {
@@ -8273,6 +8429,7 @@
       "last_checked": "2026-11-29",
       "my_notes": "Café / coffee truck in Moshav Agur; the 'Eretz Kedem' breakfast & events venue is in the same complex (a review there also says Mehadrin).",
       "visited": false,
+      "inpa": false,
       "kashrut_valid_until": "2025-09-21"
     },
     {
@@ -8312,7 +8469,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Rated 4.9 (79 reviews). Close to Ein Kobi, Mount Kitron and the Mount Refaim loop.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "pergo-tzur-hadassah",
@@ -8352,7 +8510,8 @@
       ],
       "last_checked": "2026-11-28",
       "my_notes": "Pizza & Asian restaurant chain branch, at the Dror centre where Waffle Bar used to be.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "cafe-sparrow-tal-shahar",
@@ -8392,7 +8551,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Café in Moshav Tal Shahar, rated 4.2 (996 reviews). Near Cyclamen Hill and Nahal Sorek.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "lalush-bakery-shilat",
@@ -8431,7 +8591,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Gilboa 2, Shilat junction area. Rated 4.3 (289).",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "ikea-eshtaol",
@@ -8471,7 +8632,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "motzale-motza-illit",
@@ -8510,7 +8672,8 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Rated 4.8 (327). Close to Nahal Halilim, Ein Mevasser and the Beit Zayit dam walk.",
-      "visited": false
+      "visited": false,
+      "inpa": false
     },
     {
       "id": "harim-bakery-kiryat-anavim",
@@ -8549,7 +8712,268 @@
       ],
       "last_checked": "2026-11-29",
       "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
-      "visited": false
+      "visited": false,
+      "inpa": false
+    },
+    {
+      "id": "castel-national-site",
+      "type": "hike",
+      "name_he": "אתר לאומי הקסטל",
+      "name_en": "Castel National Site",
+      "lat": 31.79677,
+      "lng": 35.14353,
+      "coords_confidence": "OpenStreetMap (park outline / site point)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "n/a",
+      "kashrut_level": "n/a",
+      "kashrut_status": "n/a",
+      "kashrut_note": "",
+      "dairy_meat": "n/a",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://www.parks.org.il/",
+      "phone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%AA%D7%A8%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%94%D7%A7%D7%A1%D7%98%D7%9C",
+      "source_urls": [
+        "https://www.openstreetmap.org/search?query=31.79677%2C35.14353"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Hilltop fortress and 1948 battle site with a view over the Jerusalem hills. Short walk, not a full hike. Next to Ein Hemed and Motza.",
+      "visited": false,
+      "inpa": true,
+      "length_km": null,
+      "duration_hrs": null,
+      "difficulty": null,
+      "loop": null,
+      "water_spring": null,
+      "shade": null,
+      "best_season": null,
+      "kid_friendly": null,
+      "trailhead_lat": 31.79677,
+      "trailhead_lng": 35.14353,
+      "amudanan_url": null,
+      "entrance_fee": null
+    },
+    {
+      "id": "emek-tzurim-np",
+      "type": "hike",
+      "name_he": "גן לאומי עמק צורים",
+      "name_en": "Emek Tzurim National Park",
+      "lat": 31.78785,
+      "lng": 35.24188,
+      "coords_confidence": "OpenStreetMap (park outline / site point)",
+      "area": "Jerusalem (Mount Scopus slope)",
+      "kashrut_body": "n/a",
+      "kashrut_level": "n/a",
+      "kashrut_status": "n/a",
+      "kashrut_note": "",
+      "dairy_meat": "n/a",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://www.parks.org.il/",
+      "phone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%A2%D7%9E%D7%A7%20%D7%A6%D7%95%D7%A8%D7%99%D7%9D",
+      "source_urls": [
+        "https://www.openstreetmap.org/search?query=31.78785%2C35.24188"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Small valley park between Mount Scopus and the Old City. Home of the Temple Mount Sifting Project (booked separately).",
+      "visited": false,
+      "inpa": true,
+      "length_km": null,
+      "duration_hrs": null,
+      "difficulty": null,
+      "loop": null,
+      "water_spring": null,
+      "shade": null,
+      "best_season": null,
+      "kid_friendly": null,
+      "trailhead_lat": 31.78785,
+      "trailhead_lng": 35.24188,
+      "amudanan_url": null,
+      "entrance_fee": null
+    },
+    {
+      "id": "tel-gezer-np",
+      "type": "hike",
+      "name_he": "גן לאומי תל גזר",
+      "name_en": "Tel Gezer National Park",
+      "lat": 31.85985,
+      "lng": 34.9227,
+      "coords_confidence": "OpenStreetMap (park outline / site point)",
+      "area": "Shfela / Modiin area",
+      "kashrut_body": "n/a",
+      "kashrut_level": "n/a",
+      "kashrut_status": "n/a",
+      "kashrut_note": "",
+      "dairy_meat": "n/a",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://www.parks.org.il/",
+      "phone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%AA%D7%9C%20%D7%92%D7%96%D7%A8",
+      "source_urls": [
+        "https://www.openstreetmap.org/search?query=31.85985%2C34.9227"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Biblical city mound with a Canaanite gate and water system. Short loop around the tel. Near Karmei Yosef, ~25 min from Modiin.",
+      "visited": false,
+      "inpa": true,
+      "length_km": null,
+      "duration_hrs": null,
+      "difficulty": null,
+      "loop": null,
+      "water_spring": null,
+      "shade": null,
+      "best_season": null,
+      "kid_friendly": null,
+      "trailhead_lat": 31.85985,
+      "trailhead_lng": 34.9227,
+      "amudanan_url": null,
+      "entrance_fee": null
+    },
+    {
+      "id": "tel-tzafit-np",
+      "type": "hike",
+      "name_he": "גן לאומי תל צפית",
+      "name_en": "Tel Tzafit National Park (Gath)",
+      "lat": 31.69949,
+      "lng": 34.85331,
+      "coords_confidence": "OpenStreetMap (park outline / site point)",
+      "area": "Shfela",
+      "kashrut_body": "n/a",
+      "kashrut_level": "n/a",
+      "kashrut_status": "n/a",
+      "kashrut_note": "",
+      "dairy_meat": "n/a",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://www.parks.org.il/",
+      "phone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%AA%D7%9C%20%D7%A6%D7%A4%D7%99%D7%AA",
+      "source_urls": [
+        "https://www.openstreetmap.org/search?query=31.69949%2C34.85331"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Tel es-Safi, identified with Philistine Gath. Open site with views of the Ella valley's western end.",
+      "visited": false,
+      "inpa": true,
+      "length_km": null,
+      "duration_hrs": null,
+      "difficulty": null,
+      "loop": null,
+      "water_spring": null,
+      "shade": null,
+      "best_season": null,
+      "kid_friendly": null,
+      "trailhead_lat": 31.69949,
+      "trailhead_lng": 34.85331,
+      "amudanan_url": null,
+      "entrance_fee": null
+    },
+    {
+      "id": "tel-yarmut-np",
+      "type": "hike",
+      "name_he": "גן לאומי תל ירמות",
+      "name_en": "Tel Yarmut National Park",
+      "lat": 31.70987,
+      "lng": 34.97256,
+      "coords_confidence": "OpenStreetMap (park outline / site point)",
+      "area": "Beit Shemesh / Emek HaEla",
+      "kashrut_body": "n/a",
+      "kashrut_level": "n/a",
+      "kashrut_status": "n/a",
+      "kashrut_note": "",
+      "dairy_meat": "n/a",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": "https://www.parks.org.il/",
+      "phone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%AA%D7%9C%20%D7%99%D7%A8%D7%9E%D7%95%D7%AA",
+      "source_urls": [
+        "https://www.openstreetmap.org/search?query=31.70987%2C34.97256"
+      ],
+      "last_checked": "2026-11-29",
+      "my_notes": "Ancient Jarmuth, a few minutes from Beit Shemesh. Unstaffed open site; short walk up the tel.",
+      "visited": false,
+      "inpa": true,
+      "length_km": null,
+      "duration_hrs": null,
+      "difficulty": null,
+      "loop": null,
+      "water_spring": null,
+      "shade": null,
+      "best_season": null,
+      "kid_friendly": null,
+      "trailhead_lat": 31.70987,
+      "trailhead_lng": 34.97256,
+      "amudanan_url": null,
+      "entrance_fee": null
     }
   ]
 }

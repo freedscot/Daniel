@@ -26,7 +26,7 @@ def place(**p):
                 kashrut_body=None, kashrut_level=None, kashrut_status="unconfirmed", kashrut_note="",
                 dairy_meat=None, hours=None, seasonal_notes="", instagram=None, website=None,
                 phone=None, google_maps_url=None, source_urls=[], last_checked=CHECKED,
-                my_notes="", visited=False)
+                my_notes="", visited=False, inpa=False)
     base.update(p)
     if not base["google_maps_url"]:
         base["google_maps_url"] = gmaps(f'{base["name_he"]} {base["area_he"]}' if base.get("area_he") else base["name_he"])
@@ -413,6 +413,12 @@ _hith.apply(PLACES, place, hike, hours)
 for _e in json.loads((ROOT / "data/sources/added_places.json").read_text(encoding="utf-8")):
     assert _e["id"] not in {p["id"] for p in PLACES}, f"duplicate id {_e['id']}"
     PLACES.append(hike(**_e) if _e.get("type") == "hike" else place(**_e))
+
+# Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
+INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
+for _p in PLACES:
+    if _p["id"] in INPA_IDS:
+        _p["inpa"] = True
 
 def main():
     (ROOT / "data").mkdir(exist_ok=True)

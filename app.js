@@ -18,7 +18,7 @@
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Motzei Shabbat / Sat"],
       daysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
       fHike: "Hikes", maxLen: km => km >= 15 ? "Any length" : `Up to ${km} km`, easy: "Easy", moderate: "Moderate", hard: "Hard",
-      water: "Water / spring", kids: "Kid-friendly", loopOnly: "Loop only", stroller: "Stroller-friendly",
+      water: "Water / spring", inpaOnly: "Nature & Parks Authority sites", inpa: "Nature & Parks Authority site", kids: "Kid-friendly", loopOnly: "Loop only", stroller: "Stroller-friendly",
       fMine: "My places", hideVisited: "Hide visited", onlyVisited: "Only visited", reset: "Reset filters",
       openNow: "Open now", closedNow: "Closed now", closedToday: "Closed today", hoursUnknown: "Hours unknown", unconfShort: "unconfirmed",
       kosherBy: "Hechsher", body: "Certified by", level: "Level", status: "Source", lastChecked: "Last checked",
@@ -50,7 +50,7 @@
       days: ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי", "מוצ\"ש / שבת"],
       daysShort: ["א׳", "ב׳", "ג׳", "ד׳", "ה׳", "ו׳", "ש׳"],
       fHike: "מסלולים", maxLen: km => km >= 15 ? "כל אורך" : `עד ${km} ק"מ`, easy: "קל", moderate: "בינוני", hard: "קשה",
-      water: "מים / מעיין", kids: "מתאים לילדים", loopOnly: "מעגלי בלבד", stroller: "מתאים לעגלה",
+      water: "מים / מעיין", inpaOnly: "אתרי רשות הטבע והגנים", inpa: "אתר רשות הטבע והגנים", kids: "מתאים לילדים", loopOnly: "מעגלי בלבד", stroller: "מתאים לעגלה",
       fMine: "המקומות שלי", hideVisited: "הסתר מקומות שביקרתי", onlyVisited: "רק מקומות שביקרתי", reset: "איפוס סינון",
       openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", closedToday: "סגור היום", hoursUnknown: "שעות לא ידועות", unconfShort: "לא מאומת",
       kosherBy: "כשרות", body: "גוף משגיח", level: "רמה", status: "מקור", lastChecked: "נבדק לאחרונה",
@@ -72,6 +72,8 @@
   const DAYKEYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
   const FOOD = ["cart", "cafe", "food_truck", "restaurant"];
   const ICON = { cart: "☕", cafe: "🥐", food_truck: "🚚", restaurant: "🍽️", hike: "🥾" };
+  const INPA_ICON = "🏞️";
+  const ico = p => (p.inpa ? INPA_ICON : ICON[p.type]) || "•";
   const WINDOWS = { morning: [480, 660], midday: [660, 840], afternoon: [840, 1020], evening: [1020, 1260] };
 
   // ---------- state ----------
@@ -80,7 +82,7 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
   };
   const DEFAULT_F = { types: [], area: "", levels: [], onlyConfirmed: false, dairy: "", day: "", time: "",
-    maxLen: 15, diff: [], water: false, kids: false, loop: false, stroller: false, visited: "" };
+    maxLen: 15, diff: [], water: false, kids: false, loop: false, stroller: false, inpa: false, visited: "" };
   const S = {
     lang: store.get("lang", (navigator.language || "").startsWith("he") ? "he" : "en"),
     f: Object.assign({}, DEFAULT_F, store.get("filters", {})),
@@ -182,17 +184,18 @@
         if (!openIn(p, d, f.time)) return false;
       }
     } else {
-      const hikeFilters = f.maxLen < 15 || f.diff.length || f.water || f.kids || f.loop || f.stroller;
+      const hikeFilters = f.maxLen < 15 || f.diff.length || f.water || f.kids || f.loop || f.stroller || f.inpa;
       if (f.day !== "" && !f.types.includes("hike") && !hikeFilters) return false; // "open on" is a food filter
       if (f.maxLen < 15 && !(p.length_km != null && p.length_km <= f.maxLen)) return false;
       if (f.diff.length && !f.diff.includes(diffClass(p.difficulty))) return false;
       if (f.water && p.water_spring !== true) return false;
       if (f.kids && p.kid_friendly !== true) return false;
+      if (f.inpa && !p.inpa) return false;
       if (f.loop && p.loop !== true) return false;
       if (f.stroller && !/^(yes|mostly|much|most|partly|the |'?much)/i.test(String(p.stroller_ok || ""))) return false;
     }
     // hike-only filters hide food unless type explicitly includes food
-    if (food && !f.types.length && (f.maxLen < 15 || f.diff.length || f.water || f.kids || f.loop || f.stroller)) return false;
+    if (food && !f.types.length && (f.maxLen < 15 || f.diff.length || f.water || f.kids || f.loop || f.stroller || f.inpa)) return false;
     if (!food && !f.types.length && (f.levels.length || f.onlyConfirmed || f.dairy)) return false;
     return true;
   }
@@ -246,8 +249,8 @@
     document.head.appendChild(sc);
   }
   function pinIcon(p, sel) {
-    const cls = `pin ${isFood(p) ? "food" : "hike"}${isFood(p) && !kosherOk(p) ? " unconf" : ""}${sel ? " sel" : ""}`;
-    return L.divIcon({ className: "", html: `<div class="${cls}">${ICON[p.type] || "•"}</div>`, iconSize: [32, 32], iconAnchor: [16, 16] });
+    const cls = `pin ${isFood(p) ? "food" : "hike"}${p.inpa ? " inpa" : ""}${isFood(p) && !kosherOk(p) ? " unconf" : ""}${sel ? " sel" : ""}`;
+    return L.divIcon({ className: "", html: `<div class="${cls}">${ico(p)}</div>`, iconSize: [32, 32], iconAnchor: [16, 16] });
   }
   function drawMarkers(list) {
     layer.clearLayers(); markers = {};
@@ -286,9 +289,9 @@
     $("#list").innerHTML = go + list.map(p => {
       const os = openState(p);
       return `<button class="card" type="button" data-id="${esc(p.id)}">
-        <span class="ico ${isFood(p) ? "food" : "hike"}">${ICON[p.type] || ""}</span>
+        <span class="ico ${isFood(p) ? "food" : "hike"}${p.inpa ? " inpa" : ""}">${ico(p)}</span>
         <span><h3>${esc(name(p))}${visited(p) ? " ✓" : ""}</h3>
-          <div class="sub">${esc(t(p.type))} · ${esc(p.area || "")}${isFood(p) && p.kashrut_body && p.kashrut_body !== "not stated" ? " · " + esc(p.kashrut_body) : ""}</div>
+          <div class="sub">${esc(p.inpa ? t("inpa") : t(p.type))} · ${esc(p.area || "")}${isFood(p) && p.kashrut_body && p.kashrut_body !== "not stated" ? " · " + esc(p.kashrut_body) : ""}</div>
           <div class="meta">${kosherBadge(p)}${os ? `<span class="badge ${os.cls}">${esc(os.txt)}</span>` : ""}${hikeBadges(p)}</div>
         </span>
         <span class="dist">${distLabel(p)}</span></button>`;
@@ -313,6 +316,7 @@
         <label>${esc(t("maxLen")(f.maxLen))}<input class="range" type="range" min="2" max="15" step="1" value="${f.maxLen}" data-r="maxLen"></label>
         <div class="opts" style="margin-top:8px">${["easy", "moderate", "hard"].map(x => opt("diff", x, t(x), f.diff.includes(x))).join("")}</div>
         <label class="toggle"><input type="checkbox" data-c="water"${f.water ? " checked" : ""}> 💧 ${t("water")}</label>
+        <label class="toggle"><input type="checkbox" data-c="inpa"${f.inpa ? " checked" : ""}> ${INPA_ICON} ${t("inpaOnly")}</label>
         <label class="toggle"><input type="checkbox" data-c="kids"${f.kids ? " checked" : ""}> 👧 ${t("kids")}</label>
         <label class="toggle"><input type="checkbox" data-c="loop"${f.loop ? " checked" : ""}> ↻ ${t("loopOnly")}</label>
         <label class="toggle"><input type="checkbox" data-c="stroller"${f.stroller ? " checked" : ""}> ${t("stroller")}</label></div>
@@ -425,7 +429,7 @@
     const notes = [p.seasonal_notes, p.my_notes, p.hith_notes].filter(Boolean).map(esc).join("<br>");
     $("#detail").innerHTML = `
       <button class="iconbtn close" type="button" id="closeDetail" aria-label="${t("back")}">✕</button>
-      <div class="badge">${ICON[p.type]} ${esc(t(p.type))} · ${esc(p.area || "")}</div>
+      <div class="badge">${ico(p)} ${esc(p.inpa ? t("inpa") : t(p.type))} · ${esc(p.area || "")}</div>
       <h2>${esc(name(p))}</h2><p class="alt">${esc(altName(p) || "")}</p>
       <div class="actions">${actions}</div>
       ${kosher}${hours}${trail}
@@ -459,7 +463,7 @@
     el.classList.remove("note");
     el.innerHTML = (approx ? `<p class="note">${t("approxDrive")}</p>` : "") + list.map(({ x, min, km: k }) => {
       const fri = isFood(x) ? (openIn(x, 5, "morning") ? `<span class="badge ok">${esc(T[S.lang].daysShort[5])} ✓</span>` : "") : "";
-      return `<div class="pair" data-id="${esc(x.id)}"><span>${ICON[x.type]} ${esc(name(x))}
+      return `<div class="pair" data-id="${esc(x.id)}"><span>${ico(x)} ${esc(name(x))}
           <small>${isFood(x) ? `${[x.kashrut_body && x.kashrut_body !== "not stated" ? esc(x.kashrut_body) : "", esc(t(x.kashrut_level || "unconfirmed"))].filter(Boolean).join(" · ")}${kosherOk(x) ? "" : " ?"}` : esc([x.length_km != null ? x.length_km + " " + t("km") : "", x.difficulty].filter(Boolean).join(" · "))}</small></span>
         <span>${min != null ? `🚗 ${Math.round(min)} ${t("min")}` : `~${k.toFixed(1)} ${t("km")}`} ${fri}</span></div>`;
     }).join("");

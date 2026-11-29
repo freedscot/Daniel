@@ -2134,5 +2134,215 @@
   "seasonal_notes": "",
   "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
   "visited": false
+ },
+ {
+  "id": "castel-national-site",
+  "type": "hike",
+  "name_he": "אתר לאומי הקסטל",
+  "name_en": "Castel National Site",
+  "lat": 31.79677,
+  "lng": 35.14353,
+  "coords_confidence": "OpenStreetMap (park outline / site point)",
+  "area": "Jerusalem hills",
+  "inpa": true,
+  "length_km": null,
+  "duration_hrs": null,
+  "difficulty": null,
+  "loop": null,
+  "water_spring": null,
+  "shade": null,
+  "best_season": null,
+  "kid_friendly": null,
+  "entrance_fee": null,
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+  },
+  "website": "https://www.parks.org.il/",
+  "google_maps_url": null,
+  "source_urls": [
+   "https://www.openstreetmap.org/search?query=31.79677%2C35.14353"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Hilltop fortress and 1948 battle site with a view over the Jerusalem hills. Short walk, not a full hike. Next to Ein Hemed and Motza.",
+  "visited": false
+ },
+ {
+  "id": "emek-tzurim-np",
+  "type": "hike",
+  "name_he": "גן לאומי עמק צורים",
+  "name_en": "Emek Tzurim National Park",
+  "lat": 31.78785,
+  "lng": 35.24188,
+  "coords_confidence": "OpenStreetMap (park outline / site point)",
+  "area": "Jerusalem (Mount Scopus slope)",
+  "inpa": true,
+  "length_km": null,
+  "duration_hrs": null,
+  "difficulty": null,
+  "loop": null,
+  "water_spring": null,
+  "shade": null,
+  "best_season": null,
+  "kid_friendly": null,
+  "entrance_fee": null,
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+  },
+  "website": "https://www.parks.org.il/",
+  "google_maps_url": null,
+  "source_urls": [
+   "https://www.openstreetmap.org/search?query=31.78785%2C35.24188"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Small valley park between Mount Scopus and the Old City. Home of the Temple Mount Sifting Project (booked separately).",
+  "visited": false
+ },
+ {
+  "id": "tel-gezer-np",
+  "type": "hike",
+  "name_he": "גן לאומי תל גזר",
+  "name_en": "Tel Gezer National Park",
+  "lat": 31.85985,
+  "lng": 34.9227,
+  "coords_confidence": "OpenStreetMap (park outline / site point)",
+  "area": "Shfela / Modiin area",
+  "inpa": true,
+  "length_km": null,
+  "duration_hrs": null,
+  "difficulty": null,
+  "loop": null,
+  "water_spring": null,
+  "shade": null,
+  "best_season": null,
+  "kid_friendly": null,
+  "entrance_fee": null,
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+  },
+  "website": "https://www.parks.org.il/",
+  "google_maps_url": null,
+  "source_urls": [
+   "https://www.openstreetmap.org/search?query=31.85985%2C34.9227"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Biblical city mound with a Canaanite gate and water system. Short loop around the tel. Near Karmei Yosef, ~25 min from Modiin.",
+  "visited": false
+ },
+ {
+  "id": "tel-tzafit-np",
+  "type": "hike",
+  "name_he": "גן לאומי תל צפית",
+  "name_en": "Tel Tzafit National Park (Gath)",
+  "lat": 31.69949,
+  "lng": 34.85331,
+  "coords_confidence": "OpenStreetMap (park outline / site point)",
+  "area": "Shfela",
+  "inpa": true,
+  "length_km": null,
+  "duration_hrs": null,
+  "difficulty": null,
+  "loop": null,
+  "water_spring": null,
+  "shade": null,
+  "best_season": null,
+  "kid_friendly": null,
+  "entrance_fee": null,
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+  },
+  "website": "https://www.parks.org.il/",
+  "google_maps_url": null,
+  "source_urls": [
+   "https://www.openstreetmap.org/search?query=31.69949%2C34.85331"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Tel es-Safi, identified with Philistine Gath. Open site with views of the Ella valley's western end.",
+  "visited": false
+ },
+ {
+  "id": "tel-yarmut-np",
+  "type": "hike",
+  "name_he": "גן לאומי תל ירמות",
+  "name_en": "Tel Yarmut National Park",
+  "lat": 31.70987,
+  "lng": 34.97256,
+  "coords_confidence": "OpenStreetMap (park outline / site point)",
+  "area": "Beit Shemesh / Emek HaEla",
+  "inpa": true,
+  "length_km": null,
+  "duration_hrs": null,
+  "difficulty": null,
+  "loop": null,
+  "water_spring": null,
+  "shade": null,
+  "best_season": null,
+  "kid_friendly": null,
+  "entrance_fee": null,
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Hours and entrance fee not checked. See the Nature & Parks Authority site (parks.org.il) or call *3639 before going."
+  },
+  "website": "https://www.parks.org.il/",
+  "google_maps_url": null,
+  "source_urls": [
+   "https://www.openstreetmap.org/search?query=31.70987%2C34.97256"
+  ],
+  "last_checked": "2026-11-29",
+  "seasonal_notes": "",
+  "my_notes": "Ancient Jarmuth, a few minutes from Beit Shemesh. Unstaffed open site; short walk up the tel.",
+  "visited": false
  }
 ]
