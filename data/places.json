@@ -40,7 +40,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "5 min drive from Beit Shemesh (own site).",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "mamo-tzur-hadassah",
@@ -80,7 +81,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "meshek-segal",
@@ -120,7 +122,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Nahal Sorek 82, Tal Shahar. Friday market day when open.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-la-maya",
@@ -161,7 +164,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "babustan-kfar-uria",
@@ -201,7 +205,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Warning: 'Farm Cafe' in the same Eretz Tova compound is a SEPARATE business, open on Shabbat only, with no hechsher listed.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "bar-nes",
@@ -241,7 +246,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "At the Nahal Katlav trailhead.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-yuda",
@@ -281,7 +287,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-rachel",
@@ -321,7 +328,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Horse farm, 7 min from Modiin.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "katerina",
@@ -361,7 +369,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "juha-har-gilo",
@@ -401,7 +410,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Evenings only, opposite the Har Gilo field school.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "ella-valley-coffee",
@@ -442,7 +452,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Full gluten-free menu, kept separate. Near Beit Guvrin. Note: one Google review (about a year old) says it is open on Shabbat – this conflicts with its Saturday-closed hours and may refer to another place; check the certificate.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-nachshon",
@@ -483,7 +494,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-09-10"
+      "kashrut_valid_until": "2026-09-10",
+      "setting": "rural"
     },
     {
       "id": "galita-tzuba",
@@ -523,7 +535,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "A chocolate factory with a chocolate shop and workshops, plus the coffee cart – a great stop with kids. Next to Ein Hemed and Sataf. Hours shown are the coffee cart's; Google lists the chocolate shop as Sun–Thu 10–15, Fri 10–14. The entrance sign says 'כשר למהדרין' without naming the issuer.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "machtipatly-ora",
@@ -563,7 +576,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "About 500 m from Ein Lavan — natural pairing. A Google review (4 months ago) says 'מקום כשר למהדרין'.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "siftach-efrat",
@@ -603,7 +617,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "pastatria-har-herzl",
@@ -643,7 +658,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "At the Red Sculpture plaza. Closed Fridays.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "tanto-shilat",
@@ -684,7 +700,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-09-12"
+      "kashrut_valid_until": "2026-09-12",
+      "setting": "town"
     },
     {
       "id": "mona-cafe",
@@ -724,7 +741,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "cafe-nelly",
@@ -764,7 +782,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Thursday and Friday only.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ein-mata-ein-tanur",
@@ -1247,7 +1266,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Field school parking lot. Waze: 'נפוליטנית בקיבוץ עגלת קפה'. Taboon pizza.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "baba-yaga-sde-boaz",
@@ -1287,7 +1307,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Evening meat option, not for Friday morning.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "himalaya-sde-boaz",
@@ -1327,7 +1348,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "geona-oz-vegaon",
@@ -1368,7 +1390,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Inside the Oz VeGaon reserve: playground, wading pool.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "yani-rosh-tzurim",
@@ -1408,7 +1431,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Next to the Ein Tzurim pools.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "lachmasha-tekoa",
@@ -1448,7 +1472,8 @@
       "last_checked": "2026-11-26",
       "my_notes": "Sourdough bakery and village cafe looking out over the desert.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "soreq-cave",
@@ -6536,7 +6561,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Yigal Alon 3, Big Fashion mall. Sit-down dairy café.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "cafe-greg-beit-shemesh",
@@ -6578,7 +6604,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "aroma-big-fashion-beit-shemesh",
@@ -6618,7 +6645,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "cofix-bar-beit-shemesh",
@@ -6660,7 +6688,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Yitzhak Rabin 2.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "holy-bagel-rbs",
@@ -6702,7 +6731,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Nahal Dolev 19, Ramat Bet Shemesh A.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "waffle-bar-beit-shemesh",
@@ -6742,7 +6772,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "drive-cafe-shoresh",
@@ -6783,7 +6814,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "A separate business from Mashav Food Trucks, ~200 m away.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-greg-gush-etzion",
@@ -6823,7 +6855,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Balcony with a view; kids' menu.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "katzefet-gush-etzion",
@@ -6863,7 +6896,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Ice cream, frozen yogurt, waffles. End of the Path of the Patriarchs.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "gush-etzion-winery-restaurant",
@@ -6903,7 +6937,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Dairy chef restaurant at the Gush junction.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "hummus-haaretz-kfar-etzion",
@@ -6943,7 +6978,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Kfar Etzion commercial centre; balcony with a view.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "shalom-falafel-kfar-etzion",
@@ -6983,7 +7019,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cofix-rbs-a",
@@ -7023,7 +7060,8 @@
       "last_checked": "2026-11-27",
       "my_notes": " Nachal Nitzanim 5 (Google).",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "wax-cafe-naimi",
@@ -7064,7 +7102,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "golda-big-fashion",
@@ -7105,7 +7144,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "bagel-cafe-efrat",
@@ -7145,7 +7185,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "scoop-cafe-efrat",
@@ -7185,7 +7226,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "katzefet-efrat",
@@ -7225,7 +7267,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "b-fresh-harel-mall",
@@ -7265,7 +7308,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "luciana-mevaseret",
@@ -7306,7 +7350,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "teller-bakery-mevaseret",
@@ -7346,7 +7391,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "senses-bar-mevaseret",
@@ -7386,7 +7432,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "roladin-harel-mall",
@@ -7426,7 +7473,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "roladin-rami-levy-mevaseret",
@@ -7466,7 +7514,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "bar-bresco-modiin",
@@ -7506,7 +7555,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "cafe-paris-modiin",
@@ -7546,7 +7596,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "aroma-azrieli-modiin",
@@ -7586,7 +7637,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "biga-modiin",
@@ -7626,7 +7678,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "bagel-cafe-azrieli-modiin",
@@ -7666,7 +7719,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "jacobs-modiin",
@@ -7706,7 +7760,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "deja-vu-modiin",
@@ -7746,7 +7801,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "mocha-modiin",
@@ -7786,7 +7842,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "cafe-nof-modiin",
@@ -7826,7 +7883,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "english-cake-modiin",
@@ -7866,7 +7924,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ana-bakery-modiin",
@@ -7906,7 +7965,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "bleecker-bakery-modiin",
@@ -7946,7 +8006,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "halechem-shel-tomer-modiin",
@@ -7986,7 +8047,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "perlin-cake-modiin",
@@ -8026,7 +8088,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "pralines-yishpro-modiin",
@@ -8066,7 +8129,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "maafeh-habayit-kfar-etzion",
@@ -8106,7 +8170,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Bakery, patisserie and café with salads and sandwiches in Hatzar HaKfar.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "waffle-bar-efrat",
@@ -8146,7 +8211,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "agrocafe-srigim",
@@ -8187,7 +8253,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Coffee roastery with tours, terrace seating. Near Park Britannia, Tel Azeka and Hurvat Midras.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-bamishtala-nes-harim",
@@ -8227,7 +8294,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Friday bakery café among nursery plants, ~2 km from Nahal Katlav.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "geppetto-bar-giora",
@@ -8268,7 +8336,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "Sit-down dairy pizza at Dafna 1, Tzur Hadassah (Google). The earlier 'Bar Giora' address from AI research was wrong.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-shai-sha-mevo-horon",
@@ -8308,7 +8377,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "siftach-san-simon",
@@ -8348,7 +8418,8 @@
       "last_checked": "2026-11-27",
       "my_notes": "Lawn seating in San Simon Park.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "chava-baela-tzafririm",
@@ -8392,7 +8463,8 @@
       "my_notes": "New farm café (2026), at the spot of the former 'Cafe Lul'. Evenings Mon–Thu, Friday daytime.",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2027-01-29"
+      "kashrut_valid_until": "2027-01-29",
+      "setting": "rural"
     },
     {
       "id": "cafe-eretz-agur",
@@ -8435,7 +8507,8 @@
       "my_notes": "Café / coffee truck in Moshav Agur; the 'Eretz Kedem' breakfast & events venue is in the same complex (a review there also says Mehadrin).",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2025-09-21"
+      "kashrut_valid_until": "2025-09-21",
+      "setting": "rural"
     },
     {
       "id": "lali-cafe-mevo-beitar",
@@ -8475,7 +8548,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Rated 4.9 (79 reviews). Close to Ein Kobi, Mount Kitron and the Mount Refaim loop.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "pergo-tzur-hadassah",
@@ -8516,7 +8590,8 @@
       "last_checked": "2026-11-28",
       "my_notes": "Pizza & Asian restaurant chain branch, at the Dror centre where Waffle Bar used to be.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "cafe-sparrow-tal-shahar",
@@ -8557,7 +8632,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Café in Moshav Tal Shahar, rated 4.2 (996 reviews). Near Cyclamen Hill and Nahal Sorek.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "lalush-bakery-shilat",
@@ -8597,7 +8673,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Gilboa 2, Shilat junction area. Rated 4.3 (289).",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ikea-eshtaol",
@@ -8638,7 +8715,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "motzale-motza-illit",
@@ -8678,7 +8756,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Rated 4.8 (327). Close to Nahal Halilim, Ein Mevasser and the Beit Zayit dam walk.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "harim-bakery-kiryat-anavim",
@@ -8718,7 +8797,8 @@
       "last_checked": "2026-11-29",
       "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "castel-national-site",
@@ -9020,7 +9100,8 @@
       "my_notes": "רח, שדרות החוצבים 12, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "mifgash-hashech-mevaseret",
@@ -9062,7 +9143,8 @@
       "my_notes": "צור 1, מבשרת ציון, 9075516",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "david-laor-mevaseret",
@@ -9104,7 +9186,8 @@
       "my_notes": "היצירה 4, א.ת, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "hummous-eliyahu-mevaseret",
@@ -9146,7 +9229,8 @@
       "my_notes": "הראל, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "mevaseret-e083af",
@@ -9188,7 +9272,8 @@
       "my_notes": "רחוב הצור 5, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "hapizzeria-mevaseret",
@@ -9230,7 +9315,8 @@
       "my_notes": "נוף הרים 1, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "burger-market-mevaseret",
@@ -9272,7 +9358,8 @@
       "my_notes": "קניון רמי לוי, שדרות החוצבים 10, מבשרת ציון, 9075517",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "prego-pizza-mevasseret-zion-mevaseret",
@@ -9314,7 +9401,8 @@
       "my_notes": "מרכז קאנטרי, הראל 5, מבשרת ציון",
       "visited": false,
       "inpa": false,
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "town"
     },
     {
       "id": "bleeker-s-bakery-beit-shemesh",
@@ -9356,7 +9444,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "מתחם שער העיר, קניון שער העיר, שדרות יגאל אלון 6, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-aa9628",
@@ -9397,7 +9486,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "בן איש חי 31, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-f605c8",
@@ -9438,7 +9528,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "כיכר נוימן, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-d645de",
@@ -9479,7 +9570,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "בן צבי 24, בית שמש, 9550105",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-9f83ea",
@@ -9520,7 +9612,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "קניון נעימי, דרך יצחק רבין, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ne-eman-bakery-beit-shemesh",
@@ -9561,7 +9654,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 24, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ruben-bet-shemesh-beit-shemesh",
@@ -9602,7 +9696,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "halo-teiman-beit-shemesh",
@@ -9643,7 +9738,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "דרך יצחק רבין 2, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "japan-japan-beit-shemesh",
@@ -9685,7 +9781,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 3, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "tom-s-place-beit-shemesh",
@@ -9726,7 +9823,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "האומן 13, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "just-meat-beit-shemesh",
@@ -9768,7 +9866,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 3, בית שמש, 99100",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-55d3a3",
@@ -9809,7 +9908,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "סמטת ויצ\"ו 1, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "110-burger-beit-shemesh",
@@ -9851,7 +9951,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "קניון שער העיר, שדרות יגאל אלון 6, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-c9d667",
@@ -9892,7 +9993,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "בית שמש, ישראל",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "mexicani-beit-shemesh",
@@ -9934,7 +10036,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "mesubin-beit-shemesh",
@@ -9975,7 +10078,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 2, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-3eb0f6",
@@ -10016,7 +10120,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות הדקל 12, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-a3f9c8",
@@ -10057,7 +10162,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 6, בית שמש, 99023",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-2f5e68",
@@ -10098,7 +10204,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 3, בית שמש, 9906203",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-ea5651",
@@ -10139,7 +10246,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "big-apple-pizza-beit-shemesh",
@@ -10181,7 +10289,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "chalav-u-devash-pizza-beit-shemesh",
@@ -10223,7 +10332,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות הדקל 11, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-de9782",
@@ -10264,7 +10374,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "מורדי הגטאות, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-7bef0d",
@@ -10306,7 +10417,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "הרצל 5, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-83494c",
@@ -10347,7 +10459,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "דרך יצחק רבין 19, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-00b5aa",
@@ -10388,7 +10501,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות הדקל 11, מרכז מסחרי יפת השמש, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "pizza-shemesh-beit-shemesh",
@@ -10429,7 +10543,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "דרך יצחק רבין 15, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-9d0702",
@@ -10470,7 +10585,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "מורדי הגטאות 11, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-b7509a",
@@ -10511,7 +10627,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "מורדי הגטאות 6, בית שמש, 9903906",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "rozilyo-beit-shemesh",
@@ -10552,7 +10669,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות הדקל 12, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "nechama-bakery-beit-shemesh",
@@ -10593,7 +10711,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "נחל זוהר 4, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "chalat-habayit-beit-shemesh",
@@ -10634,7 +10753,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "נחל ניצנים 3, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-41ced4",
@@ -10675,7 +10795,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "נחל ניצנים 16, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "new-deli-beit-shemesh",
@@ -10716,7 +10837,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות נחל הקישון, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "falafel-bar-shalom-beit-shemesh",
@@ -10757,7 +10879,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "ריב\"ל 1, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "beit-shemesh-423a09",
@@ -10798,7 +10921,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "נחל זוהר 12, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "meshulashim-beit-shemesh",
@@ -10839,7 +10963,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "רמת, Nachal HaKishon Ave 48, Bet Shemesh",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "tashkent-beit-shemesh",
@@ -10880,7 +11005,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "מורדי הגטאות 15, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "baguette-hakastel-mevaseret",
@@ -10921,7 +11047,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "רחבת העצמאות 1, מבשרת ציון, 90805",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "ninos-pizza-kfar-etzion",
@@ -10962,7 +11089,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "Unnamed Road, Kfar Ezion",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "japan-japan-gush-etzion",
@@ -11003,7 +11131,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "גוש עציון קניון הרים",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "chalat-habayit-hashiva",
@@ -11044,7 +11173,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "השבעה 8, בית שמש, 9902452",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "kapao-beit-shemesh",
@@ -11085,7 +11215,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "שדרות יגאל אלון 6, בית שמש",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "town"
     },
     {
       "id": "burgeroad-srigim",
@@ -11126,7 +11257,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "אשכולות 1, שריגים-לי און, 9983500 Near the Emek HaEla hikes.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     },
     {
       "id": "rechov-yerushalmi-ein-hemed",
@@ -11167,7 +11299,8 @@
       "last_checked": "2026-11-30",
       "my_notes": "יער עין חמד, בית נקופה In the Ein Hemed forest – pairs with Ein Hemed National Park.",
       "visited": false,
-      "inpa": false
+      "inpa": false,
+      "setting": "rural"
     }
   ]
 }

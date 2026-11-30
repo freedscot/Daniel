@@ -6,7 +6,7 @@
   const T = {
     en: {
       appName: "Coffee & Tiyul", search: "Search places or towns", qAll: "All", qFood: "☕ Coffee & food", qHike: "🥾 Hikes",
-      qFri: "Open Fri morning", qNear: "📍 Near me", tabList: "List", tabFilters: "Filters",
+      qFri: "Open Fri morning", qTown: "🏙️ Town spots", inTown: "in town", qNear: "📍 Near me", tabList: "List", tabFilters: "Filters",
       count: n => `${n} places`, none: "Nothing matches these filters.",
       fType: "Type", cart: "Coffee cart", cafe: "Café", food_truck: "Food truck", restaurant: "Restaurant", hike: "Hike",
       fArea: "Area", anyArea: "All areas", fKosher: "Kashrut level", badatz: "Badatz", rabbanut_mehadrin: "Rabbanut Mehadrin",
@@ -38,7 +38,7 @@
     },
     he: {
       appName: "טיול וקפה", search: "חיפוש מקום או יישוב", qAll: "הכל", qFood: "☕ קפה ואוכל", qHike: "🥾 טיולים",
-      qFri: "פתוח שישי בבוקר", qNear: "📍 קרוב אליי", tabList: "רשימה", tabFilters: "סינון",
+      qFri: "פתוח שישי בבוקר", qTown: "🏙️ גם בעיר", inTown: "בעיר", qNear: "📍 קרוב אליי", tabList: "רשימה", tabFilters: "סינון",
       count: n => `${n} מקומות`, none: "אין תוצאות לסינון הזה.",
       fType: "סוג", cart: "עגלת קפה", cafe: "בית קפה", food_truck: "פודטראק", restaurant: "מסעדה", hike: "מסלול",
       fArea: "אזור", anyArea: "כל האזורים", fKosher: "רמת כשרות", badatz: "בד\"ץ", rabbanut_mehadrin: "רבנות מהדרין",
@@ -82,7 +82,7 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
   };
   const DEFAULT_F = { types: [], area: "", levels: [], onlyConfirmed: false, dairy: "", day: "", time: "",
-    maxLen: 15, diff: [], water: false, kids: false, loop: false, stroller: false, inpa: false, visited: "" };
+    maxLen: 15, diff: [], water: false, kids: false, loop: false, stroller: false, inpa: false, town: false, visited: "" };
   const S = {
     lang: store.get("lang", (navigator.language || "").startsWith("he") ? "he" : "en"),
     f: Object.assign({}, DEFAULT_F, store.get("filters", {})),
@@ -177,6 +177,8 @@
     if (f.area && p.area !== f.area) return false;
     if (f.visited === "hide" && visited(p)) return false;
     if (f.visited === "only" && !visited(p)) return false;
+    // Town/mall food is hidden unless asked for (chip) or searched by name: the map is about rural hike stops.
+    if (p.setting === "town" && !f.town && !S.q) return false;
     if (S.q) {
       const q = fold(S.q);
       if (q && ![p.name_en, p.name_he, p.area, p.kashrut_body, p.id].some(x => fold(x).includes(q))) return false;
@@ -339,7 +341,7 @@
   function syncQuick() {
     const f = S.f, food = f.types.length === FOOD.length && FOOD.every(x => f.types.includes(x));
     const map = { all: !f.types.length && f.day === "", food: food && f.day === "", hike: f.types.length === 1 && f.types[0] === "hike",
-      frimorning: f.day === "5" && f.time === "morning" };
+      frimorning: f.day === "5" && f.time === "morning", town: !!f.town };
     document.querySelectorAll("[data-quick]").forEach(b => b.classList.toggle("on", !!map[b.dataset.quick]));
     $("#nearBtn").classList.toggle("on", !!S.me);
   }
@@ -462,19 +464,23 @@
 
   async function loadPairs(p) {
     const from = pt(p), food = isFood(p);
-    const cands = S.places.filter(x => x.id !== p.id && (food ? x.type === "hike" : isFood(x)) && km(from, pt(x)) <= 18);
+    const near = S.places.filter(x => x.id !== p.id && (food ? x.type === "hike" : isFood(x)) && km(from, pt(x)) <= 18);
+    // keep the drive-time request small: all rural stops + the 5 nearest town ones
+    const cands = near.filter(x => x.setting !== "town").concat(near.filter(x => x.setting === "town").sort((a, b) => km(from, pt(a)) - km(from, pt(b))).slice(0, 5));
     let d = await driveTimes(from, cands), approx = false;
     if (S.selected !== p.id) return;
     let list;
     if (d) list = cands.filter(x => d[x.id] && d[x.id].min <= 15).map(x => ({ x, min: d[x.id].min, km: d[x.id].km }));
     else { approx = true; list = cands.filter(x => km(from, pt(x)) <= 10).map(x => ({ x, km: km(from, pt(x)) })); }
     list.sort((a, b) => (a.min ?? a.km) - (b.min ?? b.km));
+    // Rural stops first; then at most 3 of the nearest town options (e.g. Aroma in Beit Shemesh), marked "in town".
+    list = list.filter(o => o.x.setting !== "town").concat(list.filter(o => o.x.setting === "town").slice(0, 3));
     const el = $("#pairs"); if (!el) return;
     if (!list.length) { el.textContent = t("noPairs"); return; }
     el.classList.remove("note");
     el.innerHTML = (approx ? `<p class="note">${t("approxDrive")}</p>` : "") + list.map(({ x, min, km: k }) => {
       const fri = isFood(x) ? (openIn(x, 5, "morning") ? `<span class="badge ok">${esc(T[S.lang].daysShort[5])} ✓</span>` : "") : "";
-      return `<div class="pair" data-id="${esc(x.id)}"><span>${ico(x)} ${esc(name(x))}
+      return `<div class="pair" data-id="${esc(x.id)}"><span>${ico(x)} ${esc(name(x))}${x.setting === "town" ? ` <span class="badge">🏙️ ${t("inTown")}</span>` : ""}
           <small>${isFood(x) ? `${[x.kashrut_body && x.kashrut_body !== "not stated" ? esc(x.kashrut_body) : "", esc(t(x.kashrut_level || "unconfirmed"))].filter(Boolean).join(" · ")}${kosherOk(x) ? "" : " ?"}` : esc([x.length_km != null ? x.length_km + " " + t("km") : "", x.difficulty].filter(Boolean).join(" · "))}</small></span>
         <span>${min != null ? `🚗 ${Math.round(min)} ${t("min")}` : `~${k.toFixed(1)} ${t("km")}`} ${fri}</span></div>`;
     }).join("");
@@ -574,6 +580,7 @@
       if (k === "food") Object.assign(f, { types: FOOD.slice(), day: "", time: "" });
       if (k === "hike") Object.assign(f, { types: ["hike"], day: "", time: "" });
       if (k === "frimorning") Object.assign(f, { types: FOOD.slice(), day: "5", time: "morning" });
+      if (k === "town") f.town = !f.town;
     }));
     $("#list").onclick = e => { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); };
     $("#detail").addEventListener("click", e => { const c = e.target.closest(".pair"); if (c) openDetail(c.dataset.id); });

@@ -414,6 +414,14 @@ for _e in json.loads((ROOT / "data/sources/added_places.json").read_text(encodin
     assert _e["id"] not in {p["id"] for p in PLACES}, f"duplicate id {_e['id']}"
     PLACES.append(hike(**_e) if _e.get("type") == "hike" else place(**_e))
 
+# Food places in towns/malls are "town" (hidden by default in the app); everything else is "rural".
+TOWN_AREAS = {"Beit Shemesh", "Ramat Bet Shemesh", "Modiin area", "Mevaseret Zion", "Gush Etzion (Efrat)", "Jerusalem"}
+MALL_WORDS = ("mall", "קניון", "Big Fashion", "ביג פאשן", "Shaar HaIr", "שער העיר", "IKEA", "איקאה")
+for _p in PLACES:
+    if _p["type"] != "hike":
+        town = _p["area"] in TOWN_AREAS or any(w.lower() in f'{_p["name_en"]} {_p["name_he"]}'.lower() for w in MALL_WORDS)
+        _p["setting"] = "town" if town else "rural"
+
 # Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
 INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
 for _p in PLACES:
