@@ -84,6 +84,7 @@ a { color: var(--brand); }
 .pin.food { background: var(--food); }
 .pin.hike { background: var(--hike); }
 .pin.inpa, .card .ico.inpa { background: var(--inpa); box-shadow: 0 0 0 2px var(--inpa-ring); }
+.pin.mall { width: 22px; height: 22px; font-size: 11px; background: #8a8f8c !important; opacity: .8; border-width: 1px; }
 .pin.unconf { border-style: dashed; opacity: .82; }
 .pin.sel { transform: scale(1.25); outline: 3px solid var(--brand); }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: #2a7de1; border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(42,125,225,.25); }

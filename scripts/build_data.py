@@ -1,7 +1,7 @@
 """Builds data/places.json and data/places_mymaps.csv.
 Edit the PLACES list below, then run:  python3 scripts/build_data.py
 """
-import csv, json, pathlib
+import csv, json, pathlib, re
 from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -414,13 +414,18 @@ for _e in json.loads((ROOT / "data/sources/added_places.json").read_text(encodin
     assert _e["id"] not in {p["id"] for p in PLACES}, f"duplicate id {_e['id']}"
     PLACES.append(hike(**_e) if _e.get("type") == "hike" else place(**_e))
 
-# Food places in towns/malls are "town" (hidden by default in the app); everything else is "rural".
-TOWN_AREAS = {"Beit Shemesh", "Ramat Bet Shemesh", "Modiin area", "Mevaseret Zion", "Gush Etzion (Efrat)", "Jerusalem"}
-MALL_WORDS = ("mall", "קניון", "Big Fashion", "ביג פאשן", "Shaar HaIr", "שער העיר", "IKEA", "איקאה")
+# "mall": food inside a mall or a fast-food/coffee chain in a town centre. The app shows these as small grey
+# pins (and can hide them) so hike-day stops – carts, farm cafés, village places – stand out. Everything else: "regular".
+MALL_WORDS = ("mall", "קניון", "big fashion", "ביג פאשן", "shaar hair", "shaarei hair", "שער העיר", "שערי העיר",
+              "naimi", "נעימי", "rami levy", "רמי לוי", "ikea", "איקאה", "kaiser", "קייזר")
+CHAINS = ("mcdonald", "מקדונלד", "japan japan", "ג'אפן ג'אפן", "110 burger", "110 בורגר", "burger market", "בורגר מרקט",
+          "big apple", "ביג אפל", "cofix", "קופיקס", "pizza hut", "פיצה האט", "domino", "דומינו")
 for _p in PLACES:
     if _p["type"] != "hike":
-        town = _p["area"] in TOWN_AREAS or any(w.lower() in f'{_p["name_en"]} {_p["name_he"]}'.lower() for w in MALL_WORDS)
-        _p["setting"] = "town" if town else "rural"
+        txt = " ".join(str(_p.get(k) or "") for k in ("name_en", "name_he", "my_notes", "kashrut_note")).lower()
+        # Beit Shemesh malls by address: Yigal Alon 1–6 (Big Fashion / Shaar HaIr), Yitzhak Rabin 2 (Naimi)
+        addr_mall = re.search(r"(יגאל אלון|yigal al+on)\s*[1-6](?!\d)|(יצחק רבין|דרך רבין|rabin)\s*2(?!\d)", txt)
+        _p["setting"] = "mall" if addr_mall or any(w in txt for w in MALL_WORDS + CHAINS) else "regular"
 
 # Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
 INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
