@@ -427,6 +427,23 @@ for _p in PLACES:
         addr_mall = re.search(r"(יגאל אלון|yigal al+on)\s*[1-6](?!\d)|(יצחק רבין|דרך רבין|rabin)\s*2(?!\d)", txt)
         _p["setting"] = "mall" if addr_mall or any(w in txt for w in MALL_WORDS + CHAINS) else "regular"
 
+# Registry checks done after the original entries were written (kasher.info = Ministry registry).
+REGISTRY_UPDATES = {
+    "napolitanit-kfar-etzion": dict(kashrut_status="official", kashrut_level="rabbanut_regular", kashrut_valid_until="2026-12-31",
+        _note="Ministry registry (via kasher.info, 30 Nov 2026): Gush Etzion religious council, regular, dairy, valid until 31/12/2026.",
+        _src="https://kasher.info/b/1693/"),
+    "yani-rosh-tzurim": dict(kashrut_status="official", kashrut_level="rabbanut_regular", kashrut_valid_until="2026-12-31",
+        _note="Ministry registry (via kasher.info, 30 Nov 2026): 'בית קפה יאני', Gush Etzion religious council, regular, dairy, valid until 31/12/2026.",
+        _src="https://kasher.info/b/1722/"),
+}
+for _p in PLACES:
+    _u = REGISTRY_UPDATES.get(_p["id"])
+    if _u:
+        _u = dict(_u); note, src = _u.pop("_note"), _u.pop("_src")
+        _p.update(_u, last_checked="2026-11-30")
+        _p["kashrut_note"] = note + " " + (_p.get("kashrut_note") or "")
+        _p["source_urls"] = [src] + _p["source_urls"]
+
 # Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
 INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
 for _p in PLACES:

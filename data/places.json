@@ -1240,7 +1240,7 @@
       "kashrut_body": "Rabbanut & religious council Gush Etzion",
       "kashrut_level": "rabbanut_regular",
       "kashrut_status": "official",
-      "kashrut_note": "Etzion Tourism: 'כשרות רבנות ומועצה דתית גוש עציון'. Doesn't say whether it's Mehadrin.",
+      "kashrut_note": "Ministry registry (via kasher.info, 30 Nov 2026): Gush Etzion religious council, regular, dairy, valid until 31/12/2026. Etzion Tourism: 'כשרות רבנות ומועצה דתית גוש עציון'. Doesn't say whether it's Mehadrin.",
       "dairy_meat": "dairy (pizza, per menu)",
       "hours": {
         "by_day": {
@@ -1261,13 +1261,15 @@
       "phone": "053-3419705",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A0%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%A0%D7%99%D7%AA%20%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5",
       "source_urls": [
+        "https://kasher.info/b/1693/",
         "https://etziontour.org.il/item/%D7%A0%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%A0%D7%99%D7%AA-%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5/"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-11-30",
       "my_notes": "Field school parking lot. Waze: 'נפוליטנית בקיבוץ עגלת קפה'. Taboon pizza.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "baba-yaga-sde-boaz",
@@ -1403,9 +1405,9 @@
       "coords_confidence": "approx (village)",
       "area": "Gush Etzion",
       "kashrut_body": "not stated",
-      "kashrut_level": "unconfirmed",
-      "kashrut_status": "unconfirmed",
-      "kashrut_note": "Etzion Tourism page has a kashrut tab but no text. Gemini says it is on the Gush Etzion religious council registry ('יאני בית קפה - עגלת קפה. סוג השגחה: חלבי'); that page wasn't reachable to check.",
+      "kashrut_level": "rabbanut_regular",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry registry (via kasher.info, 30 Nov 2026): 'בית קפה יאני', Gush Etzion religious council, regular, dairy, valid until 31/12/2026. Etzion Tourism page has a kashrut tab but no text. Gemini says it is on the Gush Etzion religious council registry ('יאני בית קפה - עגלת קפה. סוג השגחה: חלבי'); that page wasn't reachable to check.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
@@ -1426,13 +1428,15 @@
       "phone": "052-4492097",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%90%D7%A0%D7%99%20%D7%A2%D7%92%D7%9C%D7%AA%20%D7%A7%D7%A4%D7%94",
       "source_urls": [
+        "https://kasher.info/b/1722/",
         "https://etziontour.org.il/item/%D7%99%D7%90%D7%A0%D7%99-%D7%A2%D7%92%D7%9C%D7%AA-%D7%A7%D7%A4%D7%94/"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-11-30",
       "my_notes": "Next to the Ein Tzurim pools.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "lachmasha-tekoa",
@@ -11300,6 +11304,393 @@
       "my_notes": "יער עין חמד, בית נקופה In the Ein Hemed forest – pairs with Ein Hemed National Park.",
       "visited": false,
       "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "pinati-kfar-etzion",
+      "type": "restaurant",
+      "name_he": "פינתי גוש עציון",
+      "name_en": "Pinati Gush Etzion (Kfar Etzion centre)",
+      "lat": 31.65476,
+      "lng": 35.11788,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'פינתי גוש עציון', מסעדה, level מהדרין, בשרי.",
+      "dairy_meat": "בשרי",
+      "hours": {
+        "by_day": {
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "08:00-14:30",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=8759730663883524553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1694/",
+        "https://maps.google.com/?cid=8759730663883524553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Shawarma & laffa, rated 4.8 (698). Kfar Etzion commercial centre.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "lechem-talmi-kfar-etzion",
+      "type": "cafe",
+      "name_he": "לחם טלמי",
+      "name_en": "Lechem Talmi bakery (Kfar Etzion centre)",
+      "lat": 31.65426,
+      "lng": 35.11781,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'לחם טלמי', מאפייה, level מהדרין, חלבי · פרווה.",
+      "dairy_meat": "חלבי · פרווה",
+      "hours": {
+        "by_day": {
+          "sun": "07:30-19:00",
+          "mon": "07:30-19:00",
+          "tue": "07:30-19:00",
+          "wed": "07:30-19:00",
+          "thu": "07:30-19:00",
+          "fri": "07:30-14:00",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=5370539475715395582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1688/",
+        "https://maps.google.com/?cid=5370539475715395582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Bakery, rated 4.9.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "talcake-tekoa",
+      "type": "cafe",
+      "name_he": "טלקייק טבע מרקט",
+      "name_en": "Talcake (Tekoa)",
+      "lat": 31.65255,
+      "lng": 35.22781,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'טלקייק', מאפייה, level מהדרין, חלבי · פרווה.",
+      "dairy_meat": "חלבי · פרווה",
+      "hours": {
+        "by_day": {
+          "sun": "07:00-20:00",
+          "mon": "07:00-20:00",
+          "tue": "07:00-20:00",
+          "wed": "07:00-20:00",
+          "thu": "07:00-20:00",
+          "fri": "06:30-14:00",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=16175904820529051222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1739/",
+        "https://maps.google.com/?cid=16175904820529051222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Organic bakery & shop, rated 4.8.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "lechmasha-tekoa",
+      "type": "cafe",
+      "name_he": "לחמשה – פיצה, בית קפה, מאפייה",
+      "name_en": "Lechmasha (Tekoa)",
+      "lat": 31.65278,
+      "lng": 35.22752,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'משה פופוביץ', אחר, level מהדרין, חלבי.",
+      "dairy_meat": "חלבי",
+      "hours": {
+        "by_day": {
+          "sun": "07:00-22:00",
+          "mon": "07:00-22:00",
+          "tue": "07:00-22:00",
+          "wed": "07:00-22:00",
+          "thu": "07:00-22:00",
+          "fri": "07:00-14:00",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=15000067801814477409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1740/",
+        "https://maps.google.com/?cid=15000067801814477409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Pizza, café & bakery. Registry lists it under the owner's name (משה פופוביץ), slug 'לחמשה'.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "madeleine-kfar-etzion",
+      "type": "cafe",
+      "name_he": "מדליין בוטיק",
+      "name_en": "Madeleine patisserie (Kfar Etzion centre)",
+      "lat": 31.65456,
+      "lng": 35.11743,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'מדלן פטיסרי - קלוד בן שמעון', מאפייה, level מהדרין, חלבי · פרווה.",
+      "dairy_meat": "חלבי · פרווה",
+      "hours": {
+        "by_day": {
+          "sun": "07:00-19:00",
+          "mon": "07:00-19:00",
+          "tue": "07:00-19:00",
+          "wed": "07:00-19:00",
+          "thu": "07:00-19:00",
+          "fri": "07:00-12:00",
+          "sat": "closed"
+        },
+        "status": "third_party",
+        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=10916889048486724308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1690/",
+        "https://maps.google.com/?cid=10916889048486724308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Macarons, cakes, challah. Rated 4.8. (The Claude extension reported it as 'Madelelie'.)",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "meshek-48-rosh-tzurim",
+      "type": "restaurant",
+      "name_he": "משק 48",
+      "name_en": "Meshek 48 (Rosh Tzurim)",
+      "lat": 31.66794,
+      "lng": 35.1255,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'משק כ\"ץ 48', מסעדה, level מהדרין, חלבי.",
+      "dairy_meat": "חלבי",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours not checked."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=9937241114790518436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1725/",
+        "https://maps.google.com/?cid=9937241114790518436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Dairy restaurant on a kibbutz farm. Near the Ein Tzurim pools hike.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "bar-bara-kfar-etzion",
+      "type": "cafe",
+      "name_he": "בר ברא",
+      "name_en": "Bar Bara (Chatzer HaKfar, Kfar Etzion)",
+      "lat": 31.65455,
+      "lng": 35.11884,
+      "coords_confidence": "exact (Google Places, 30 Nov 2026)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council)",
+      "kashrut_level": "rabbanut_regular",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'בר ברא', בית קפה, level רגיל, חלבי.",
+      "dairy_meat": "חלבי",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours not checked."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=17591650147771403826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1683/",
+        "https://maps.google.com/?cid=17591650147771403826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "In the Chatzer HaKfar complex.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "jusri-kfar-etzion",
+      "type": "restaurant",
+      "name_he": "ג'וסרי",
+      "name_en": "Jusri (Chatzer HaKfar, Kfar Etzion)",
+      "lat": 31.65427,
+      "lng": 35.11701,
+      "coords_confidence": "approx (Chatzer HaKfar complex pin)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'ג'וסרי', מסעדה, level מהדרין, חלבי.",
+      "dairy_meat": "חלבי",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours not checked."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=12433780954000121725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1684/",
+        "https://maps.google.com/?cid=12433780954000121725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "In the Chatzer HaKfar complex.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
+      "setting": "regular"
+    },
+    {
+      "id": "tziona-kfar-etzion",
+      "type": "restaurant",
+      "name_he": "ציונה",
+      "name_en": "Tziona (Chatzer HaKfar, Kfar Etzion)",
+      "lat": 31.65427,
+      "lng": 35.11701,
+      "coords_confidence": "approx (Chatzer HaKfar complex pin)",
+      "area": "Gush Etzion",
+      "kashrut_body": "מועצה דתית גוש עציון (Gush Etzion religious council) – Mehadrin",
+      "kashrut_level": "rabbanut_mehadrin",
+      "kashrut_status": "official",
+      "kashrut_note": "Ministry of Religious Services registry (via kasher.info, checked 30 Nov 2026): listed as 'ציונה', מסעדה, level מהדרין, בשרי · פרווה.",
+      "dairy_meat": "בשרי · פרווה",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Hours not checked."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=12433780954000121725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://kasher.info/b/1695/",
+        "https://maps.google.com/?cid=12433780954000121725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-11-30",
+      "my_notes": "Lower level of the Chatzer HaKfar complex.",
+      "visited": false,
+      "inpa": false,
+      "kashrut_valid_until": "2026-12-31",
       "setting": "regular"
     }
   ]
