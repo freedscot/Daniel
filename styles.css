@@ -200,3 +200,7 @@ dialog#about ul { padding-inline-start: 18px; margin: 4px 0; }
 .goto-btn { width: 100%; margin: 6px 0 4px; justify-content: flex-start; }
 .locate-btn { width: 34px; height: 34px; border-radius: 4px; border: 2px solid rgba(0,0,0,.2); background: #fff; color: #333; font-size: 20px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
 @media (max-width: 899px) { .leaflet-bottom { bottom: calc(118px + env(safe-area-inset-bottom)); } }
+
+/* pin clusters (numbered circles) in the app's colours */
+.marker-cluster, .marker-cluster div { background: color-mix(in srgb, var(--brand) 35%, transparent) !important; }
+.marker-cluster div { background: var(--brand) !important; color: #fff; font-weight: 700; }

@@ -214,7 +214,7 @@
   // ---------- map ----------
   let map, layer, markers = {}, meMarker;
   function initMap() {
-    map = L.map("map", { zoomControl: false }).setView([31.73, 35.04], 10);
+    map = L.map("map", { zoomControl: false, maxZoom: 19 }).setView([31.73, 35.04], 10);
     L.control.zoom({ position: "bottomright" }).addTo(map);
     const Locate = L.Control.extend({ onAdd() {
       const b = L.DomUtil.create("button", "locate-btn"); b.type = "button"; b.title = "My location"; b.setAttribute("aria-label", "My location"); b.textContent = "◎";
@@ -223,7 +223,9 @@
     const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     });
-    layer = L.layerGroup().addTo(map);
+    // Cluster nearby pins (e.g. the malls in Beit Shemesh) so phones don't draw hundreds of overlapping markers.
+    layer = (L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 40, disableClusteringAtZoom: 15,
+      showCoverageOnHover: false, spiderfyOnMaxZoom: false, chunkedLoading: true }) : L.layerGroup()).addTo(map);
     loadBaseMaps(osm);
   }
 
@@ -260,11 +262,12 @@
   }
   function drawMarkers(list) {
     layer.clearLayers(); markers = {};
-    for (const p of list) {
+    const all = list.map(p => {
       const m = L.marker([p.lat, p.lng], { icon: pinIcon(p, S.selected === p.id), title: name(p) });
       m.on("click", () => openDetail(p.id));
-      m.addTo(layer); markers[p.id] = m;
-    }
+      return (markers[p.id] = m);
+    });
+    if (layer.addLayers) layer.addLayers(all); else all.forEach(m => m.addTo(layer));
   }
 
   // ---------- list ----------
@@ -407,6 +410,8 @@
     const p = S.places.find(x => x.id === id); if (!p) return;
     S.selected = id; render();
     const c = pt(p); map.setView([p.lat, p.lng], Math.max(map.getZoom(), 12));
+    const mk = markers[id]; // if the pin is still inside a cluster, zoom in until it shows on its own
+    if (mk && layer.getVisibleParent && layer.getVisibleParent(mk) !== mk) map.setView([p.lat, p.lng], 15);
     const food = isFood(p), m = mine(p), os = openState(p);
     const actions = [
       `<a class="btn primary" href="${esc(linkGmaps(p))}" target="_blank" rel="noopener">📍 ${t("gmaps")}</a>`,
