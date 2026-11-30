@@ -226,8 +226,9 @@
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     });
     // Cluster nearby pins (e.g. the malls in Beit Shemesh) so phones don't draw hundreds of overlapping markers.
-    layer = (L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 40, disableClusteringAtZoom: 15,
-      showCoverageOnHover: false, spiderfyOnMaxZoom: false, chunkedLoading: true }) : L.layerGroup()).addTo(map);
+    // Places sharing one spot (same mall, same trailhead) fan out when their cluster is tapped at full zoom.
+    layer = (L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: z => (z >= 15 ? 12 : 40),
+      showCoverageOnHover: false, spiderfyOnMaxZoom: true, chunkedLoading: true }) : L.layerGroup()).addTo(map);
     loadBaseMaps(osm);
   }
 
@@ -413,8 +414,8 @@
     const p = S.places.find(x => x.id === id); if (!p) return;
     S.selected = id; render();
     const c = pt(p); map.setView([p.lat, p.lng], Math.max(map.getZoom(), 12));
-    const mk = markers[id]; // if the pin is still inside a cluster, zoom in until it shows on its own
-    if (mk && layer.getVisibleParent && layer.getVisibleParent(mk) !== mk) map.setView([p.lat, p.lng], 15);
+    const mk = markers[id]; // if the pin is inside a cluster, zoom in / fan out until it shows on its own
+    if (mk && layer.zoomToShowLayer && layer.getVisibleParent(mk) !== mk) layer.zoomToShowLayer(mk);
     const food = isFood(p), m = mine(p), os = openState(p);
     const actions = [
       `<a class="btn primary" href="${esc(linkGmaps(p))}" target="_blank" rel="noopener">📍 ${t("gmaps")}</a>`,
