@@ -3,12 +3,13 @@
 Step 1 of the two-step process (see README): this only FINDS candidates. It never decides kashrut.
 Output: data/sources/places_sweep.json  (raw candidates, one row per Google place, with which searches found it)
 
-The API key is NOT in this file: the session's network proxy adds the X-Goog-Api-Key header.
+The API key is NOT in this file: the session's network proxy adds the X-Goog-Api-Key header,
+or, if set, it is read from the GOOGLE_PLACES_KEY environment variable.
 Hard limit: stops after MAX_CALLS requests (Google gives 5,000 free Text Search Pro calls a month).
 
 Usage:  python3 scripts/places_sweep.py [--towns "צור הדסה,בר גיורא"] [--max 800] [--dry]
 """
-import argparse, json, pathlib, sys, time, urllib.request, urllib.error
+import argparse, json, os, pathlib, sys, time, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/sources/places_sweep.json"
@@ -36,8 +37,10 @@ TOWNS = {
 QUERIES = ["בית קפה", "מסעדה", "פיצה", "מאפייה", "עגלת קפה", "פודטראק"]
 
 def call(body, calls):
-    req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", "X-Goog-FieldMask": FIELDS})
+    headers = {"Content-Type": "application/json", "X-Goog-FieldMask": FIELDS}
+    if os.environ.get("GOOGLE_PLACES_KEY"):  # fallback when the key is an environment variable, not a network secret
+        headers["X-Goog-Api-Key"] = os.environ["GOOGLE_PLACES_KEY"]
+    req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST", headers=headers)
     calls[0] += 1
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.load(r)
