@@ -414,6 +414,13 @@ for _e in json.loads((ROOT / "data/sources/added_places.json").read_text(encodin
     assert _e["id"] not in {p["id"] for p in PLACES}, f"duplicate id {_e['id']}"
     PLACES.append(hike(**_e) if _e.get("type") == "hike" else place(**_e))
 
+# More Hiking the Holyland hikes within ~75 km (posts outside the local categories; details read from each post's header).
+for _e in json.loads((ROOT / "data/sources/hith_more.json").read_text(encoding="utf-8")):
+    assert _e["id"] not in {p["id"] for p in PLACES}, f"duplicate id {_e['id']}"
+    PLACES.append(hike(**_e))
+for _id, _urls in [['gevaot-forest', ['https://hikingintheholyland.com/2025/05/08/the-gevaot-scenic-loop-trail/']], ['yarkon-sources', ['https://hikingintheholyland.com/2020/07/01/mekorot-hayarkon-riverside-hike/']]]:
+    next(p for p in PLACES if p["id"] == _id)["source_urls"] += _urls
+
 # "mall": food inside a mall or a fast-food/coffee chain in a town centre. The app shows these as small grey
 # pins (and can hide them) so hike-day stops – carts, farm cafés, village places – stand out. Everything else: "regular".
 MALL_WORDS = ("mall", "קניון", "big fashion", "ביג פאשן", "shaar hair", "shaarei hair", "שער העיר", "שערי העיר",
