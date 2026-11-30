@@ -468,7 +468,9 @@
     const from = pt(p), food = isFood(p);
     const near = S.places.filter(x => x.id !== p.id && (food ? x.type === "hike" : isFood(x)) && km(from, pt(x)) <= 18);
     // keep the drive-time request small: all hike-day stops + the 5 nearest mall ones
-    const cands = near.filter(x => x.setting !== "mall").concat(near.filter(x => x.setting === "mall").sort((a, b) => km(from, pt(a)) - km(from, pt(b))).slice(0, 5));
+    const byDist = (a, b) => km(from, pt(a)) - km(from, pt(b));
+    // the free drive-time service takes at most 100 points per request: keep the 90 nearest
+    const cands = near.filter(x => x.setting !== "mall").sort(byDist).slice(0, 85).concat(near.filter(x => x.setting === "mall").sort(byDist).slice(0, 5));
     let d = await driveTimes(from, cands), approx = false;
     if (S.selected !== p.id) return;
     let list;

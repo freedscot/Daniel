@@ -1952,10 +1952,10 @@
   "lng": 34.8973,
   "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
   "area": "Shfela / Nahal Sorek",
-  "kashrut_body": "בד\"ץ בית יוסף (Badatz Beit Yosef)",
-  "kashrut_level": "badatz",
-  "kashrut_status": "user_reported",
-  "kashrut_note": "Reported by the map's author from a visit some years ago: Badatz Beit Yosef. Recent Google reviews agree it's Mehadrin ('כשרות מהדרין', 5 months ago). No certificate among its Google photos – check that it's still current.",
+  "kashrut_body": "Unclear – Badatz Beit Yosef years ago; not on their list now",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "unconfirmed",
+  "kashrut_note": "The map's author remembers Badatz Beit Yosef from a visit years ago, but on 30 Nov 2026 Sparrow was NOT on Badatz Beit Yosef's own business list (badatz.biz), and Tal Shahar isn't in the Ministry registry. The hechsher may have changed – check the certificate on site.",
   "dairy_meat": "dairy",
   "hours": {
    "by_day": {
@@ -1978,7 +1978,7 @@
    "https://maps.google.com/?cid=7234212902654722962",
    "https://tal-shahar.org.il/business/23/"
   ],
-  "last_checked": "2026-11-29",
+  "last_checked": "2026-11-30",
   "seasonal_notes": "",
   "my_notes": "Café in Moshav Tal Shahar, rated 4.2 (996 reviews). Near Cyclamen Hill and Nahal Sorek.",
   "visited": false
