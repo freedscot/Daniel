@@ -2928,10 +2928,10 @@
   "lng": 34.98596,
   "coords_confidence": "exact (Google Places sweep, 30 Nov 2026)",
   "area": "Beit Shemesh",
-  "kashrut_body": "המועצה הדתית בית שמש (Beit Shemesh religious council)",
-  "kashrut_level": "rabbanut_regular",
-  "kashrut_status": "official",
-  "kashrut_note": "Official Beit Shemesh religious council list of supervised businesses (checked 27 Nov 2026): listed as 'רובן', בשרי. The list doesn't say whether it's Mehadrin. Restaurant guides (kasher.info, not official) also list: בד״ץ בית יוסף.",
+  "kashrut_body": "Badatz Machpud (בד\"ץ יורה דעה – הרב מחפוד)",
+  "kashrut_level": "badatz",
+  "kashrut_status": "user_reported",
+  "kashrut_note": "The map's author reports Badatz Machpud (30 Nov 2026). Also on the Beit Shemesh religious council list: Official Beit Shemesh religious council list of supervised businesses (checked 27 Nov 2026): listed as 'רובן', בשרי. The list doesn't say whether it's Mehadrin. Restaurant guides (kasher.info, not official) also list: בד״ץ בית יוסף.",
   "dairy_meat": "בשרי",
   "hours": {
    "by_day": {
