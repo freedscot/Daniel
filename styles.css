@@ -212,3 +212,11 @@ dialog#about ul { padding-inline-start: 18px; margin: 4px 0; }
 
 .cert-btn { width: 100%; margin-top: 10px; }
 .live-btn { width: 100%; margin: 6px 0; }
+
+/* plan a day */
+.plan-btn { width: 100%; margin-bottom: 8px; }
+.plan { border: 2px solid var(--brand); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; background: var(--surface); }
+.plan h4 { margin: 0 0 6px; }
+.plan p { margin: 6px 0; }
+.plan .btn { width: 100%; }
+.plan-pick { margin-inline-start: 6px; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-size: 16px; line-height: 1; }

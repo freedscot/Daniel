@@ -23,7 +23,7 @@
       openNow: "Open now", closedNow: "Closed now", closedToday: "Closed today", hoursUnknown: "Hours unknown", unconfShort: "unconfirmed",
       kosherBy: "Hechsher", body: "Certified by", level: "Level", status: "Source", lastChecked: "Last checked",
       st_owner_stated: "Stated by the business", st_official: "Official listing", st_third_party: "Third-party only – unconfirmed",
-      st_unconfirmed: "Unconfirmed", st_user_reported: "Reported by the map's author", st_certificate_seen: "Certificate photographed on site", st_google: "Google Maps (updated monthly)", liveBtn: "🕒 Live hours from Google", liveLoading: "Checking Google…", liveNA: "Live hours aren't available for this place.", openNow: "Open now", closedNow: "Closed now", tempClosed: "Google says this place is temporarily closed", validUntil: "Certificate valid until", expired: "expired – check for a new one", st_blog_post: "Hiking the Holyland post", "st_n/a": "—",
+      st_unconfirmed: "Unconfirmed", st_user_reported: "Reported by the map's author", st_certificate_seen: "Certificate photographed on site", st_google: "Google Maps (updated monthly)", planBtn: "🗺️ Plan this day", planPick: "Plan with this", planTitle: "Your hike + coffee day", planShare: "📤 Share the plan on WhatsApp", planToday: "Today", planFri: "Friday", planNote: "Tap ＋ next to another stop to swap it.", planHike: "Hike", planStop: "Stop", planMap: "On the map", liveBtn: "🕒 Live hours from Google", liveLoading: "Checking Google…", liveNA: "Live hours aren't available for this place.", openNow: "Open now", closedNow: "Closed now", tempClosed: "Google says this place is temporarily closed", validUntil: "Certificate valid until", expired: "expired – check for a new one", st_blog_post: "Hiking the Holyland post", "st_n/a": "—",
       hours: "Hours", hoursNote: "Always check before you go.", gmaps: "Google Maps", waze: "Waze", call: "Call", insta: "Instagram", web: "Website",
       dairyMeat: "Dairy/meat", pairings: "Coffee & food within ~15 min", nearbyHikes: "Hikes within ~15 min", findingPairs: "Checking drive times…",
       noPairs: "No kosher stop within 15 minutes' drive.", approxDrive: "approx. – drive times unavailable",
@@ -55,7 +55,7 @@
       openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", closedToday: "סגור היום", hoursUnknown: "שעות לא ידועות", unconfShort: "לא מאומת",
       kosherBy: "כשרות", body: "גוף משגיח", level: "רמה", status: "מקור", lastChecked: "נבדק לאחרונה",
       st_owner_stated: "לפי בעל העסק", st_official: "מקור רשמי", st_third_party: "מקור משני בלבד – לא מאומת",
-      st_unconfirmed: "לא מאומת", st_user_reported: "דיווח של יוצר המפה", st_certificate_seen: "התעודה צולמה במקום", st_google: "גוגל מפות (מתעדכן חודשית)", liveBtn: "🕒 שעות עדכניות מגוגל", liveLoading: "בודק בגוגל…", liveNA: "אין שעות עדכניות למקום הזה.", openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", tempClosed: "לפי גוגל המקום סגור זמנית", validUntil: "תוקף התעודה עד", expired: "פג תוקף – לבדוק אם חודש", st_blog_post: "פוסט ב-Hiking the Holyland", "st_n/a": "—",
+      st_unconfirmed: "לא מאומת", st_user_reported: "דיווח של יוצר המפה", st_certificate_seen: "התעודה צולמה במקום", st_google: "גוגל מפות (מתעדכן חודשית)", planBtn: "🗺️ תכנון היום", planPick: "לתכנן עם זה", planTitle: "יום הטיול והקפה שלך", planShare: "📤 שיתוף התוכנית בוואטסאפ", planToday: "היום", planFri: "שישי", planNote: "לחצו ＋ ליד עצירה אחרת כדי להחליף.", planHike: "מסלול", planStop: "עצירה", planMap: "במפה", liveBtn: "🕒 שעות עדכניות מגוגל", liveLoading: "בודק בגוגל…", liveNA: "אין שעות עדכניות למקום הזה.", openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", tempClosed: "לפי גוגל המקום סגור זמנית", validUntil: "תוקף התעודה עד", expired: "פג תוקף – לבדוק אם חודש", st_blog_post: "פוסט ב-Hiking the Holyland", "st_n/a": "—",
       hours: "שעות פתיחה", hoursNote: "כדאי לבדוק לפני שיוצאים.", gmaps: "גוגל מפות", waze: "וייז", call: "התקשרות", insta: "אינסטגרם", web: "אתר",
       dairyMeat: "חלבי/בשרי", pairings: "קפה ואוכל עד ~15 דק׳ נסיעה", nearbyHikes: "מסלולים עד ~15 דק׳ נסיעה", findingPairs: "בודק זמני נסיעה…",
       noPairs: "אין עצירה כשרה במרחק 15 דקות נסיעה.", approxDrive: "בקירוב – זמני נסיעה לא זמינים",
@@ -488,12 +488,57 @@
     const el = $("#pairs"); if (!el) return;
     if (!list.length) { el.textContent = t("noPairs"); return; }
     el.classList.remove("note");
-    el.innerHTML = (approx ? `<p class="note">${t("approxDrive")}</p>` : "") + list.map(({ x, min, km: k }) => {
+    S.pairList = list; S.pairFor = p.id;
+    el.innerHTML = `<button type="button" class="btn primary plan-btn" data-plan="best">${t("planBtn")}</button><div id="planBox"></div>`
+      + (approx ? `<p class="note">${t("approxDrive")}</p>` : "") + list.map(({ x, min, km: k }) => {
       const fri = isFood(x) ? (openIn(x, 5, "morning") ? `<span class="badge ok">${esc(T[S.lang].daysShort[5])} ✓</span>` : "") : "";
       return `<div class="pair" data-id="${esc(x.id)}"><span>${ico(x)} ${esc(name(x))}${x.setting === "mall" ? ` <span class="badge">🛍️ ${t("inTown")}</span>` : ""}
           <small>${isFood(x) ? `${[x.kashrut_body && x.kashrut_body !== "not stated" ? esc(x.kashrut_body) : "", esc(t(x.kashrut_level || "unconfirmed"))].filter(Boolean).join(" · ")}${kosherOk(x) ? "" : " ?"}` : esc([x.length_km != null ? x.length_km + " " + t("km") : "", x.difficulty].filter(Boolean).join(" · "))}</small></span>
-        <span>${min != null ? `🚗 ${Math.round(min)} ${t("min")}` : `~${k.toFixed(1)} ${t("km")}`} ${fri}</span></div>`;
+        <span>${min != null ? `🚗 ${Math.round(min)} ${t("min")}` : `~${k.toFixed(1)} ${t("km")}`} ${fri}
+          <button type="button" class="plan-pick" data-plan="${esc(x.id)}" aria-label="${t("planPick")}" title="${t("planPick")}">＋</button></span></div>`;
     }).join("");
+  }
+
+  // ---------- plan a day: one hike + one kosher stop, shareable on WhatsApp ----------
+  const LEVEL_RANK = { badatz: 0, rabbanut_mehadrin: 1, rabbanut_regular: 2, other: 3, unconfirmed: 4 };
+  const STATUS_RANK = { certificate_seen: 0, official: 0, user_reported: 1, owner_stated: 2, third_party: 4, unconfirmed: 5 };
+  // The day being planned: Thursday–Saturday → Friday morning (the classic hike + coffee slot), otherwise today.
+  function planDayIdx() { const d = nowIL().day; return d >= 4 ? 5 : d; }
+  function bestPair(list, food) {
+    const day = planDayIdx(), win = day === 5 ? "morning" : "";
+    const score = ({ x, min, km: k }) => food
+      ? (min ?? k * 1.5) - (x.kid_friendly ? 3 : 0)                                         // from a café: nearest hike
+      : (STATUS_RANK[x.kashrut_status] ?? 5) * 4 + (LEVEL_RANK[x.kashrut_level] ?? 4) * 2    // stronger kashrut evidence first
+        + (["cart", "cafe"].includes(x.type) ? 0 : 8) + (x.setting === "mall" ? 30 : 0)     // coffee first, malls last
+        + (openIn(x, day, win) ? 0 : 25) + (min ?? k * 2.5);                                  // open on the planned day, then closest
+    return list.slice().sort((a, b) => score(a) - score(b))[0];
+  }
+  function dayHours(p, d) { const v = p.hours?.by_day?.[DAYKEYS[d]]; return v == null ? "?" : String(v).toLowerCase() === "closed" ? t("closedDay") : v; }
+  function planDay(choice) {
+    const p = S.places.find(x => x.id === S.pairFor), list = S.pairList || [];
+    if (!p || !list.length) return;
+    const pick = choice === "best" ? bestPair(list, isFood(p)) : list.find(o => o.x.id === choice);
+    if (!pick) return;
+    const hike = isFood(p) ? pick.x : p, stop = isFood(p) ? p : pick.x, drive = pick.min != null ? `🚗 ${Math.round(pick.min)} ${t("min")}` : `~${pick.km.toFixed(1)} ${t("km")}`;
+    const today = nowIL().day, kos = [stop.kashrut_body && stop.kashrut_body !== "not stated" ? stop.kashrut_body : "", t(stop.kashrut_level || "unconfirmed")].filter(Boolean).join(" · ");
+    const hikeLine = [hike.length_km != null ? `${hike.length_km} ${t("km")}` : "", hike.difficulty, hike.water_spring ? "💧" : "", hike.kid_friendly ? "👧" : ""].filter(Boolean).join(" · ");
+    const hrs = `${t("planToday")}: ${dayHours(stop, today)}${today !== 5 ? ` · ${t("planFri")}: ${dayHours(stop, 5)}` : ""}`;
+    const sIco = ICON[stop.type] || "☕";
+    const appLink = location.origin + location.pathname;
+    const text = [`🥾 ${name(hike)}${hikeLine ? " – " + hikeLine : ""}`, `Waze: ${linkWaze(hike)}`, "",
+      `${sIco} ${name(stop)} (${drive})`, `${t("kosherBy")}: ${kos}${kosherOk(stop) ? "" : " – " + t("st_unconfirmed")}`, hrs, `Waze: ${linkWaze(stop)}`, "",
+      `${t("planMap")}: ${appLink}#${encodeURIComponent(hike.id)}`].join("\n");
+    $("#planBox").innerHTML = `<div class="plan">
+        <h4>${t("planTitle")}</h4>
+        <p><b>🥾 ${esc(name(hike))}</b><br><small>${esc(hikeLine)}</small></p>
+        <p><b>${ico(stop)} ${esc(name(stop))}</b> <small>(${esc(drive)})</small><br><small>${esc(kos)}${kosherOk(stop) ? "" : " ?"} · ${esc(hrs)}</small></p>
+        <button type="button" class="btn primary" id="planShare">${t("planShare")}</button>
+        <p class="note">${t("planNote")}</p></div>`;
+    $("#planShare").onclick = async () => {
+      try { if (navigator.share) { await navigator.share({ text }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+      window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    };
+    $("#planBox").scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
   // ---------- suggest a place (→ GitHub issue that Claude processes) ----------
@@ -618,7 +663,11 @@
       if (k === "town") f.hideMall = !f.hideMall;
     }));
     $("#list").onclick = e => { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); };
-    $("#detail").addEventListener("click", e => { const c = e.target.closest(".pair"); if (c) openDetail(c.dataset.id); });
+    $("#detail").addEventListener("click", e => {
+      const pl = e.target.closest("[data-plan]");
+      if (pl) { e.stopPropagation(); return planDay(pl.dataset.plan); }
+      const c = e.target.closest(".pair"); if (c) openDetail(c.dataset.id);
+    });
     document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
       document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
       $("#list").classList.toggle("hidden", b.dataset.tab !== "list");
@@ -663,8 +712,9 @@
     const home = { lat: 31.715, lng: 34.99 }, local = S.places.filter(p => km(home, pt(p)) <= 40);
     try { map.fitBounds(L.latLngBounds((local.length ? local : S.places).map(p => [p.lat, p.lng])), { padding: [24, 24] }); } catch { /* keep default view */ }
     let mt; map.on("moveend", () => { if (S.me) return; clearTimeout(mt); mt = setTimeout(() => renderList(S.places.filter(matches).sort((a, b) => sortKey(a) - sortKey(b))), 250); });
-    if (!store.get("seenAbout", false) && !location.search.includes("share_")) openAbout();
-    const hash = decodeURIComponent(location.hash.slice(1)); if (hash) openDetail(hash);
+    const hash = decodeURIComponent(location.hash.slice(1));
+    if (!store.get("seenAbout", false) && !location.search.includes("share_") && !hash) openAbout();
+    if (hash) openDetail(hash);
     handleShare();
     if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
   }
