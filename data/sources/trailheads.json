@@ -1,0 +1,381 @@
+{
+ "tzora-sculpture-trail": {},
+ "nahal-hapirim": {},
+ "har-giora": {
+  "lat": 31.7289,
+  "lng": 35.085,
+  "what": "חניון לילה בר גיורא"
+ },
+ "tayasim-spring": {},
+ "kobi-ruins-trail": {},
+ "nahal-refaim-winter": {},
+ "mount-shalmon": {},
+ "springs-trail-jerusalem": {},
+ "hadassah-trail": {
+  "lat": 31.76462,
+  "lng": 35.14568,
+  "what": "חניית הדסה עין כרם"
+ },
+ "ein-hindak": {
+  "lat": 31.76462,
+  "lng": 35.14568,
+  "what": "חניית הדסה עין כרם"
+ },
+ "ein-sapir-springs": {},
+ "ein-tzova": {
+  "lat": 31.78462,
+  "lng": 35.13058,
+  "what": "חניון היובל"
+ },
+ "ein-kfira": {},
+ "ein-mevasser": {},
+ "beit-zayit-dam": {
+  "lat": 31.76645,
+  "lng": 35.16256,
+  "what": "חניון עין כרם"
+ },
+ "kedoshim-forest": {},
+ "einot-boker": {},
+ "nahal-yitla": {},
+ "nahal-ilan": {},
+ "nahal-halilim": {},
+ "jerusalem-forest": {
+  "lat": 31.79044,
+  "lng": 35.18296,
+  "what": "חניון החרוב העתיק יער ירושלים"
+ },
+ "gazelle-valley": {
+  "lat": 31.7589,
+  "lng": 35.19813,
+  "what": "מגרש חנייה עמק הצבאים"
+ },
+ "nebi-samuel": {},
+ "mount-kitron": {},
+ "mount-sansan": {},
+ "mount-refaim": {},
+ "har-yaale": {},
+ "hike-to-soreq-cave": {},
+ "nahal-hameara": {},
+ "maarat-hateumim": {},
+ "shimshons-cave": {},
+ "nahal-dolev": {},
+ "nahal-zanoah-ein-mata": {},
+ "yishi-forest": {},
+ "hurvat-kiyafeh": {},
+ "tzora-forest-6k": {},
+ "tzora-forest-north": {},
+ "mount-tnufa": {},
+ "midras-ruins": {
+  "lat": 31.66281,
+  "lng": 34.93628,
+  "what": "Park Adulam parking"
+ },
+ "itri-burgin-ruins": {},
+ "tel-adulam": {},
+ "shvil-haelot-britannia": {},
+ "hurvat-tsura-tel-goded": {},
+ "britannia-agrocafe-hike": {},
+ "haruvit-forest": {
+  "lat": 31.73728,
+  "lng": 34.85755,
+  "what": "Parking Haruvit Forest"
+ },
+ "tel-lachish": {},
+ "gevaot-gad": {},
+ "tel-gezer": {},
+ "spring-valley-park-canada": {},
+ "ben-shemen-forest": {},
+ "hulda-forest": {},
+ "hameginim-varda": {},
+ "rosh-tzurim-loop": {},
+ "path-of-the-patriarchs": {},
+ "gevaot-forest": {},
+ "kashuela-farm": {},
+ "jumjum-bat-ayin": {},
+ "biyar-aqueduct": {},
+ "tekoa-canyon": {},
+ "ein-prat": {},
+ "park-adulam-long-walk": {
+  "lat": 31.66281,
+  "lng": 34.93628,
+  "what": "Park Adulam parking"
+ },
+ "hurvat-kayit-adulam": {
+  "lat": 31.66281,
+  "lng": 34.93628,
+  "what": "Park Adulam parking"
+ },
+ "givat-haturmosim": {},
+ "hurvat-itri": {},
+ "britannia-masua-loop": {},
+ "cyclamen-hill-tal-shahar": {},
+ "masarek-sunset": {
+  "lat": 31.79321,
+  "lng": 35.04299,
+  "what": "חניית שמורת המסרק"
+ },
+ "nahal-etziona": {},
+ "shayeret-trail": {},
+ "matta-forest-10k": {},
+ "hurvat-durban": {},
+ "derech-hacaesar-sansan": {},
+ "sansan-ridge": {},
+ "ein-rafah-bike-trail": {},
+ "havat-hagitot-camping": {},
+ "rubinstein-lookout": {},
+ "givat-haselaim": {},
+ "mitzpe-gandhi": {},
+ "cholmoniot-trail": {},
+ "sorek-estuary-palmahim": {},
+ "nahal-lachish-park-ashdod": {},
+ "yarkon-sources": {
+  "lat": 32.11409,
+  "lng": 34.91554,
+  "what": "חניון לילה ירקון"
+ },
+ "shoham-forest": {
+  "lat": 32.00585,
+  "lng": 34.962,
+  "what": "חניון חורש שוהם"
+ },
+ "hith-mystery-and-magic-at-hurvat-loya": {
+  "name_he": "חורבת בית לויה"
+ },
+ "hith-shaharia-forest-5k-loop-trail": {
+  "name_he": "יער המלאכים שחריה"
+ },
+ "hith-little-surprises-in-mrar-hills-national-park": {
+  "name_he": "גן לאומי גבעת מרר"
+ },
+ "hith-springs-trail-in-gush-talmonim": {},
+ "hith-givat-tom-vetomer": {
+  "name_he": "גבעת תום ותומר"
+ },
+ "hith-pura-nature-reserve": {
+  "lat": 31.49331,
+  "lng": 34.77953,
+  "what": "חניון נחל פורה"
+ },
+ "hith-mount-montar-and-mar-saba-in-the-footsteps-of-seir": {
+  "name_he": "מנזר מאר סאבא"
+ },
+ "hith-ein-shaharit-journey-towards-an-oasis": {},
+ "hith-nahal-shiloh-national-park": {},
+ "hith-holot-nitzanim-sand-surfing-beach": {
+  "name_he": "חולות ניצנים",
+  "lat": 31.73752,
+  "lng": 34.6308,
+  "what": "חניון האקליפטוסים ניצן"
+ },
+ "hith-nahal-og-climbing-canyon-walls": {
+  "name_he": "נחל אוג"
+ },
+ "hith-fields-red-flowers-ruhama-badlands": {
+  "name_he": "שמורת ביתרונות רוחמה כורכר"
+ },
+ "hith-holmoniot-autumn-crocus-in-lahav-forest": {
+  "lat": 31.37093,
+  "lng": 34.82608,
+  "what": "חניון להבים חלמוניות"
+ },
+ "hith-a-desert-oasis-at-ein-kelt": {},
+ "hith-park-agamim": {
+  "lat": 31.64653,
+  "lng": 34.56507,
+  "what": "Agamim Park",
+  "name_he": "פארק אגמים"
+ },
+ "hith-holmoniot-in-yatir-forest": {
+  "name_he": "יער יתיר"
+ },
+ "hith-tel-ashkelon-an-ancient-city-on-the-coast": {
+  "lat": 31.66248,
+  "lng": 34.54637,
+  "what": "חניונים ומפעלי תיירות חניון אשקלון בעמ",
+  "name_he": "גן לאומי תל אשקלון"
+ },
+ "hith-holot-zikim-river-to-beach-hike": {
+  "name_he": "שמורת חולות זיקים"
+ },
+ "hith-family-fun-at-tel-afek": {
+  "name_he": "גן לאומי ירקון – מתחם תל אפק (אנטיפטריס)"
+ },
+ "hith-nahal-salvadora-desert-adventure-for-everyone": {},
+ "hith-enot-tsukim-and-the-hidden-reserve": {
+  "name_he": "שמורת טבע עינות צוקים (עין פשחה)"
+ },
+ "hith-sansana-forest-flower-filled-trail": {},
+ "hith-nahal-qumran-and-the-scrolls-trail": {
+  "name_he": "גן לאומי קומראן"
+ },
+ "hith-a-spring-walk-to-ziklag": {
+  "name_he": "תל שרע"
+ },
+ "hith-nahal-david-at-the-ein-gedi-nature-reserve": {},
+ "hith-dodim-cave-hidden-oasis-at-ein-gedi": {
+  "lat": 31.44971,
+  "lng": 35.38513,
+  "what": "חניון מעלה צרויה"
+ },
+ "hith-nahal-dragot-the-circular-route": {
+  "name_he": "נחל דרגות"
+ },
+ "hith-nahal-mishmar-a-beautiful-adventure": {
+  "name_he": "נחל משמר"
+ },
+ "hith-nahal-tzeelim-desert-adventure": {},
+ "hith-mount-tsfira-judean-desert": {
+  "lat": 31.33113,
+  "lng": 35.27853,
+  "what": "חניון לילה בירכת צפירה",
+  "name_he": "בירכת צפירה"
+ },
+ "hith-ein-rashash-israels-most-beautiful-natural-infinit": {},
+ "hith-tel-michal-nature-walk-on-the-coast": {
+  "name_he": "תל מיכל"
+ },
+ "hith-herzliya-wave-breaker-walk": {
+  "name_he": "פארק הרצליה"
+ },
+ "hith-apollonia-seaside-beauty-and-a-crusader-fortress": {
+  "name_he": "גן לאומי אפולוניה"
+ },
+ "hith-the-via-ferrata-masada-challenge": {
+  "name_he": "שביל הנחש"
+ },
+ "hith-crystal-pools-in-nahal-rahaf": {},
+ "hith-havarei-masada-simple-and-beautiful": {
+  "lat": 31.31228,
+  "lng": 35.36475,
+  "what": "חניית מצדה מזרחית",
+  "name_he": "חווארי מצדה"
+ },
+ "hith-beeri-forest-little-loop-trail": {
+  "name_he": "יער בארי",
+  "lat": 31.4282,
+  "lng": 34.49393,
+  "what": "חניית יער בארי"
+ },
+ "hith-hof-hasharon-reserve": {
+  "name_he": "גן לאומי חוף השרון"
+ },
+ "hith-nahal-yaelim-desert-trek": {},
+ "hith-gaash-beach-coastal-trail": {},
+ "hith-from-arad-to-nahal-abuv": {
+  "name_he": "נחל אבוב"
+ },
+ "hith-sartava-an-adventure-through-time": {},
+ "hith-nahal-kina-judean-desert": {
+  "name_he": "נחל קינה"
+ },
+ "hith-nahal-poleg-and-poleg-beach-trail": {
+  "name_he": "שמורת נחל פולג"
+ },
+ "hith-nahal-kanfan": {},
+ "hith-nahal-bokek": {
+  "name_he": "נחל בוקק"
+ },
+ "hith-nahal-habesor-february-flowers": {},
+ "hith-the-dead-sea-1-4-mile-salt-walkway": {
+  "lat": 31.19566,
+  "lng": 35.3623,
+  "what": "Parking"
+ },
+ "hith-through-nahal-yizrach-bokek-to-tsuk-tamrur": {},
+ "hith-nahal-dimona-narcissus-flowers-in-the-desert": {
+  "name_he": "נחל דימונה"
+ },
+ "hith-gibton-springs-national-park": {},
+ "hith-nahal-ashlim-and-azgad-desert-pools-and-ladders": {},
+ "hith-gdor-nature-reserve-trail": {
+  "lat": 32.42604,
+  "lng": 34.87608,
+  "what": "חנייה לשמורת ים גדור"
+ },
+ "hith-adventure-at-nahal-firan-and-nahal-talkid": {},
+ "hith-nahal-peres-trek-to-desert-pools": {},
+ "hith-yerucham-holmonit-trail": {
+  "name_he": "שמורת חלמוניות ירוחם"
+ },
+ "hith-israel-trail-a-coastal-hike-to-hadera-stream": {
+  "lat": 32.46313,
+  "lng": 34.88807,
+  "what": "חניית פארק נחל חדרה"
+ },
+ "hith-the-great-crater-small-fin-and-colored-sands": {},
+ "hith-nahal-tsafit-desert-hike": {},
+ "hith-nahal-tamar-and-nahal-tzafit-desert-canyons": {},
+ "hith-the-great-craterhamakhtesh-hagadol-big-fin-and-col": {},
+ "hith-sand-sea-and-an-ancient-city-caesarea-national-par": {
+  "lat": 32.50199,
+  "lng": 34.89405,
+  "what": "חניון גן לאומי קיסריה"
+ },
+ "hith-nahal-mazar-gev-mazar": {},
+ "hith-maale-akravim-and-nahal-gov-desert-trek": {},
+ "hith-a-waterfall-river-at-ein-aviel": {
+  "name_he": "עין אביאל המפל"
+ },
+ "hith-ramat-hanadiv-ein-tzur": {
+  "lat": 32.55171,
+  "lng": 34.94695,
+  "what": "רמת הנדיב - חניה"
+ },
+ "hith-nahal-teninim-streamside-hike": {
+  "lat": 32.54639,
+  "lng": 34.91616,
+  "what": "חניית שמורת נחל תנינים"
+ },
+ "hith-mount-tzror-and-nahal-tzror-adventure": {},
+ "hith-mount-zin-and-the-potato-field": {
+  "lat": 30.82365,
+  "lng": 35.06364,
+  "what": "חניון לילה - הור ההר"
+ },
+ "hith-full-moon-hike-at-nahal-havarim": {
+  "lat": 30.84202,
+  "lng": 34.76403,
+  "what": "חניון נחל חווארים"
+ },
+ "hith-ramot-menashe-6k-loop-trail": {},
+ "hith-ein-avdat-one-way-trail": {
+  "lat": 30.8198,
+  "lng": 34.75475,
+  "what": "חניון לילה עין עבדת עליון"
+ },
+ "hith-hod-akev-unreal-desert-hike": {
+  "lat": 30.8369,
+  "lng": 34.83255,
+  "what": "חניון חוד עקב"
+ },
+ "hith-zin-valley-12k-loop-trail-to-ein-akev": {
+  "lat": 30.8369,
+  "lng": 34.83255,
+  "what": "חניון חוד עקב"
+ },
+ "hith-ramat-hashofet-springs-trail-ein-rechania": {
+  "lat": 32.62077,
+  "lng": 35.09099,
+  "what": "מפל ריחניה"
+ },
+ "hith-nahal-hashofet-walk-on-the-river": {
+  "lat": 32.63622,
+  "lng": 35.1087,
+  "what": "חניון חרובים, נחל שופט"
+ },
+ "hith-nahal-hamearot-hike-with-prehistoric-man": {
+  "lat": 32.67074,
+  "lng": 34.96464,
+  "what": "חניית שמורת נחל מערות"
+ },
+ "hith-carmel-adventure-nahal-bustan-to-ein-hod": {},
+ "hith-carmel-wandering-nahal-hik-and-alon-spring": {},
+ "hith-through-the-carmel-mountains-kelah-and-oren-riverb": {
+  "lat": 32.74574,
+  "lng": 35.02604,
+  "what": "חניון יום - שוויצריה הקטנה"
+ },
+ "hith-nahal-sfunim-bat-caves-and-wild-beauty": {},
+ "hith-oranit-cave-ein-kedem": {},
+ "hith-ramon-crater-mount-ardon": {}
+}

@@ -460,6 +460,15 @@ for _u in json.loads((ROOT / "data/sources/updates.json").read_text(encoding="ut
         _p["kashrut_note"] = ((_p.get("kashrut_note") or "") + " " + _u["note"]).strip()
         _p["last_checked"] = "2026-12-01"
 
+# Trailhead parking pins and Hebrew names found via Google (scripts/trailheads.py).
+for _id, _t in json.loads((ROOT / "data/sources/trailheads.json").read_text(encoding="utf-8")).items():
+    _p = next((p for p in PLACES if p["id"] == _id), None)
+    if not _p or not _t: continue
+    if "lat" in _t:
+        _p["trailhead_lat"], _p["trailhead_lng"] = _t["lat"], _t["lng"]
+        _p["coords_confidence"] = f"trailhead parking (Google: {_t['what']})"
+    if _t.get("name_he"): _p["name_he"] = _t["name_he"]
+
 # Monthly refresh results (scripts/monthly_refresh.py): Google ids, status/hours, registry expiry dates.
 def _src(n, d):
     f = ROOT / "data/sources" / n
