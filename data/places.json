@@ -16241,6 +16241,88 @@
       "setting": "regular"
     },
     {
+      "id": "tzabas-cholent-ein-kerem",
+      "type": "restaurant",
+      "name_he": "צאבס צ'ולנט",
+      "name_en": "Tzabas Cholent (Ein Kerem)",
+      "lat": 31.76821,
+      "lng": 35.17212,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem (Ein Kerem)",
+      "kashrut_body": "Mehadrin (issuer not named)",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "The business's own menu flyer in its Google photos (Aug 2025) says '…בכשרויות מהודרות!'. (Claude extension photo check, 1 Dec 2026; no certificate found.)",
+      "dairy_meat": "meat (cholent)",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Shabbat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=512849048106916529",
+      "source_urls": [
+        "https://maps.google.com/?cid=512849048106916529"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "ברזיל 2, ירושלים",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "falafel-yeda-bnei-reem",
+      "type": "restaurant",
+      "name_he": "פלאפל ידע",
+      "name_en": "Falafel Yeda (Bnei Re'em)",
+      "lat": 31.76025,
+      "lng": 34.78519,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Shfela / Lachish",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "The owner's promo flyers in its Google photos (Jun 2026) say 'כשר' (no issuer). (Claude extension photo check, 1 Dec 2026; no certificate found.)",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Shabbat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=14677970902664717441",
+      "source_urls": [
+        "https://maps.google.com/?cid=14677970902664717441"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "צומת ראם/מסמיה, בני רא\"ם",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
       "id": "hith-mystery-and-magic-at-hurvat-loya",
       "type": "hike",
       "name_he": "Mystery and Magic at Hurvat Beit Loya",
