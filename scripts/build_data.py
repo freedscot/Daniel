@@ -451,6 +451,15 @@ for _p in PLACES:
         _p["kashrut_note"] = note + " " + (_p.get("kashrut_note") or "")
         _p["source_urls"] = [src] + _p["source_urls"]
 
+# Later findings (owner claims, conflicts, dairy/meat) recorded without rewriting the original entries.
+_by = {p["id"]: p for p in PLACES}
+for _u in json.loads((ROOT / "data/sources/updates.json").read_text(encoding="utf-8")):
+    _p = _by[_u["id"]]
+    _p.update(_u.get("set", {}))
+    if _u.get("note"):
+        _p["kashrut_note"] = ((_p.get("kashrut_note") or "") + " " + _u["note"]).strip()
+        _p["last_checked"] = "2026-12-01"
+
 # Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
 INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
 for _p in PLACES:

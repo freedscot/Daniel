@@ -1,0 +1,23 @@
+[
+ {"id": "cafe-eretz-agur", "set": {"kashrut_status": "owner_stated", "kashrut_body": "Mehadrin (issuer not named on its site)"},
+  "note": "1 Dec 2026: own website says 'עגלת קפה כשרה מהדרין' and Shabbat closed; no certificate photo on Google Maps."},
+ {"id": "lachisha-cart-karmei-katif", "set": {"kashrut_status": "owner_stated", "kashrut_body": "Mehadrin (issuer not named on its site)", "dairy_meat": "dairy (chalav Yisrael per a review)"},
+  "note": "1 Dec 2026: own website (lachisha.co.il) says 'כשרים למהדרין'; its certificate page is empty. No certificate photo on Google Maps."},
+ {"id": "atza-sushi-tzur-hadassah", "set": {"kashrut_status": "owner_stated"},
+  "note": "1 Dec 2026: own website says 'בהשגחת כשרות למהדרין' (issuer not named); Saturday it opens 40 min after Shabbat. No certificate photo on Google Maps."},
+ {"id": "pizza-bella-tzalfon", "set": {"kashrut_status": "owner_stated", "kashrut_body": "Mehadrin (issuer not named)", "dairy_meat": "dairy"},
+  "note": "1 Dec 2026: the menu photo on Google Maps says 'כשר מהדרין' (no issuer)."},
+ {"id": "cafe-nelly", "set": {"dairy_meat": "dairy"},
+  "note": "1 Dec 2026: CONFLICT – its Instagram bio says 'כשר - מועצה אזורית גזר', but a visitor update on Maps (1 yr ago) says 'ללא תעודת כשרות, חלבי בלבד'. No certificate photo."},
+ {"id": "bar-nes", "note": "1 Dec 2026: owner update on Maps (Oct 2026) – open Fridays only. No certificate photo."},
+ {"id": "geona-oz-vegaon", "note": "1 Dec 2026: the Claude extension couldn't find this listing on Google Maps – it may have closed."},
+ {"id": "bishik-mishmar-ayalon", "note": "1 Dec 2026: no certificate photo on Google Maps."},
+ {"id": "kfarit-batabun-berechya", "note": "1 Dec 2026: no certificate photo on Google Maps."},
+ {"id": "lucky-ben-ein-rafa", "set": {"dairy_meat": "meat (from food photos)"}, "note": "1 Dec 2026: no certificate photo; website didn't load."},
+ {"id": "masaeat-kfar-uria", "set": {"dairy_meat": "meat (burgers)"}},
+ {"id": "chirik-soups-grill", "set": {"dairy_meat": "meat"}},
+ {"id": "new-deli-shoeva", "set": {"dairy_meat": "meat"}},
+ {"id": "starving-beit-oved", "set": {"dairy_meat": "meat"}},
+ {"id": "geppetto-bar-giora", "set": {"dairy_meat": "dairy (pizza, pasta)"}, "note": "1 Dec 2026: no certificate in the first Google Maps photos; no website."},
+ {"id": "ranch-house-ein-bokek", "note": "1 Dec 2026: own website – Saturday opens an hour after Shabbat. No certificate photo."}
+]

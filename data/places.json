@@ -220,7 +220,7 @@
       "kashrut_body": "not stated",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "unconfirmed",
-      "kashrut_note": "Owner-verified listing shows no kashrut; a guide site just says 'kosher'.",
+      "kashrut_note": "Owner-verified listing shows no kashrut; a guide site just says 'kosher'. 1 Dec 2026: owner update on Maps (Oct 2026) – open Fridays only. No certificate photo.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
@@ -243,7 +243,7 @@
       "source_urls": [
         "https://coffeetrail.co.il/coffeecart/bar-ness/"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-01",
       "my_notes": "At the Nahal Katlav trailhead.",
       "visited": false,
       "inpa": false,
@@ -756,7 +756,7 @@
       "kashrut_body": "Regional rabbanut (Gezer regional council) – disputed",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "unconfirmed",
-      "kashrut_note": "Sources conflict: CoffeeTrail (owner-verified) and ModiinApp say a regional rabbanut certificate (Gezer). A Google Maps visitor update from about a year ago says 'ללא תעודת כשרות. חלבי בלבד. סגור בשבת.' Check on site.",
+      "kashrut_note": "Sources conflict: CoffeeTrail (owner-verified) and ModiinApp say a regional rabbanut certificate (Gezer). A Google Maps visitor update from about a year ago says 'ללא תעודת כשרות. חלבי בלבד. סגור בשבת.' Check on site. 1 Dec 2026: CONFLICT – its Instagram bio says 'כשר - מועצה אזורית גזר', but a visitor update on Maps (1 yr ago) says 'ללא תעודת כשרות, חלבי בלבד'. No certificate photo.",
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
@@ -779,7 +779,7 @@
       "source_urls": [
         "https://coffeetrail.co.il/coffeecart/nelly/"
       ],
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-01",
       "my_notes": "Thursday and Friday only.",
       "visited": false,
       "inpa": false,
@@ -1365,7 +1365,7 @@
       "kashrut_body": "not stated",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "unconfirmed",
-      "kashrut_note": "Neither Etzion Tourism nor CoffeeTrail shows a hechsher. AI research found 'כשר למהדרין' (Easy) and 'מהדרין גוש עציון' (ChatGPT) – not checked.",
+      "kashrut_note": "Neither Etzion Tourism nor CoffeeTrail shows a hechsher. AI research found 'כשר למהדרין' (Easy) and 'מהדרין גוש עציון' (ChatGPT) – not checked. 1 Dec 2026: the Claude extension couldn't find this listing on Google Maps – it may have closed.",
       "dairy_meat": "dairy (pastries, pizza, per description)",
       "hours": {
         "by_day": {
@@ -1389,7 +1389,7 @@
         "https://etziontour.org.il/item/%D7%92%D7%90%D7%95%D7%A0%D7%94-%D7%A7%D7%A4%D7%94-%D7%91%D7%90%D7%94%D7%91%D7%94/",
         "https://coffeetrail.co.il/coffeecart/25009/"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-01",
       "my_notes": "Inside the Oz VeGaon reserve: playground, wading pool.",
       "visited": false,
       "inpa": false,
@@ -9905,8 +9905,8 @@
       "kashrut_body": "Badatz Beit Yosef (map author thinks so)",
       "kashrut_level": "badatz",
       "kashrut_status": "user_reported",
-      "kashrut_note": "The map's author thinks it is Badatz Beit Yosef but isn't certain (30 Nov 2026). Not in the Ministry registry: Tzur Hadassah falls under the Mateh Yehuda rabbanut, which doesn't publish its list. Check the certificate on the wall.",
-      "dairy_meat": "dairy",
+      "kashrut_note": "The map's author thinks it is Badatz Beit Yosef but isn't certain (30 Nov 2026). Not in the Ministry registry: Tzur Hadassah falls under the Mateh Yehuda rabbanut, which doesn't publish its list. Check the certificate on the wall. 1 Dec 2026: no certificate in the first Google Maps photos; no website.",
+      "dairy_meat": "dairy (pizza, pasta)",
       "hours": {
         "by_day": {
           "sun": null,
@@ -9929,7 +9929,7 @@
         "https://maps.google.com/?cid=6736695935556229444&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
         "https://www.m-yehuda.org.il/"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "my_notes": "Sit-down dairy pizza at Dafna 1, Tzur Hadassah (Google). The earlier 'Bar Giora' address from AI research was wrong.",
       "visited": false,
       "inpa": false,
@@ -10071,10 +10071,10 @@
       "lng": 34.9143,
       "coords_confidence": "exact (Google Maps pin, read with the Claude extension)",
       "area": "Emek HaEla",
-      "kashrut_body": "רבנות מטה יהודה (Rabbanut Mateh Yehuda)",
+      "kashrut_body": "Mehadrin (issuer not named on its site)",
       "kashrut_level": "rabbanut_mehadrin",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Certificate photo in a Google Maps visitor update (by 'Mike'), read via the Claude extension: 'הרבנות מטה יהודה – מחלקת הכשרות', 'תעודת הכשר למהדרין', כשר למהדרין · חלבי, owner חן שקד, cert no. 1255, signed הרב גד אטיאס. Valid ח' סיון – כ\"ח אלול התשפ\"ה (04.06–21.09.2025) – EXPIRED; no newer certificate seen. A visitor update also says 'התעודת כשרות למהדרין מטה יהודה'.",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Certificate photo in a Google Maps visitor update (by 'Mike'), read via the Claude extension: 'הרבנות מטה יהודה – מחלקת הכשרות', 'תעודת הכשר למהדרין', כשר למהדרין · חלבי, owner חן שקד, cert no. 1255, signed הרב גד אטיאס. Valid ח' סיון – כ\"ח אלול התשפ\"ה (04.06–21.09.2025) – EXPIRED; no newer certificate seen. A visitor update also says 'התעודת כשרות למהדרין מטה יהודה'. 1 Dec 2026: own website says 'עגלת קפה כשרה מהדרין' and Shabbat closed; no certificate photo on Google Maps.",
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
@@ -10099,7 +10099,7 @@
         "https://coffeetrail.co.il/coffeecart/cafe-eretz/",
         "https://lh3.googleusercontent.com/grass-cs/AABkmLeRXVOS5tvQLlkfHPHQ5lO5Fvu1PpHEL9HT_7FvlREaWy1ZsW4phOWoFFl82wmjKuKDgMdKALCwDl97YfAPQ2Az9_aS4uz7V6kJWpObcJOXKxMTHTxOBWf6OD-6nUkIpyFId1EqjQFcAo8L=s2000"
       ],
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-01",
       "my_notes": "Café / coffee truck in Moshav Agur; the 'Eretz Kedem' breakfast & events venue is in the same complex (a review there also says Mehadrin).",
       "visited": false,
       "inpa": false,
@@ -14814,7 +14814,7 @@
       "kashrut_body": "Badatz Machpud (per reviews)",
       "kashrut_level": "badatz",
       "kashrut_status": "third_party",
-      "kashrut_note": "Google reviews: 2 yrs ago 'kosher at the Mahfoud level'; 4 yrs ago 'kosher according to Rabbi Mahfod… only the goose liver… only rabbinic'; 8 yrs ago 'kosher and therefore not open on Shabbat'. Not seen on a certificate. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "kashrut_note": "Google reviews: 2 yrs ago 'kosher at the Mahfoud level'; 4 yrs ago 'kosher according to Rabbi Mahfod… only the goose liver… only rabbinic'; 8 yrs ago 'kosher and therefore not open on Shabbat'. Not seen on a certificate. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked). 1 Dec 2026: no certificate photo on Google Maps.",
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
@@ -14978,7 +14978,7 @@
       "kashrut_body": "Mehadrin (issuer not named)",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
-      "kashrut_note": "Google reviews: 4 yrs ago 'Kosher Mehadrin.'; 9 months ago 'strictly kosher'; 5 yrs ago 'kosher dairy food'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "kashrut_note": "Google reviews: 4 yrs ago 'Kosher Mehadrin.'; 9 months ago 'strictly kosher'; 5 yrs ago 'kosher dairy food'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked). 1 Dec 2026: no certificate photo on Google Maps.",
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
@@ -15098,11 +15098,11 @@
       "lng": 34.90843,
       "coords_confidence": "exact (Google Places sweep)",
       "area": "Shfela / Lachish",
-      "kashrut_body": "not stated",
+      "kashrut_body": "Mehadrin (issuer not named on its site)",
       "kashrut_level": "unconfirmed",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Google review (1 yr ago): 'not least – kosher (even Halav Israel)'. Website lachisha.co.il not checked. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
-      "dairy_meat": "dairy",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Google review (1 yr ago): 'not least – kosher (even Halav Israel)'. Website lachisha.co.il not checked. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked). 1 Dec 2026: own website (lachisha.co.il) says 'כשרים למהדרין'; its certificate page is empty. No certificate photo on Google Maps.",
+      "dairy_meat": "dairy (chalav Yisrael per a review)",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15141,8 +15141,8 @@
       "area": "Jerusalem hills",
       "kashrut_body": "Badatz Machpud (per restaurant guide)",
       "kashrut_level": "badatz",
-      "kashrut_status": "third_party",
-      "kashrut_note": "kasher.info lists it as NOT in the Ministry registry, with 'הרב מחפוד' from an outside restaurant guide (checked 1 Dec 2026). Certificate not seen.",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "kasher.info lists it as NOT in the Ministry registry, with 'הרב מחפוד' from an outside restaurant guide (checked 1 Dec 2026). Certificate not seen. 1 Dec 2026: own website says 'בהשגחת כשרות למהדרין' (issuer not named); Saturday it opens 40 min after Shabbat. No certificate photo on Google Maps.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
@@ -15306,8 +15306,8 @@
       "kashrut_body": "not stated",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
-      "kashrut_note": "Google review (לפני חודש): \"למסעדה כי חיפשנו מקום לחגוג לאימי יומולדת 90 עם המשפחה המורחבת במסעדה כשרה. כבר מהשיחה הראשונה בטלפון עם jj הבנו שהגענו למק\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "kashrut_note": "Google review (לפני חודש): \"למסעדה כי חיפשנו מקום לחגוג לאימי יומולדת 90 עם המשפחה המורחבת במסעדה כשרה. כבר מהשיחה הראשונה בטלפון עם jj הבנו שהגענו למק\". Read via the Places API on 1 Dec 2026; certificate not seen. 1 Dec 2026: no certificate photo; website didn't load.",
+      "dairy_meat": "meat (from food photos)",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15470,7 +15470,7 @@
       "kashrut_body": "not stated",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
-      "kashrut_note": "Google review (לפני חודש): \"א מנוסים. את הקינוח קיבלנו על חשבון הבית כפיצוי. גם כאן, למרות מגבלת הכשרות, אפשר לייצר קינוח שוקולד איכותי גם כשהוא פרווה.\". Read via the Places API on 1 Dec 2026; certificate not seen.",
+      "kashrut_note": "Google review (לפני חודש): \"א מנוסים. את הקינוח קיבלנו על חשבון הבית כפיצוי. גם כאן, למרות מגבלת הכשרות, אפשר לייצר קינוח שוקולד איכותי גם כשהוא פרווה.\". Read via the Places API on 1 Dec 2026; certificate not seen. 1 Dec 2026: own website – Saturday opens an hour after Shabbat. No certificate photo.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
@@ -15553,7 +15553,7 @@
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
       "kashrut_note": "Google review (לפני 4 שנים): \"כל טעים חבל על הזמן, מחכים כבר לקיץ להרחבת מגוון המשאיות והאוכל. והכל כשר... אז כמובן שנבוא בשמחה (:\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "dairy_meat": "meat (burgers)",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15594,7 +15594,7 @@
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
       "kashrut_note": "Google review (לפני 3 חודשים): \"ל רם מידי.. ) ולכן המקום פחות מומלץ  לארוחות עסקיות מפגשים או בילוי. הכשרות - \"בית יוסף\". שרותים מצוידים.. והאסלה נקיה אבל\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "dairy_meat": "meat",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15635,7 +15635,7 @@
       "kashrut_level": "unconfirmed",
       "kashrut_status": "third_party",
       "kashrut_note": "Google review (לפני 3 שנים): \"פתוח עד אחרי חצות, מהיר, טעים, מפנק, משביע. האוכל טוב, כשרות טובה, בדרך צמוד לכביש 1. מה כבר אפשר לבקש? הכנפ\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "dairy_meat": "meat",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15672,11 +15672,11 @@
       "lng": 34.92656,
       "coords_confidence": "exact (Google Places)",
       "area": "Shfela / Lachish",
-      "kashrut_body": "not stated",
+      "kashrut_body": "Mehadrin (issuer not named)",
       "kashrut_level": "unconfirmed",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Google review (לפני 5 חודשים): \"פיצה טעימה במיוחד. כשר ופתוח עד 23:00. הצוות איכפתי ודואג. המיקום קצת מו\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Google review (לפני 5 חודשים): \"פיצה טעימה במיוחד. כשר ופתוח עד 23:00. הצוות איכפתי ודואג. המיקום קצת מו\". Read via the Places API on 1 Dec 2026; certificate not seen. 1 Dec 2026: the menu photo on Google Maps says 'כשר מהדרין' (no issuer).",
+      "dairy_meat": "dairy",
       "hours": {
         "by_day": {
           "sun": null,
@@ -15717,7 +15717,7 @@
       "kashrut_level": "rabbanut_regular",
       "kashrut_status": "third_party",
       "kashrut_note": "Google review (לפני 4 שנים): \"טוב, תרשו לי להתחיל בזה שהמסעדה כשרה - כשרות רבנות, כן יש מילקשייק והוא חלבי, אבל זה מצויין\". Read via the Places API on 1 Dec 2026; certificate not seen.",
-      "dairy_meat": "unconfirmed",
+      "dairy_meat": "meat",
       "hours": {
         "by_day": {
           "sun": null,
