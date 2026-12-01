@@ -8016,5 +8016,551 @@
   "seasonal_notes": "",
   "my_notes": "המייסדים 224, מבוא ביתר, 9987800. About 0.3 km from: Loop Trail at Mount Refaim.",
   "visited": false
+ },
+ {
+  "id": "ct-1a7b1d24",
+  "type": "cart",
+  "name_he": "על הואדי - קפה במשתלה",
+  "name_en": "על הואדי - קפה במשתלה",
+  "lat": 32.75447,
+  "lng": 35.29751,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Jezreel / Beit She'an valleys",
+  "kashrut_body": "רבנות עמק יזרעאל",
+  "kashrut_level": "rabbanut_mehadrin",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות מהדרין של רבנות עמק יזרעאל'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-13:00",
+    "mon": "09:00-13:00",
+    "tue": "09:00-13:00",
+    "wed": "09:00-13:00",
+    "thu": "09:00-13:00",
+    "fri": "09:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/al_havadi",
+  "website": null,
+  "phone": "0523114600",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%9C%20%D7%94%D7%95%D7%90%D7%93%D7%99%20-%20%D7%A7%D7%A4%D7%94%20%D7%91%D7%9E%D7%A9%D7%AA%D7%9C%D7%94%20%D7%94%D7%95%D7%A9%D7%A2%D7%99%D7%94",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/al-havadi/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: הושעיה. About 119 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-9570d238",
+  "type": "cart",
+  "name_he": "עיינה AYANA",
+  "name_en": "עיינה AYANA",
+  "lat": 32.47239,
+  "lng": 35.50314,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Jezreel / Beit She'an valleys",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "07:30-13:00",
+    "fri": "07:30-12:30",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/ayana.coffee/",
+  "website": null,
+  "phone": "0525665989",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%99%D7%99%D7%A0%D7%94%20AYANA%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%A2%D7%99%D7%9F%20%D7%94%D7%A0%D7%A6%D7%99%D7%B4%D7%91",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/ayana/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: קיבוץ עין הנצי״ב. About 97 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-53b93733",
+  "type": "cart",
+  "name_he": "ברי",
+  "name_en": "ברי",
+  "lat": 32.44716,
+  "lng": 35.48706,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "רבנות המועצה האזורית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של רבנות המועצה האזורית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "08:00-13:30",
+    "thu": "08:00-13:30",
+    "fri": "08:30-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "יש מרחב מוגן במתחם העגלה"
+  },
+  "instagram": "https://www.instagram.com/bari_coffee.cart/profilecard/",
+  "website": null,
+  "phone": "0528971669",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%A8%D7%99%20%D7%91%D7%99%D7%9B%D7%95%D7%A8%D7%94",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/bari/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: ביכורה. About 94 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-33230d65",
+  "type": "cart",
+  "name_he": "ברטה קפה טבעון",
+  "name_en": "ברטה קפה טבעון",
+  "lat": 32.71638,
+  "lng": 35.10413,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות האזורית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות האזורית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "07:30-22:00",
+    "mon": "07:30-22:00",
+    "tue": "07:30-22:00",
+    "wed": "07:30-22:00",
+    "thu": "07:30-22:00",
+    "fri": "07:30-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/bertacoffetivon",
+  "website": null,
+  "phone": "0553181113",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%A8%D7%98%D7%94%20%D7%A7%D7%A4%D7%94%20%D7%98%D7%91%D7%A2%D7%95%D7%9F%20%D7%A9.%D7%91%20%D7%90%D7%95%D7%A8%D7%91%D7%9A%2010%20%D7%A7%D7%A8%D7%99%D7%AA%20%D7%98%D7%91%D7%A2%D7%95%D7%9F",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/berta-coffe-tivon/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: ש.ב אורבך 10 קרית טבעון. About 112 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-dda36bbe",
+  "type": "cart",
+  "name_he": "בלומס קפה Blooms",
+  "name_en": "בלומס קפה Blooms",
+  "lat": 32.47833,
+  "lng": 34.97877,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "07:00-17:00",
+    "mon": "07:00-19:00",
+    "tue": "07:00-19:00",
+    "wed": "07:00-17:00",
+    "thu": "07:00-19:00",
+    "fri": "07:00-15:30",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/blooms_specialty_coffee/",
+  "website": null,
+  "phone": "0537277829",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%9C%D7%95%D7%9E%D7%A1%20%D7%A7%D7%A4%D7%94%20Blooms%20%D7%97%D7%A8%D7%95%D7%A9%D7%AA%201%20%D7%A4%D7%A8%D7%93%D7%A1%20%D7%97%D7%A0%D7%94",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/blooms/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: חרושת 1 פרדס חנה. About 85 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-d681bb50",
+  "type": "cart",
+  "name_he": "קפה ג'וני",
+  "name_en": "קפה ג'וני",
+  "lat": 32.36696,
+  "lng": 35.51691,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות האזורית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות האזורית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-17:30",
+    "mon": "09:00-17:30",
+    "tue": "09:00-17:30",
+    "wed": "09:00-17:30",
+    "thu": "09:00-17:30",
+    "fri": "09:00-13:30",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/joni_coffee.cart/",
+  "website": null,
+  "phone": "0507411833",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94%20%D7%92%27%D7%95%D7%A0%D7%99%20%D7%9B%D7%91%D7%99%D7%A9%2090%20%D7%9E%D7%95%D7%9C%20%D7%9E%D7%95%D7%A9%D7%91%20%D7%9E%D7%97%D7%95%D7%9C%D7%94",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/coffeejoni/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: כביש 90 מול מושב מחולה. About 88 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-36042cc7",
+  "type": "cart",
+  "name_he": "דוסה - Dusa",
+  "name_en": "דוסה - Dusa",
+  "lat": 32.47663,
+  "lng": 35.41984,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Jezreel / Beit She'an valleys",
+  "kashrut_body": "רב הקיבוץ",
+  "kashrut_level": "other",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של רב הקיבוץ'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "08:00-14:00",
+    "mon": "08:00-14:00",
+    "tue": "closed",
+    "wed": "08:00-14:00",
+    "thu": "08:00-13:00",
+    "fri": "09:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "שימו ❤️"
+  },
+  "instagram": "https://www.instagram.com/dusa_coffee.cart",
+  "website": null,
+  "phone": "0504043011",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%93%D7%95%D7%A1%D7%94%20-%20Dusa%20%D7%A4%D7%A8%D7%97%D7%99%20%D7%94%D7%91%D7%A8%2C%20%D7%9E%D7%A2%D7%9C%D7%94%20%D7%92%D7%9C%D7%91%D7%95%D7%A2",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/dusa/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: פרחי הבר, מעלה גלבוע. About 94 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-f155d163",
+  "type": "cart",
+  "name_he": "הפוכות",
+  "name_en": "הפוכות",
+  "lat": 32.39961,
+  "lng": 34.91405,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "08:00-14:00",
+    "mon": "08:00-14:00",
+    "tue": "08:00-14:00",
+    "wed": "08:00-14:00",
+    "thu": "08:00-14:00",
+    "fri": "08:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/hafuchot/",
+  "website": null,
+  "phone": "0546882224",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A4%D7%95%D7%9B%D7%95%D7%AA%20%D7%94%D7%9E%D7%92%D7%A9%D7%99%D7%9E%D7%99%D7%9D%202%20%D7%97%D7%99%D7%91%D7%AA%20%D7%A6%D7%99%D7%95%D7%9F",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/hafuchot/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: המגשימים 2 חיבת ציון. About 76 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-7baa5fff",
+  "type": "cart",
+  "name_he": "הישראליות",
+  "name_en": "הישראליות",
+  "lat": 32.64499,
+  "lng": 35.35184,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Jezreel / Beit She'an valleys",
+  "kashrut_body": "הרבנות המקומים",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומים'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "08:00-13:00",
+    "tue": "08:00-13:00",
+    "wed": "08:00-13:00",
+    "thu": "08:00-13:00",
+    "fri": "08:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "יום חמישי 1.10.26"
+  },
+  "instagram": "https://www.instagram.com/haisraeliyot",
+  "website": null,
+  "phone": "0545616788",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%95%D7%AA%20%D7%94%D7%96%D7%A8%D7%99%D7%97%D7%94%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%93%D7%91%D7%A8%D7%AA",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/haisraeliyot/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: הזריחה קיבוץ דברת. About 109 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-40afb54b",
+  "type": "cart",
+  "name_he": "המלך בשדה",
+  "name_en": "המלך בשדה",
+  "lat": 32.70042,
+  "lng": 35.14433,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:30-14:00",
+    "mon": "09:30-14:00",
+    "tue": "09:30-14:00",
+    "wed": "09:30-14:00",
+    "thu": "09:30-14:00",
+    "fri": "08:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/hamelech_basadeh",
+  "website": null,
+  "phone": "0549551551",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9C%D7%9A%20%D7%91%D7%A9%D7%93%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%A9%D7%93%D7%95%D7%AA%2C%20%D7%A9%D7%93%D7%94%20%D7%99%D7%A2%D7%A7%D7%91",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/hamelech_basadeh/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: דרך השדות, שדה יעקב. About 110 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-8d903ba0",
+  "type": "cart",
+  "name_he": "הילוש",
+  "name_en": "הילוש",
+  "lat": 32.44191,
+  "lng": 35.48507,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "closed",
+    "fri": "08:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/hilush_coffee",
+  "website": null,
+  "phone": "0527700119",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%99%D7%9C%D7%95%D7%A9%20%D7%A9%D7%93%D7%99%20%D7%AA%D7%A8%D7%95%D7%9E%D7%95%D7%AA%2C%20%D7%9E%D7%A9%D7%A7%209",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/hilush/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: שדי תרומות, משק 9. About 93 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-c0404d00",
+  "type": "cart",
+  "name_he": "אינתה",
+  "name_en": "אינתה",
+  "lat": 31.00738,
+  "lng": 34.78663,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Negev highlands",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "08:00-14:00",
+    "mon": "08:00-14:00",
+    "tue": "08:00-14:00",
+    "wed": "08:00-14:00",
+    "thu": "08:00-14:00",
+    "fri": "08:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/inta_coffee",
+  "website": null,
+  "phone": "0543888089",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%A0%D7%AA%D7%94%20%D7%9E%D7%A9%D7%90%D7%91%D7%99%20%D7%A9%D7%93%D7%94",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/inta/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: משאבי שדה. About 81 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-0d954588",
+  "type": "cart",
+  "name_he": "לאה'לה",
+  "name_en": "לאה'לה",
+  "lat": 32.4838,
+  "lng": 35.00246,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "רבנות המועצה האזורית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של רבנות המועצה האזורית'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "closed",
+    "fri": "08:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "מכינים לכם הכל בעבודת יד באהבה"
+  },
+  "instagram": "https://www.instagram.com/leahlecafe",
+  "website": null,
+  "phone": "0527504564",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9C%D7%90%D7%94%27%D7%9C%D7%94%20%D7%9B%D7%A4%D7%A8%20%D7%A4%D7%99%D7%A0%D7%A1%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%94%D7%A1%D7%9C%D7%99%D7%A7",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/leahlecafe/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: כפר פינס, רחוב הסליק. About 85 km from RBS – a longer day trip.",
+  "visited": false
+ },
+ {
+  "id": "ct-67ae25d0",
+  "type": "cart",
+  "name_he": "הקפה של הטבע",
+  "name_en": "הקפה של הטבע",
+  "lat": 31.21237,
+  "lng": 34.33831,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Northern Negev",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות למהדרין'. Certificate not seen (checked 1 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "closed",
+    "fri": "09:30-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/natures.coffee",
+  "website": null,
+  "phone": "0506858626",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A7%D7%A4%D7%94%20%D7%A9%D7%9C%20%D7%94%D7%98%D7%91%D7%A2%20%D7%9E%D7%95%D7%A9%D7%91%20%D7%A9%D7%93%D7%99%20%D7%90%D7%91%D7%A8%D7%94%D7%9D",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/natures-coffee/"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: מושב שדי אברהם. About 83 km from RBS – a longer day trip.",
+  "visited": false
  }
 ]

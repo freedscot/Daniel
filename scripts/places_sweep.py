@@ -60,6 +60,7 @@ def main():
     ap.add_argument("--max", type=int, default=800)
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--trailheads", action="store_true")
+    ap.add_argument("--min-km", type=float, default=0, help="with --trailheads: only hikes at least this far from RBS")
     a = ap.parse_args()
     towns = {k: v for k, v in TOWNS.items() if not a.towns or k in a.towns.split("|")}
     if a.trailheads:  # search a ~2 km square around every hike trailhead not already inside a search area
@@ -68,6 +69,7 @@ def main():
         towns, seen = {}, []
         for h in P:
             if h["type"] != "hike": continue
+            if a.min_km and ((h["lat"] - 31.715) ** 2 * 111 ** 2 + (h["lng"] - 34.99) ** 2 * 95 ** 2) ** 0.5 < a.min_km: continue
             la, ln = h.get("trailhead_lat") or h["lat"], h.get("trailhead_lng") or h["lng"]
             if inside(la, ln) or any(abs(la - x) < 0.015 and abs(ln - y) < 0.018 for x, y in seen): continue
             seen.append((la, ln)); towns["trailhead: " + h["name_en"][:40]] = (la, ln, 2000)
