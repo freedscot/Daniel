@@ -59,8 +59,18 @@ def main():
     ap.add_argument("--queries", default="")
     ap.add_argument("--max", type=int, default=800)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--trailheads", action="store_true")
     a = ap.parse_args()
     towns = {k: v for k, v in TOWNS.items() if not a.towns or k in a.towns.split("|")}
+    if a.trailheads:  # search a ~2 km square around every hike trailhead not already inside a search area
+        P = json.loads((ROOT / "data/places.json").read_text(encoding="utf-8")); P = P["places"] if isinstance(P, dict) else P
+        inside = lambda la, ln: any(abs(la - t[0]) <= t[2] / 111000 and abs(ln - t[1]) <= t[2] / 95000 for t in TOWNS.values())
+        towns, seen = {}, []
+        for h in P:
+            if h["type"] != "hike": continue
+            la, ln = h.get("trailhead_lat") or h["lat"], h.get("trailhead_lng") or h["lng"]
+            if inside(la, ln) or any(abs(la - x) < 0.015 and abs(ln - y) < 0.018 for x, y in seen): continue
+            seen.append((la, ln)); towns["trailhead: " + h["name_en"][:40]] = (la, ln, 2000)
     queries = a.queries.split(",") if a.queries else QUERIES
     found = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     calls = [0]

@@ -15131,6 +15131,129 @@
       "setting": "regular"
     },
     {
+      "id": "atza-sushi-tzur-hadassah",
+      "type": "restaurant",
+      "name_he": "אצה סושי בר",
+      "name_en": "Atza Sushi Bar (Tzur Hadassah)",
+      "lat": 31.71987,
+      "lng": 35.08987,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "Badatz Machpud (per restaurant guide)",
+      "kashrut_level": "badatz",
+      "kashrut_status": "third_party",
+      "kashrut_note": "kasher.info lists it as NOT in the Ministry registry, with 'הרב מחפוד' from an outside restaurant guide (checked 1 Dec 2026). Certificate not seen.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=5105296271181964316&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://maps.google.com/?cid=5105296271181964316&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "דרור 2, צור הדסה, 9987500. About 0.8 km from: Mount Kitron – Tzur Hadassa.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "salento-cafe-odim",
+      "type": "cafe",
+      "name_he": "סלנטו קפה",
+      "name_en": "Salento Café (Odim)",
+      "lat": 32.26675,
+      "lng": 34.84616,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Sharon / coast",
+      "kashrut_body": "Rabbanut (not named)",
+      "kashrut_level": "rabbanut_regular",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "The business's own Google listing says 'כשר בהשגחת הרבנות' (1 Dec 2026). Mehadrin not stated.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=1131290826965617841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://maps.google.com/?cid=1131290826965617841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "כשר בהשגחת הרבנות, Harimon St 1, Udim. About 1.0 km from: Nahal Poleg and Poleg Beach Trail.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "sea-cafe-gaash",
+      "type": "cafe",
+      "name_he": "סי קפה געש",
+      "name_en": "Sea Café (Ga'ash)",
+      "lat": 32.22559,
+      "lng": 34.82997,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Sharon / coast",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "The business's own Google name includes 'כשר' (1 Dec 2026). Issuer not stated.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=18178997941243335378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "source_urls": [
+        "https://maps.google.com/?cid=18178997941243335378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "רחוב געש 1, געש, 60990. About 1.1 km from: Ga’ash Beach Coastal Trail.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
       "id": "hith-mystery-and-magic-at-hurvat-loya",
       "type": "hike",
       "name_he": "Mystery and Magic at Hurvat Beit Loya",
