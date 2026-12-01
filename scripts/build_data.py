@@ -469,6 +469,11 @@ for _id, _t in json.loads((ROOT / "data/sources/trailheads.json").read_text(enco
         _p["coords_confidence"] = f"trailhead parking (Google: {_t['what']})"
     if _t.get("name_he"): _p["name_he"] = _t["name_he"]
 
+# English names for places whose sources only give Hebrew.
+for _id, _en in json.loads((ROOT / "data/sources/names_en.json").read_text(encoding="utf-8")).items():
+    _p = next((p for p in PLACES if p["id"] == _id), None)
+    if _p: _p["name_en"] = _en
+
 # Monthly refresh results (scripts/monthly_refresh.py): Google ids, status/hours, registry expiry dates.
 def _src(n, d):
     f = ROOT / "data/sources" / n
