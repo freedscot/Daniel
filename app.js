@@ -641,7 +641,9 @@
       S.places = (await r.json()).places;
     } catch { $("#list").innerHTML = `<p class="empty">Couldn't load data/places.json</p>`; return; }
     renderFilters(); syncQuick(); render();
-    try { map.fitBounds(L.latLngBounds(S.places.map(p => [p.lat, p.lng])), { padding: [24, 24] }); } catch { /* keep default view */ }
+    // Open on the home area (places within ~40 km of Ramat Beit Shemesh); the far day-trips are a zoom-out away.
+    const home = { lat: 31.715, lng: 34.99 }, local = S.places.filter(p => km(home, pt(p)) <= 40);
+    try { map.fitBounds(L.latLngBounds((local.length ? local : S.places).map(p => [p.lat, p.lng])), { padding: [24, 24] }); } catch { /* keep default view */ }
     let mt; map.on("moveend", () => { if (S.me) return; clearTimeout(mt); mt = setTimeout(() => renderList(S.places.filter(matches).sort((a, b) => sortKey(a) - sortKey(b))), 250); });
     if (!store.get("seenAbout", false) && !location.search.includes("share_")) openAbout();
     const hash = decodeURIComponent(location.hash.slice(1)); if (hash) openDetail(hash);
