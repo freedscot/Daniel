@@ -160,7 +160,9 @@
   "name_he": "מנזר מאר סאבא"
  },
  "hith-ein-shaharit-journey-towards-an-oasis": {},
- "hith-nahal-shiloh-national-park": {},
+ "hith-nahal-shiloh-national-park": {
+  "name_he": "נחל שילה"
+ },
  "hith-holot-nitzanim-sand-surfing-beach": {
   "name_he": "חולות ניצנים",
   "lat": 31.73752,
@@ -215,7 +217,8 @@
  "hith-dodim-cave-hidden-oasis-at-ein-gedi": {
   "lat": 31.44971,
   "lng": 35.38513,
-  "what": "חניון מעלה צרויה"
+  "what": "חניון מעלה צרויה",
+  "name_he": "מערת הדודים – עין גדי"
  },
  "hith-nahal-dragot-the-circular-route": {
   "name_he": "נחל דרגות"
@@ -271,17 +274,23 @@
  "hith-nahal-poleg-and-poleg-beach-trail": {
   "name_he": "שמורת נחל פולג"
  },
- "hith-nahal-kanfan": {},
+ "hith-nahal-kanfan": {
+  "name_he": "נחל כנפן"
+ },
  "hith-nahal-bokek": {
   "name_he": "נחל בוקק"
  },
- "hith-nahal-habesor-february-flowers": {},
+ "hith-nahal-habesor-february-flowers": {
+  "name_he": "נחל הבשור – פריחה בפברואר"
+ },
  "hith-the-dead-sea-1-4-mile-salt-walkway": {
   "lat": 31.19566,
   "lng": 35.3623,
   "what": "Parking"
  },
- "hith-through-nahal-yizrach-bokek-to-tsuk-tamrur": {},
+ "hith-through-nahal-yizrach-bokek-to-tsuk-tamrur": {
+  "name_he": "נחל יזרח ובוקק לצוק תמרור"
+ },
  "hith-nahal-dimona-narcissus-flowers-in-the-desert": {
   "name_he": "נחל דימונה"
  },
@@ -312,7 +321,9 @@
   "what": "חניון גן לאומי קיסריה"
  },
  "hith-nahal-mazar-gev-mazar": {},
- "hith-maale-akravim-and-nahal-gov-desert-trek": {},
+ "hith-maale-akravim-and-nahal-gov-desert-trek": {
+  "name_he": "מעלה עקרבים ונחל גוב"
+ },
  "hith-a-waterfall-river-at-ein-aviel": {
   "name_he": "עין אביאל המפל"
  },
@@ -346,7 +357,8 @@
  "hith-hod-akev-unreal-desert-hike": {
   "lat": 30.8369,
   "lng": 34.83255,
-  "what": "חניון חוד עקב"
+  "what": "חניון חוד עקב",
+  "name_he": "הוד עקב"
  },
  "hith-zin-valley-12k-loop-trail-to-ein-akev": {
   "lat": 30.8369,
@@ -377,5 +389,7 @@
  },
  "hith-nahal-sfunim-bat-caves-and-wild-beauty": {},
  "hith-oranit-cave-ein-kedem": {},
- "hith-ramon-crater-mount-ardon": {}
+ "hith-ramon-crater-mount-ardon": {
+  "name_he": "הר ארדון – מכתש רמון"
+ }
 }
