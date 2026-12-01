@@ -6,7 +6,7 @@
   const T = {
     en: {
       appName: "Coffee & Tiyul", search: "Search places or towns", qAll: "All", qFood: "☕ Coffee & food", qHike: "🥾 Hikes",
-      qFri: "Open Fri morning", qTown: "🛍️ Hide malls", inTown: "mall", qNear: "📍 Near me", tabList: "List", tabFilters: "Filters",
+      qFri: "Open Fri morning", qTown: "🛍️ Hide malls", inTown: "mall", certBtn: "📷 Seen the certificate? Send a photo", certHelp: "Opens WhatsApp – attach the photo of the kashrut certificate on the wall.", certMsg: (n, id) => `Kashrut certificate for "${n}" (map id: ${id}) – photo attached`, qNear: "📍 Near me", tabList: "List", tabFilters: "Filters",
       count: n => `${n} places`, none: "Nothing matches these filters.",
       fType: "Type", cart: "Coffee cart", cafe: "Café", food_truck: "Food truck", restaurant: "Restaurant", hike: "Hike",
       fArea: "Area", anyArea: "All areas", fKosher: "Kashrut level", badatz: "Badatz", rabbanut_mehadrin: "Rabbanut Mehadrin",
@@ -38,7 +38,7 @@
     },
     he: {
       appName: "טיול וקפה", search: "חיפוש מקום או יישוב", qAll: "הכל", qFood: "☕ קפה ואוכל", qHike: "🥾 טיולים",
-      qFri: "פתוח שישי בבוקר", qTown: "🛍️ בלי קניונים", inTown: "קניון", qNear: "📍 קרוב אליי", tabList: "רשימה", tabFilters: "סינון",
+      qFri: "פתוח שישי בבוקר", qTown: "🛍️ בלי קניונים", inTown: "קניון", certBtn: "📷 ראיתם את התעודה? שלחו תמונה", certHelp: "נפתח וואטסאפ – צרפו תמונה של תעודת הכשרות שעל הקיר.", certMsg: (n, id) => `תעודת כשרות של "${n}" (מזהה במפה: ${id}) – תמונה מצורפת`, qNear: "📍 קרוב אליי", tabList: "רשימה", tabFilters: "סינון",
       count: n => `${n} מקומות`, none: "אין תוצאות לסינון הזה.",
       fType: "סוג", cart: "עגלת קפה", cafe: "בית קפה", food_truck: "פודטראק", restaurant: "מסעדה", hike: "מסלול",
       fArea: "אזור", anyArea: "כל האזורים", fKosher: "רמת כשרות", badatz: "בד\"ץ", rabbanut_mehadrin: "רבנות מהדרין",
@@ -428,7 +428,9 @@
         ${row("body", p.kashrut_body)}${row("level", t(p.kashrut_level || "unconfirmed"))}
         <dt>${t("status")}</dt><dd><span class="badge ${kosherOk(p) ? "ok" : "warn"}">${esc(t("st_" + p.kashrut_status))}</span></dd>
         ${p.kashrut_valid_until ? `<dt>${t("validUntil")}</dt><dd>${esc(p.kashrut_valid_until)}${p.kashrut_valid_until < new Date().toISOString().slice(0, 10) ? ` <span class="badge bad">⚠️ ${t("expired")}</span>` : ""}</dd>` : ""}${row("dairyMeat", p.dairy_meat)}${row("lastChecked", p.last_checked)}</dl>
-        ${p.kashrut_note ? `<p class="note">${esc(p.kashrut_note)}</p>` : ""}</div>` : "";
+        ${p.kashrut_note ? `<p class="note">${esc(p.kashrut_note)}</p>` : ""}
+        ${!["certificate_seen", "official"].includes(p.kashrut_status) || (p.kashrut_valid_until && p.kashrut_valid_until < new Date().toISOString().slice(0, 10))
+          ? `<button type="button" class="btn cert-btn" id="certBtn">${t("certBtn")}</button><input type="file" id="certFile" accept="image/*" capture="environment" hidden><p class="note">${t("certHelp")}</p>` : ""}</div>` : "";
     const hours = food || p.hours?.status === "official" ? `<div class="box"><h4>${t("hours")} ${os ? `<span class="badge ${os.cls}">${esc(os.txt)}</span>` : ""}</h4>
         ${hoursTable(p)}<p class="note">${t("status")}: ${esc(t("st_" + (p.hours?.status || "unconfirmed")))} · ${t("lastChecked")}: ${esc(p.last_checked)}. ${p.hours?.notes ? esc(p.hours.notes) + " " : ""}${t("hoursNote")}</p></div>` : "";
     const trail = !food ? `<div class="box"><h4>${t("trail")}</h4><dl class="kv">
@@ -457,6 +459,7 @@
         <p class="note">${t("coords")}: ${c.lat.toFixed(5)}, ${c.lng.toFixed(5)} — ${esc(p.coords_confidence || "")}</p></div>`;
     $("#detail").classList.remove("hidden"); $("#detail").scrollTop = 0;
     $("#closeDetail").onclick = closeDetail;
+    if ($("#certBtn")) { $("#certBtn").onclick = () => $("#certFile").click(); $("#certFile").onchange = e => sendCertificate(p, e.target.files[0]); }
     $("#visitedBox").onchange = e => { saveMine(p.id, { visited: e.target.checked }); render(); };
     $("#myNote").oninput = e => saveMine(p.id, { note: e.target.value });
     loadPairs(p);
@@ -504,6 +507,16 @@
     const title = `Add place: ${handle ? "@" + handle : isMaps && firstLine ? firstLine + " (Google Maps)" : link}`;
     const body = `Link: ${link}\n\nNotes: ${$("#sgNotes").value.trim() || "-"}\n\nRequested from the Coffee & Tiyul app on ${new Date().toISOString().slice(0, 10)}.\nClaude: follow .claude/skills/add-place/SKILL.md.`;
     window.open(`https://github.com/${repo}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+  }
+  // Send a photo of a place's kashrut certificate: share the photo straight to WhatsApp where the phone supports it,
+  // otherwise open WhatsApp with the message ready and let the user attach the photo there.
+  async function sendCertificate(p, file) {
+    const text = t("certMsg")(name(p), p.id) + "\n" + location.origin + location.pathname;
+    try {
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; }
+    } catch (e) { if (e && e.name === "AbortError") return; }
+    const num = ((window.APP_CONFIG || {}).suggestWhatsApp || "").replace(/[^0-9]/g, "");
+    window.open(`https://wa.me/${num}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   }
   function sendWhatsApp() {
     const link = $("#sgLink").value.trim(), notes = $("#sgNotes").value.trim();

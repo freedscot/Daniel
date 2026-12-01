@@ -209,3 +209,5 @@ dialog#about ul { padding-inline-start: 18px; margin: 4px 0; }
 /* The map must always lay out left-to-right: in Hebrew (dir=rtl) the Google base map otherwise
    renders shifted under the pins and leaves part of the screen blank. */
 #map, #map .leaflet-pane, #map .leaflet-gl-layer, #map .leaflet-google-mutant { direction: ltr; }
+
+.cert-btn { width: 100%; margin-top: 10px; }
