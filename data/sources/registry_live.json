@@ -1,0 +1,266 @@
+{
+ "napolitanit-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "yani-rosh-tzurim": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "bagel-cafe-efrat": {
+  "official": true,
+  "valid": null,
+  "level": null,
+  "checked": "2026-12-01"
+ },
+ "scoop-cafe-efrat": {
+  "official": true,
+  "valid": null,
+  "level": null,
+  "checked": "2026-12-01"
+ },
+ "katzefet-efrat": {
+  "official": true,
+  "valid": null,
+  "level": null,
+  "checked": "2026-12-01"
+ },
+ "b-fresh-harel-mall": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "luciana-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "teller-bakery-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "senses-bar-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "roladin-harel-mall": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "roladin-rami-levy-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "bar-bresco-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "cafe-paris-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "aroma-azrieli-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "biga-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "bagel-cafe-azrieli-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "jacobs-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "deja-vu-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "mocha-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "cafe-nof-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "english-cake-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "ana-bakery-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "bleecker-bakery-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "halechem-shel-tomer-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "perlin-cake-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "pralines-yishpro-modiin": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "waffle-bar-efrat": {
+  "official": true,
+  "valid": null,
+  "level": null,
+  "checked": "2026-12-01"
+ },
+ "english-cake-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "mifgash-hashech-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "david-laor-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "hummous-eliyahu-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "mevaseret-e083af": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "hapizzeria-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "burger-market-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "prego-pizza-mevasseret-zion-mevaseret": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "pinati-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "lechem-talmi-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "talcake-tekoa": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "lechmasha-tekoa": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "madeleine-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "meshek-48-rosh-tzurim": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "bar-bara-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "רגיל ",
+  "checked": "2026-12-01"
+ },
+ "jusri-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ },
+ "tziona-kfar-etzion": {
+  "official": true,
+  "valid": "2026-12-31",
+  "level": "מהדרין ",
+  "checked": "2026-12-01"
+ }
+}

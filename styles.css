@@ -211,3 +211,4 @@ dialog#about ul { padding-inline-start: 18px; margin: 4px 0; }
 #map, #map .leaflet-pane, #map .leaflet-gl-layer, #map .leaflet-google-mutant { direction: ltr; }
 
 .cert-btn { width: 100%; margin-top: 10px; }
+.live-btn { width: 100%; margin: 6px 0; }

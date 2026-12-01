@@ -23,7 +23,7 @@
       openNow: "Open now", closedNow: "Closed now", closedToday: "Closed today", hoursUnknown: "Hours unknown", unconfShort: "unconfirmed",
       kosherBy: "Hechsher", body: "Certified by", level: "Level", status: "Source", lastChecked: "Last checked",
       st_owner_stated: "Stated by the business", st_official: "Official listing", st_third_party: "Third-party only – unconfirmed",
-      st_unconfirmed: "Unconfirmed", st_user_reported: "Reported by the map's author", st_certificate_seen: "Certificate photographed on site", validUntil: "Certificate valid until", expired: "expired – check for a new one", st_blog_post: "Hiking the Holyland post", "st_n/a": "—",
+      st_unconfirmed: "Unconfirmed", st_user_reported: "Reported by the map's author", st_certificate_seen: "Certificate photographed on site", st_google: "Google Maps (updated monthly)", liveBtn: "🕒 Live hours from Google", liveLoading: "Checking Google…", liveNA: "Live hours aren't available for this place.", openNow: "Open now", closedNow: "Closed now", tempClosed: "Google says this place is temporarily closed", validUntil: "Certificate valid until", expired: "expired – check for a new one", st_blog_post: "Hiking the Holyland post", "st_n/a": "—",
       hours: "Hours", hoursNote: "Always check before you go.", gmaps: "Google Maps", waze: "Waze", call: "Call", insta: "Instagram", web: "Website",
       dairyMeat: "Dairy/meat", pairings: "Coffee & food within ~15 min", nearbyHikes: "Hikes within ~15 min", findingPairs: "Checking drive times…",
       noPairs: "No kosher stop within 15 minutes' drive.", approxDrive: "approx. – drive times unavailable",
@@ -55,7 +55,7 @@
       openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", closedToday: "סגור היום", hoursUnknown: "שעות לא ידועות", unconfShort: "לא מאומת",
       kosherBy: "כשרות", body: "גוף משגיח", level: "רמה", status: "מקור", lastChecked: "נבדק לאחרונה",
       st_owner_stated: "לפי בעל העסק", st_official: "מקור רשמי", st_third_party: "מקור משני בלבד – לא מאומת",
-      st_unconfirmed: "לא מאומת", st_user_reported: "דיווח של יוצר המפה", st_certificate_seen: "התעודה צולמה במקום", validUntil: "תוקף התעודה עד", expired: "פג תוקף – לבדוק אם חודש", st_blog_post: "פוסט ב-Hiking the Holyland", "st_n/a": "—",
+      st_unconfirmed: "לא מאומת", st_user_reported: "דיווח של יוצר המפה", st_certificate_seen: "התעודה צולמה במקום", st_google: "גוגל מפות (מתעדכן חודשית)", liveBtn: "🕒 שעות עדכניות מגוגל", liveLoading: "בודק בגוגל…", liveNA: "אין שעות עדכניות למקום הזה.", openNow: "פתוח עכשיו", closedNow: "סגור עכשיו", tempClosed: "לפי גוגל המקום סגור זמנית", validUntil: "תוקף התעודה עד", expired: "פג תוקף – לבדוק אם חודש", st_blog_post: "פוסט ב-Hiking the Holyland", "st_n/a": "—",
       hours: "שעות פתיחה", hoursNote: "כדאי לבדוק לפני שיוצאים.", gmaps: "גוגל מפות", waze: "וייז", call: "התקשרות", insta: "אינסטגרם", web: "אתר",
       dairyMeat: "חלבי/בשרי", pairings: "קפה ואוכל עד ~15 דק׳ נסיעה", nearbyHikes: "מסלולים עד ~15 דק׳ נסיעה", findingPairs: "בודק זמני נסיעה…",
       noPairs: "אין עצירה כשרה במרחק 15 דקות נסיעה.", approxDrive: "בקירוב – זמני נסיעה לא זמינים",
@@ -432,6 +432,8 @@
         ${!["certificate_seen", "official"].includes(p.kashrut_status) || (p.kashrut_valid_until && p.kashrut_valid_until < new Date().toISOString().slice(0, 10))
           ? `<button type="button" class="btn cert-btn" id="certBtn">${t("certBtn")}</button><input type="file" id="certFile" accept="image/*" capture="environment" hidden><p class="note">${t("certHelp")}</p>` : ""}</div>` : "";
     const hours = food || p.hours?.status === "official" ? `<div class="box"><h4>${t("hours")} ${os ? `<span class="badge ${os.cls}">${esc(os.txt)}</span>` : ""}</h4>
+        ${p.temp_closed ? `<p class="warnbox">⚠️ ${t("tempClosed")} (${esc(p.temp_closed)})</p>` : ""}
+        ${p.google_place_id && (window.APP_CONFIG || {}).googleMapsKey ? `<button type="button" class="btn live-btn" id="liveBtn">${t("liveBtn")}</button><div id="liveHours" class="note"></div>` : ""}
         ${hoursTable(p)}<p class="note">${t("status")}: ${esc(t("st_" + (p.hours?.status || "unconfirmed")))} · ${t("lastChecked")}: ${esc(p.last_checked)}. ${p.hours?.notes ? esc(p.hours.notes) + " " : ""}${t("hoursNote")}</p></div>` : "";
     const trail = !food ? `<div class="box"><h4>${t("trail")}</h4><dl class="kv">
         ${row("length", p.length_text ? p.length_text + " " + t("km") : p.length_km != null ? p.length_km + " " + t("km") : "")}
@@ -459,6 +461,7 @@
         <p class="note">${t("coords")}: ${c.lat.toFixed(5)}, ${c.lng.toFixed(5)} — ${esc(p.coords_confidence || "")}</p></div>`;
     $("#detail").classList.remove("hidden"); $("#detail").scrollTop = 0;
     $("#closeDetail").onclick = closeDetail;
+    if ($("#liveBtn")) $("#liveBtn").onclick = () => liveHours(p);
     if ($("#certBtn")) { $("#certBtn").onclick = () => $("#certFile").click(); $("#certFile").onchange = e => sendCertificate(p, e.target.files[0]); }
     $("#visitedBox").onchange = e => { saveMine(p.id, { visited: e.target.checked }); render(); };
     $("#myNote").oninput = e => saveMine(p.id, { note: e.target.value });
@@ -510,6 +513,21 @@
   }
   // Send a photo of a place's kashrut certificate: share the photo straight to WhatsApp where the phone supports it,
   // otherwise open WhatsApp with the message ready and let the user attach the photo there.
+  // Live hours: one Places API lookup, only when the button is tapped (keeps it inside Google's free monthly allowance).
+  async function liveHours(p) {
+    const el = $("#liveHours"); el.textContent = t("liveLoading");
+    try {
+      const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(p.google_place_id)}?languageCode=${S.lang === "he" ? "he" : "en"}`,
+        { headers: { "X-Goog-Api-Key": window.APP_CONFIG.googleMapsKey, "X-Goog-FieldMask": "currentOpeningHours,regularOpeningHours,businessStatus" } });
+      if (!r.ok) throw new Error(r.status);
+      const j = await r.json(), h = j.currentOpeningHours || j.regularOpeningHours;
+      const lines = [];
+      if (j.businessStatus && j.businessStatus !== "OPERATIONAL") lines.push(`⚠️ ${esc(j.businessStatus === "CLOSED_TEMPORARILY" ? t("tempClosed") : j.businessStatus)}`);
+      if (h && "openNow" in h) lines.push(`<span class="badge ${h.openNow ? "ok" : "bad"}">${t(h.openNow ? "openNow" : "closedNow")}</span>`);
+      (h?.weekdayDescriptions || []).forEach(d => lines.push(esc(d)));
+      el.innerHTML = lines.length ? lines.join("<br>") : esc(t("liveNA"));
+    } catch { el.textContent = t("liveNA"); }
+  }
   async function sendCertificate(p, file) {
     const text = t("certMsg")(name(p), p.id) + "\n" + location.origin + location.pathname;
     try {

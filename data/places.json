@@ -41,7 +41,8 @@
       "my_notes": "5 min drive from Beit Shemesh (own site).",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJuXSzEwDFAhURKrqNyn-5yNU"
     },
     {
       "id": "mamo-tzur-hadassah",
@@ -123,7 +124,9 @@
       "my_notes": "Nahal Sorek 82, Tal Shahar. Friday market day when open.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJLZDEIU3HAhURZ6RgsYWoPnE",
+      "temp_closed": "2026-12-01"
     },
     {
       "id": "cafe-la-maya",
@@ -142,15 +145,15 @@
       "hours": {
         "by_day": {
           "sun": "closed",
-          "mon": "07:30-16:00",
-          "tue": "07:30-16:00",
-          "wed": "07:30-16:00",
-          "thu": "07:30-16:00",
-          "fri": "08:00-15:00",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "09:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Easy.co.il listing."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/cafe_la_maya/",
@@ -165,7 +168,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJo_OV72fHAhURuMHUhvcwX3o"
     },
     {
       "id": "babustan-kfar-uria",
@@ -206,7 +210,8 @@
       "my_notes": "Warning: 'Farm Cafe' in the same Eretz Tova compound is a SEPARATE business, open on Shabbat only, with no hechsher listed.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJnRNWLmjHAhUR2_PW8cg_z3k"
     },
     {
       "id": "bar-nes",
@@ -370,7 +375,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJeyMO0YnLAhURh_m-17zRanw"
     },
     {
       "id": "juha-har-gilo",
@@ -453,7 +459,8 @@
       "my_notes": "Full gluten-free menu, kept separate. Near Beit Guvrin. Note: one Google review (about a year old) says it is open on Shabbat – this conflicts with its Saturday-closed hours and may refer to another place; check the certificate.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJgcFxe_LrAhURM7Ro4Is1jXc"
     },
     {
       "id": "cafe-nachshon",
@@ -495,7 +502,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-09-10",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJjwicYpzPAhUR5K_cZItae_I"
     },
     {
       "id": "galita-tzuba",
@@ -536,7 +544,8 @@
       "my_notes": "A chocolate factory with a chocolate shop and workshops, plus the coffee cart – a great stop with kids. Next to Ein Hemed and Sataf. Hours shown are the coffee cart's; Google lists the chocolate shop as Sun–Thu 10–15, Fri 10–14. The entrance sign says 'כשר למהדרין' without naming the issuer.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZZp13LjRAhUR8XdnB8xzPZw"
     },
     {
       "id": "machtipatly-ora",
@@ -618,7 +627,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ2zShkxfZAhURnz9LyxjdZZU"
     },
     {
       "id": "pastatria-har-herzl",
@@ -659,7 +669,8 @@
       "my_notes": "At the Red Sculpture plaza. Closed Fridays.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJi6Nr2H3XAhURwaHyPPkecpI"
     },
     {
       "id": "tanto-shilat",
@@ -701,7 +712,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-09-12",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJqTrPwJbNAhURxALlC2lvMN0"
     },
     {
       "id": "mona-cafe",
@@ -742,7 +754,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJfyvCiHnJAhUR2Kvg-ozLy94"
     },
     {
       "id": "cafe-nelly",
@@ -783,7 +796,8 @@
       "my_notes": "Thursday and Friday only.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ7-BCnHjJAhURFUP1MDdvYdM"
     },
     {
       "id": "ein-mata-ein-tanur",
@@ -1269,7 +1283,8 @@
       "visited": false,
       "inpa": false,
       "setting": "regular",
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "google_place_id": "ChIJKZQRg1IVAhURIbZC02yr7j8"
     },
     {
       "id": "baba-yaga-sde-boaz",
@@ -1351,7 +1366,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJw-7nWCPZAhURLjqJJX_73t8",
+      "temp_closed": "2026-12-01"
     },
     {
       "id": "geona-oz-vegaon",
@@ -1436,7 +1453,8 @@
       "visited": false,
       "inpa": false,
       "setting": "regular",
-      "kashrut_valid_until": "2026-12-31"
+      "kashrut_valid_until": "2026-12-31",
+      "google_place_id": "ChIJodr1Qw0zHRURKvfKtud-iMU"
     },
     {
       "id": "lachmasha-tekoa",
@@ -1477,7 +1495,8 @@
       "my_notes": "Sourdough bakery and village cafe looking out over the desert.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJDVuZFcsnAxUR3Nxh5CNpzlg"
     },
     {
       "id": "soreq-cave",
@@ -8158,7 +8177,8 @@
       "my_notes": "Yigal Alon 3, Big Fashion mall. Sit-down dairy café.",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJ01bHYVfEAhURn7XbFYxaIxs"
     },
     {
       "id": "cafe-greg-beit-shemesh",
@@ -8176,16 +8196,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:30-22:30",
+          "mon": "08:30-22:30",
+          "tue": "08:30-22:30",
+          "wed": "08:30-22:30",
+          "thu": "08:30-22:30",
+          "fri": "08:00-14:00",
+          "sat": "20:00-23:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8201,7 +8221,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJeZy04lnEAhURipwwePPxpmY"
     },
     {
       "id": "aroma-big-fashion-beit-shemesh",
@@ -8219,16 +8240,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-21:00",
+          "mon": "07:00-21:00",
+          "tue": "07:00-21:00",
+          "wed": "07:00-21:00",
+          "thu": "07:00-21:00",
+          "fri": "07:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8242,7 +8263,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJEY7S9FrEAhURDjdF3WrPtfI"
     },
     {
       "id": "cofix-bar-beit-shemesh",
@@ -8268,8 +8290,8 @@
           "fri": "07:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Per a directory listing."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8285,7 +8307,8 @@
       "my_notes": "Yitzhak Rabin 2.",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJkwfGul_EAhUR-Q1Hfg5qfgI"
     },
     {
       "id": "holy-bagel-rbs",
@@ -8303,16 +8326,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:30-19:30",
+          "mon": "07:30-19:30",
+          "tue": "07:30-19:30",
+          "wed": "07:30-19:30",
+          "thu": "07:30-19:30",
+          "fri": "08:00-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8328,7 +8351,8 @@
       "my_notes": "Nahal Dolev 19, Ramat Bet Shemesh A.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJa-70e3fDAhURtujaIv9AeVs"
     },
     {
       "id": "waffle-bar-beit-shemesh",
@@ -8346,16 +8370,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:30-23:00",
+          "mon": "10:30-23:00",
+          "tue": "10:30-23:00",
+          "wed": "10:30-23:00",
+          "thu": "10:30-23:00",
+          "fri": "10:30-23:00",
+          "sat": "18:30-00:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8369,7 +8393,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJ7Z7R99HFAhURHYDdITQo9xQ"
     },
     {
       "id": "drive-cafe-shoresh",
@@ -8395,8 +8420,8 @@
           "fri": "06:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps (29 Nov 2026). Opens very early."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/drive_cafe/",
@@ -8411,7 +8436,8 @@
       "my_notes": "A separate business from Mashav Food Trucks, ~200 m away.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJXXy3iF7QAhUReQwmgcx7REw"
     },
     {
       "id": "cafe-greg-gush-etzion",
@@ -8452,7 +8478,8 @@
       "my_notes": "Balcony with a view; kids' menu.",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJp00ct-nfAhURPphbkbTof2g"
     },
     {
       "id": "katzefet-gush-etzion",
@@ -8470,16 +8497,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:30-22:00",
+          "mon": "08:30-22:00",
+          "tue": "08:30-22:00",
+          "wed": "08:30-22:00",
+          "thu": "08:30-22:00",
+          "fri": "08:30-13:30",
+          "sat": "18:00-22:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8493,7 +8520,8 @@
       "my_notes": "Ice cream, frozen yogurt, waffles. End of the Path of the Patriarchs.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1zaHjq7dAhURmyeyTxL85AU"
     },
     {
       "id": "gush-etzion-winery-restaurant",
@@ -8534,7 +8562,8 @@
       "my_notes": "Dairy chef restaurant at the Gush junction.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJAQAAbOnbAhURdIgrm0wyGJA"
     },
     {
       "id": "hummus-haaretz-kfar-etzion",
@@ -8575,7 +8604,8 @@
       "my_notes": "Kfar Etzion commercial centre; balcony with a view.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJAbaOrfrdAhURsLdLn0mjyp0"
     },
     {
       "id": "shalom-falafel-kfar-etzion",
@@ -8616,7 +8646,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJhUBa9TLdAhUReOfF1QWhLfI"
     },
     {
       "id": "cofix-rbs-a",
@@ -8634,16 +8665,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-22:00",
+          "mon": "07:00-22:00",
+          "tue": "07:00-22:00",
+          "wed": "07:00-22:00",
+          "thu": "07:00-22:00",
+          "fri": "07:00-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8657,7 +8688,8 @@
       "my_notes": " Nachal Nitzanim 5 (Google).",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJaz7MmZvDAhURz2b5Mpxv_fg"
     },
     {
       "id": "wax-cafe-naimi",
@@ -8717,16 +8749,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-23:00",
+          "mon": "09:00-23:00",
+          "tue": "09:00-23:00",
+          "wed": "09:00-23:00",
+          "thu": "09:00-23:00",
+          "fri": "09:00-14:00",
+          "sat": "18:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8741,7 +8773,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJc9hdGl7FAhURjv8yythobMk"
     },
     {
       "id": "bagel-cafe-efrat",
@@ -8759,16 +8792,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-22:00",
+          "mon": "07:00-22:00",
+          "tue": "07:00-22:00",
+          "wed": "07:00-22:00",
+          "thu": "07:00-22:00",
+          "fri": "07:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8782,7 +8815,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJx5447q7fAhURO6QW_ofAkiw"
     },
     {
       "id": "scoop-cafe-efrat",
@@ -8800,16 +8834,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-21:00",
+          "mon": "11:00-21:00",
+          "tue": "11:00-21:00",
+          "wed": "11:00-21:00",
+          "thu": "11:00-22:00",
+          "fri": "10:00-14:00",
+          "sat": "19:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8823,7 +8857,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJrxzcPI3fAhURBeGfWY2YwR4"
     },
     {
       "id": "katzefet-efrat",
@@ -8841,16 +8876,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-22:00",
+          "mon": "09:00-22:00",
+          "tue": "09:00-22:00",
+          "wed": "09:00-22:00",
+          "thu": "09:00-22:00",
+          "fri": "09:00-13:30",
+          "sat": "18:30-23:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8864,7 +8899,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJt3b8m-bfAhURMfo5HaW8ekc"
     },
     {
       "id": "b-fresh-harel-mall",
@@ -8882,16 +8918,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "09:30-15:00",
+          "sat": "21:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8905,7 +8941,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJTeJtBQDXAhURh29eEcryRx0",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "luciana-mevaseret",
@@ -8923,16 +8961,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-23:00",
+          "mon": "10:00-23:00",
+          "tue": "10:00-23:00",
+          "wed": "10:00-23:00",
+          "thu": "10:00-00:00",
+          "fri": "09:00-14:30",
+          "sat": "20:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8947,7 +8985,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ_XlulxHXAhUR0D-ILRARvB0",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "teller-bakery-mevaseret",
@@ -8965,16 +9005,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-21:00",
+          "mon": "08:00-21:00",
+          "tue": "08:00-21:00",
+          "wed": "08:00-21:00",
+          "thu": "08:00-21:00",
+          "fri": "07:30-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -8988,7 +9028,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJgfhtw_TXAhURiZYjcPUe6sw",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "senses-bar-mevaseret",
@@ -9029,7 +9071,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "roladin-harel-mall",
@@ -9047,16 +9090,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-20:00",
+          "mon": "07:00-20:00",
+          "tue": "07:00-20:00",
+          "wed": "07:00-20:00",
+          "thu": "07:00-20:00",
+          "fri": "07:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9070,7 +9113,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJl3OXn-DWAhURCI_SJ3MewQA",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "roladin-rami-levy-mevaseret",
@@ -9088,16 +9133,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-20:00",
+          "mon": "07:00-20:00",
+          "tue": "07:00-20:00",
+          "wed": "07:00-20:00",
+          "thu": "07:00-20:00",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9111,7 +9156,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJZ453a1rXAhURgtDi2WWSik4",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "bar-bresco-modiin",
@@ -9152,7 +9199,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "cafe-paris-modiin",
@@ -9193,7 +9241,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "aroma-azrieli-modiin",
@@ -9211,16 +9260,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-22:00",
+          "mon": "07:00-22:00",
+          "tue": "07:00-22:00",
+          "wed": "07:00-22:00",
+          "thu": "07:00-22:00",
+          "fri": "07:00-15:00",
+          "sat": "19:30-22:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9234,7 +9283,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJew8RicfNAhUR4s4v0Mxx1hE",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "biga-modiin",
@@ -9252,16 +9303,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-22:00",
+          "mon": "08:00-22:00",
+          "tue": "08:00-22:00",
+          "wed": "08:00-22:00",
+          "thu": "08:00-22:00",
+          "fri": "08:00-15:00",
+          "sat": "18:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9275,7 +9326,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJkSERXAXNAhURiHiKqDGjx5o",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "bagel-cafe-azrieli-modiin",
@@ -9293,16 +9346,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-20:30",
+          "mon": "08:00-20:30",
+          "tue": "09:00-20:30",
+          "wed": "08:00-20:30",
+          "thu": "08:00-20:30",
+          "fri": "08:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9316,7 +9369,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJA5sgJT_NAhURbIHGaBFF6jI",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "jacobs-modiin",
@@ -9357,7 +9412,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJB4fSWQDNAhUR9M7eLn9-TWs",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "deja-vu-modiin",
@@ -9375,16 +9432,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-22:00",
+          "mon": "08:00-22:00",
+          "tue": "08:00-22:00",
+          "wed": "08:00-22:00",
+          "thu": "08:00-22:00",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9398,7 +9455,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJkcmgpTbNAhURA8UqilKU-JU",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "mocha-modiin",
@@ -9416,16 +9475,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "closed",
+          "sat": "21:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9439,7 +9498,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJT9NxGLzNAhURip5rIACimZA",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "cafe-nof-modiin",
@@ -9457,16 +9518,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:30-21:00",
+          "mon": "06:30-21:00",
+          "tue": "06:30-21:00",
+          "wed": "06:30-21:00",
+          "thu": "06:30-21:00",
+          "fri": "06:30-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9480,7 +9541,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJYczUNwDNAhURUWVZQ4rQXEI",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "english-cake-modiin",
@@ -9498,16 +9561,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:30-21:00",
+          "mon": "06:30-21:00",
+          "tue": "06:30-21:00",
+          "wed": "06:30-21:00",
+          "thu": "06:30-21:00",
+          "fri": "06:00-15:30",
+          "sat": "19:30-22:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9521,7 +9584,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJJz_aDr_NAhUR8Xgd5j32hIQ",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "ana-bakery-modiin",
@@ -9539,16 +9604,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-21:00",
+          "mon": "07:00-21:00",
+          "tue": "07:00-21:00",
+          "wed": "07:00-21:00",
+          "thu": "07:00-21:30",
+          "fri": "07:00-15:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9562,7 +9627,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJjdjKKXPNAhURRUdy3KxyyVo",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "bleecker-bakery-modiin",
@@ -9580,16 +9647,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:15-22:00",
+          "mon": "08:15-22:00",
+          "tue": "08:15-22:00",
+          "wed": "08:15-22:00",
+          "thu": "08:15-22:00",
+          "fri": "08:00-13:00",
+          "sat": "19:00-22:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9603,7 +9670,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJd1qy_DPNAhUR_KSEoar2G_g",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "halechem-shel-tomer-modiin",
@@ -9621,16 +9690,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-19:00",
+          "mon": "08:00-19:00",
+          "tue": "08:00-19:00",
+          "wed": "08:00-19:00",
+          "thu": "08:00-19:00",
+          "fri": "08:00-14:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9644,7 +9713,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJpfMj15fNAhURaSq9s6uuPAE",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "perlin-cake-modiin",
@@ -9662,16 +9733,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-21:00",
+          "mon": "07:00-21:00",
+          "tue": "07:00-21:00",
+          "wed": "07:00-21:00",
+          "thu": "07:00-21:00",
+          "fri": "07:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9685,7 +9756,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1UmZwfDNAhURWCx5NEc5NKU",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "pralines-yishpro-modiin",
@@ -9703,16 +9776,16 @@
       "dairy_meat": "dairy + parve",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:30-17:00",
+          "mon": "08:30-17:00",
+          "tue": "08:30-17:00",
+          "wed": "08:30-17:00",
+          "thu": "08:30-17:00",
+          "fri": "09:30-12:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9726,7 +9799,9 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJkQALNn3NAhURJx0KO79rWDs",
+      "kashrut_valid_until": "2026-12-31"
     },
     {
       "id": "maafeh-habayit-kfar-etzion",
@@ -9744,16 +9819,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-20:00",
+          "mon": "07:00-20:00",
+          "tue": "07:00-20:00",
+          "wed": "07:00-20:00",
+          "thu": "07:00-20:00",
+          "fri": "06:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9767,7 +9842,8 @@
       "my_notes": "Bakery, patisserie and café with salads and sandwiches in Hatzar HaKfar.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ_wqyBlbdAhURsgbKlnToKBw"
     },
     {
       "id": "waffle-bar-efrat",
@@ -9785,16 +9861,16 @@
       "dairy_meat": "dairy (unconfirmed)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-22:00",
+          "mon": "09:00-22:00",
+          "tue": "09:00-22:00",
+          "wed": "09:00-22:00",
+          "thu": "09:00-23:00",
+          "fri": "09:00-14:00",
+          "sat": "20:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9808,7 +9884,8 @@
       "my_notes": "",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ57GTGs3fAhURVfkdNstnbak"
     },
     {
       "id": "agrocafe-srigim",
@@ -9834,8 +9911,8 @@
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps listing (28 Nov 2026). An older listing adds Thursday evening 18:30–22:00."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9850,7 +9927,8 @@
       "my_notes": "Coffee roastery with tours, terrace seating. Near Park Britannia, Tel Azeka and Hurvat Midras.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1WsxrvrBAhUR6WZzVtrpSHM"
     },
     {
       "id": "cafe-bamishtala-nes-harim",
@@ -9868,16 +9946,16 @@
       "dairy_meat": "dairy (unconfirmed)",
       "hours": {
         "by_day": {
-          "sun": "closed",
-          "mon": "closed",
-          "tue": "closed",
-          "wed": "closed",
-          "thu": "closed",
+          "sun": "08:00-17:00",
+          "mon": "08:00-17:00",
+          "tue": "08:00-17:00",
+          "wed": "08:00-17:00",
+          "thu": "08:00-17:00",
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Fridays only, per the AI research."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9891,7 +9969,8 @@
       "my_notes": "Friday bakery café among nursery plants, ~2 km from Nahal Katlav.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJE5-VByDbAhURDmtB5dNo1ms"
     },
     {
       "id": "geppetto-bar-giora",
@@ -9909,16 +9988,16 @@
       "dairy_meat": "dairy (pizza, pasta)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-22:00",
+          "mon": "09:00-22:00",
+          "tue": "09:00-22:00",
+          "wed": "09:00-22:00",
+          "thu": "09:00-22:00",
+          "fri": "08:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -9933,7 +10012,8 @@
       "my_notes": "Sit-down dairy pizza at Dafna 1, Tzur Hadassah (Google). The earlier 'Bar Giora' address from AI research was wrong.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1W8xXknbAhURRJmlxkKNfV0"
     },
     {
       "id": "cafe-shai-sha-mevo-horon",
@@ -9992,16 +10072,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": "08:00-18:00",
-          "mon": "08:00-18:00",
-          "tue": "08:00-18:00",
-          "wed": "08:00-18:00",
-          "thu": "08:00-18:00",
+          "sun": "08:00-16:00",
+          "mon": "08:00-16:00",
+          "tue": "08:00-16:00",
+          "wed": "08:00-16:00",
+          "thu": "08:00-16:00",
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Another listing: until 19:00, Fri until 14:30."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10015,7 +10095,8 @@
       "my_notes": "Lawn seating in San Simon Park.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJt_WkF_zXAhUR6C5KxaQaQ1g"
     },
     {
       "id": "chava-baela-tzafririm",
@@ -10041,8 +10122,8 @@
           "fri": "09:00-16:30",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps listing (28 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10060,7 +10141,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2027-01-29",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJceLRvCjrAhURbbLDYZTgi8k"
     },
     {
       "id": "cafe-eretz-agur",
@@ -10086,8 +10168,8 @@
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps listing (28 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10104,7 +10186,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2025-09-21",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJG98NdIvBAhUR5-Lqc8u_SeE"
     },
     {
       "id": "lali-cafe-mevo-beitar",
@@ -10130,8 +10213,8 @@
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps listing (28 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10145,7 +10228,8 @@
       "my_notes": "Rated 4.9 (79 reviews). Close to Ein Kobi, Mount Kitron and the Mount Refaim loop.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJQ8-1YgDbAhURi1aGq14C7BA"
     },
     {
       "id": "pergo-tzur-hadassah",
@@ -10205,7 +10289,7 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": "09:00-14:30",
+          "sun": "closed",
           "mon": "08:30-14:30",
           "tue": "08:30-14:30",
           "wed": "08:30-14:30",
@@ -10213,8 +10297,8 @@
           "fri": "closed",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps (29 Nov 2026). One review says it's closed on Sundays."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10229,7 +10313,8 @@
       "my_notes": "Café in Moshav Tal Shahar, rated 4.2 (996 reviews). Near Cyclamen Hill and Nahal Sorek.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJDYir26_HAhURkkNIdE4WZWQ"
     },
     {
       "id": "lalush-bakery-shilat",
@@ -10255,8 +10340,8 @@
           "fri": "07:00-15:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps (29 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10270,7 +10355,8 @@
       "my_notes": "Gilboa 2, Shilat junction area. Rated 4.3 (289).",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJb3xv7qfNAhURjF4ifgm74lg"
     },
     {
       "id": "ikea-eshtaol",
@@ -10296,8 +10382,8 @@
           "fri": "08:30-14:30",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps 'IKEA Cafe' listing (29 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10312,7 +10398,8 @@
       "my_notes": "Inside the IKEA store at Eshtaol, by Road 38 – near Tzora Forest and Shimshon's Cave.",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJn3g-4-LFAhUR6HSSMf5PEzc"
     },
     {
       "id": "motzale-motza-illit",
@@ -10338,8 +10425,8 @@
           "fri": "08:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps (29 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10353,7 +10440,8 @@
       "my_notes": "Rated 4.8 (327). Close to Nahal Halilim, Ein Mevasser and the Beit Zayit dam walk.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJAztTLbHXAhUREfg3BMaQDQQ"
     },
     {
       "id": "harim-bakery-kiryat-anavim",
@@ -10379,8 +10467,8 @@
           "fri": "08:00-13:30",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps (29 Nov 2026). Busy on Fridays."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10394,7 +10482,8 @@
       "my_notes": "Bakery café, rated 4.3 (1,878). Near Ein Kfira and Nahal Ilan.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJkSEcms3RAhUR1KxU9q3eed4"
     },
     {
       "id": "castel-national-site",
@@ -10672,16 +10761,16 @@
       "dairy_meat": "חלבי · פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "08:00-15:30",
+          "sat": "19:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10697,7 +10786,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJSUu55CPXAhURBkf5EDbCdtc"
     },
     {
       "id": "mifgash-hashech-mevaseret",
@@ -10715,16 +10805,16 @@
       "dairy_meat": "חלבי · פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "01:00-17:30",
+          "sat": "20:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10740,7 +10830,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJhapvjd_XAhURxgnvDeW-LHQ"
     },
     {
       "id": "david-laor-mevaseret",
@@ -10758,16 +10849,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:30-18:00",
+          "mon": "07:30-18:00",
+          "tue": "07:30-18:00",
+          "wed": "07:30-18:00",
+          "thu": "07:30-18:00",
+          "fri": "07:30-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10783,7 +10874,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ6R_CiyPXAhURH8KfQ3IOubo"
     },
     {
       "id": "hummous-eliyahu-mevaseret",
@@ -10801,16 +10893,16 @@
       "dairy_meat": "פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-21:00",
+          "mon": "09:00-21:00",
+          "tue": "09:00-21:00",
+          "wed": "09:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "08:30-16:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10826,7 +10918,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJpcS2ZNvXAhUR_LeoRkf1NWM"
     },
     {
       "id": "mevaseret-e083af",
@@ -10844,16 +10937,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-18:00",
+          "mon": "10:00-18:30",
+          "tue": "10:00-18:00",
+          "wed": "10:00-19:00",
+          "thu": "10:00-19:00",
+          "fri": "08:00-15:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10869,7 +10962,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJn3MJaB_XAhURVP9Csb9D6V8"
     },
     {
       "id": "hapizzeria-mevaseret",
@@ -10887,16 +10981,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:30-23:30",
+          "mon": "11:30-23:30",
+          "tue": "11:30-23:30",
+          "wed": "11:30-23:30",
+          "thu": "11:30-00:00",
+          "fri": "11:00-16:00",
+          "sat": "17:00-01:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10912,7 +11006,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ0eGDt93WAhURYn7s5X4k1_8"
     },
     {
       "id": "burger-market-mevaseret",
@@ -10930,16 +11025,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-00:00",
+          "mon": "11:00-00:00",
+          "tue": "11:00-00:00",
+          "wed": "11:00-00:00",
+          "thu": "11:00-00:00",
+          "fri": "closed",
+          "sat": "18:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10955,7 +11050,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJI3WrLGrXAhURRvUFP9vtxME"
     },
     {
       "id": "prego-pizza-mevasseret-zion-mevaseret",
@@ -10973,16 +11069,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "11:00-15:30",
+          "sat": "19:30-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -10998,7 +11094,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1TmwfSHXAhURZZ-JW6mdurw"
     },
     {
       "id": "bleeker-s-bakery-beit-shemesh",
@@ -11016,16 +11113,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-23:00",
+          "mon": "08:00-23:00",
+          "tue": "08:00-23:00",
+          "wed": "08:00-23:00",
+          "thu": "08:00-23:00",
+          "fri": "08:00-13:00",
+          "sat": "18:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11041,7 +11138,8 @@
       "my_notes": "מתחם שער העיר, קניון שער העיר, שדרות יגאל אלון 6, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJjwQ0Z1rEAhURgY8oUluRgeA"
     },
     {
       "id": "beit-shemesh-aa9628",
@@ -11059,16 +11157,16 @@
       "dairy_meat": "חלבי + פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:00-00:00",
+          "mon": "06:00-00:00",
+          "tue": "06:00-00:00",
+          "wed": "06:00-00:00",
+          "thu": "closed",
+          "fri": "06:00-15:00",
+          "sat": "19:30-01:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11083,7 +11181,8 @@
       "my_notes": "בן איש חי 31, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJrwyOMhHFAhURr85TXDxVr0Y"
     },
     {
       "id": "beit-shemesh-f605c8",
@@ -11101,16 +11200,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:00",
+          "mon": "11:00-22:00",
+          "tue": "11:00-22:00",
+          "wed": "11:00-22:00",
+          "thu": "11:00-22:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11125,7 +11224,8 @@
       "my_notes": "כיכר נוימן, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJp4q6DF3EAhURsZqdMPzf4iI"
     },
     {
       "id": "beit-shemesh-d645de",
@@ -11143,16 +11243,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-19:30",
+          "mon": "07:00-19:30",
+          "tue": "07:00-19:30",
+          "wed": "07:00-19:30",
+          "thu": "07:00-19:30",
+          "fri": "07:00-16:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11167,7 +11267,8 @@
       "my_notes": "בן צבי 24, בית שמש, 9550105",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJd4LAthjFAhURsUA1o1T9AmU"
     },
     {
       "id": "beit-shemesh-9f83ea",
@@ -11185,16 +11286,16 @@
       "dairy_meat": "פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11209,7 +11310,8 @@
       "my_notes": "קניון נעימי, דרך יצחק רבין, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJg3GJt2zFAhURlsovGCLU3PM"
     },
     {
       "id": "ne-eman-bakery-beit-shemesh",
@@ -11227,16 +11329,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:00-22:00",
+          "mon": "06:00-22:00",
+          "tue": "06:00-22:00",
+          "wed": "06:00-22:00",
+          "thu": "06:00-22:00",
+          "fri": "06:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11251,7 +11353,8 @@
       "my_notes": "שדרות יגאל אלון 24, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ58L4F1jEAhURH0oOVsu2xCY"
     },
     {
       "id": "ruben-bet-shemesh-beit-shemesh",
@@ -11269,16 +11372,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-22:45",
+          "mon": "12:00-22:45",
+          "tue": "12:00-22:45",
+          "wed": "12:00-22:45",
+          "thu": "12:00-23:45",
+          "fri": "closed",
+          "sat": "20:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11293,7 +11396,8 @@
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJIUbqhAXFAhURoRAex4dpwt0"
     },
     {
       "id": "halo-teiman-beit-shemesh",
@@ -11311,16 +11415,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:30-23:45",
+          "mon": "11:30-23:45",
+          "tue": "11:30-23:45",
+          "wed": "11:30-23:45",
+          "thu": "11:30-23:45",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11335,7 +11439,8 @@
       "my_notes": "דרך יצחק רבין 2, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJ8UwndlrFAhURzu4ACc_NvGI"
     },
     {
       "id": "japan-japan-beit-shemesh",
@@ -11353,16 +11458,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:30",
+          "mon": "11:00-23:30",
+          "tue": "11:00-23:30",
+          "wed": "11:00-23:30",
+          "thu": "11:00-23:30",
+          "fri": "11:00-14:00",
+          "sat": "18:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11378,7 +11483,8 @@
       "my_notes": "שדרות יגאל אלון 3, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJi3tbAFrEAhURXJB_ENiXnGQ"
     },
     {
       "id": "tom-s-place-beit-shemesh",
@@ -11396,16 +11502,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "11:00-16:00",
+          "fri": "06:00-14:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11420,7 +11526,8 @@
       "my_notes": "האומן 13, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJCcyXHw7FAhUR91rwwEKyK2Y"
     },
     {
       "id": "just-meat-beit-shemesh",
@@ -11438,16 +11545,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:30",
+          "mon": "11:00-22:30",
+          "tue": "11:00-22:30",
+          "wed": "11:00-22:30",
+          "thu": "11:00-22:30",
+          "fri": "10:30-14:30",
+          "sat": "17:30-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11463,7 +11570,8 @@
       "my_notes": "שדרות יגאל אלון 3, בית שמש, 99100",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJAVPVDNbFAhURlBoVNCgavhE"
     },
     {
       "id": "beit-shemesh-55d3a3",
@@ -11481,16 +11589,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "17:00-01:00",
+          "mon": "17:00-01:00",
+          "tue": "17:00-01:00",
+          "wed": "17:00-01:00",
+          "thu": "17:00-01:00",
+          "fri": "closed",
+          "sat": "20:00-01:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11505,7 +11613,8 @@
       "my_notes": "סמטת ויצ\"ו 1, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJFaRIcl3EAhURTwcJ3nqYw5Y"
     },
     {
       "id": "110-burger-beit-shemesh",
@@ -11523,16 +11632,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:30-23:00",
+          "mon": "11:30-23:00",
+          "tue": "11:30-23:00",
+          "wed": "11:30-23:00",
+          "thu": "11:30-23:00",
+          "fri": "11:00-15:00",
+          "sat": "19:00-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11548,7 +11657,8 @@
       "my_notes": "קניון שער העיר, שדרות יגאל אלון 6, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJv0W3aVrEAhURplXMyYe9keY"
     },
     {
       "id": "beit-shemesh-c9d667",
@@ -11566,16 +11676,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-23:00",
+          "mon": "09:00-23:00",
+          "tue": "09:00-23:00",
+          "wed": "09:00-23:00",
+          "thu": "09:00-23:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11590,7 +11700,8 @@
       "my_notes": "בית שמש, ישראל",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJD5OFDF3EAhURbBIbFopboB4"
     },
     {
       "id": "mexicani-beit-shemesh",
@@ -11608,16 +11719,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-00:00",
+          "mon": "11:00-00:00",
+          "tue": "11:00-00:00",
+          "wed": "11:00-00:00",
+          "thu": "11:00-00:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11633,7 +11744,8 @@
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJNYxcr7jFAhURnVSz0d60RvY"
     },
     {
       "id": "mesubin-beit-shemesh",
@@ -11651,16 +11763,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "18:00-23:00",
+          "mon": "18:00-23:00",
+          "tue": "18:00-23:00",
+          "wed": "18:00-23:00",
+          "thu": "18:00-23:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11675,7 +11787,8 @@
       "my_notes": "שדרות יגאל אלון 2, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJdzb621rEAhUR2qV27cWVf3s"
     },
     {
       "id": "beit-shemesh-3eb0f6",
@@ -11693,16 +11806,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-21:00",
+          "mon": "09:00-21:00",
+          "tue": "09:00-21:00",
+          "wed": "09:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11717,7 +11830,8 @@
       "my_notes": "שדרות הדקל 12, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJPYK_xX_FAhUR3HHQx0uMTo4"
     },
     {
       "id": "beit-shemesh-a3f9c8",
@@ -11735,16 +11849,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:30",
+          "mon": "11:00-23:30",
+          "tue": "11:00-23:30",
+          "wed": "11:00-23:30",
+          "thu": "11:00-23:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11759,7 +11873,8 @@
       "my_notes": "שדרות יגאל אלון 6, בית שמש, 99023",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJVYribEfFAhURsVhOnbYPm_E"
     },
     {
       "id": "beit-shemesh-2f5e68",
@@ -11777,16 +11892,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:30",
+          "mon": "11:00-22:30",
+          "tue": "11:00-22:30",
+          "wed": "11:00-22:30",
+          "thu": "11:00-23:00",
+          "fri": "11:00-14:00",
+          "sat": "18:30-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11801,7 +11916,8 @@
       "my_notes": "שדרות יגאל אלון 3, בית שמש, 9906203",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJ3ZLIMEDFAhURFzo_fTfjJXo"
     },
     {
       "id": "beit-shemesh-ea5651",
@@ -11819,16 +11935,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:00",
+          "mon": "11:00-22:00",
+          "tue": "11:00-22:00",
+          "wed": "11:00-22:00",
+          "thu": "11:00-22:00",
+          "fri": "10:30-15:00",
+          "sat": "18:15-22:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11843,7 +11959,8 @@
       "my_notes": "שדרות יגאל אלון, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJwZYTj1rEAhURPTPWRuVjwNg"
     },
     {
       "id": "big-apple-pizza-beit-shemesh",
@@ -11861,16 +11978,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:00",
+          "mon": "11:00-22:00",
+          "tue": "11:00-22:00",
+          "wed": "11:00-22:00",
+          "thu": "11:00-22:00",
+          "fri": "11:00-14:00",
+          "sat": "18:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11886,7 +12003,8 @@
       "my_notes": "שדרות יגאל אלון 1, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJDXqcelrEAhURPrU5eY0AwsE"
     },
     {
       "id": "chalav-u-devash-pizza-beit-shemesh",
@@ -11904,16 +12022,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-20:30",
+          "mon": "10:00-20:30",
+          "tue": "10:00-20:30",
+          "wed": "10:00-20:30",
+          "thu": "10:00-20:30",
+          "fri": "10:00-14:00",
+          "sat": "17:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11929,7 +12047,8 @@
       "my_notes": "שדרות הדקל 11, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZXUFo2_EAhURwQNToPKiemY"
     },
     {
       "id": "beit-shemesh-de9782",
@@ -11947,16 +12066,16 @@
       "dairy_meat": "בשרי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "18:00-01:00",
+          "mon": "18:00-01:00",
+          "tue": "18:00-01:00",
+          "wed": "18:00-01:00",
+          "thu": "18:00-02:30",
+          "fri": "closed",
+          "sat": "18:30-02:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -11971,7 +12090,8 @@
       "my_notes": "מורדי הגטאות, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJG-3zCcDFAhURuBHeAe2Y7YA"
     },
     {
       "id": "beit-shemesh-7bef0d",
@@ -11989,16 +12109,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:30-22:30",
+          "mon": "10:30-22:30",
+          "tue": "10:30-22:30",
+          "wed": "10:30-22:30",
+          "thu": "10:00-23:00",
+          "fri": "closed",
+          "sat": "18:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12014,7 +12134,8 @@
       "my_notes": "הרצל 5, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJjxs8sl3EAhURsxzM9l4m-iw"
     },
     {
       "id": "beit-shemesh-83494c",
@@ -12032,16 +12153,16 @@
       "dairy_meat": "פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12056,7 +12177,8 @@
       "my_notes": "דרך יצחק רבין 19, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZ3dZdtDFAhURF8rD4RfWQMo"
     },
     {
       "id": "beit-shemesh-00b5aa",
@@ -12074,16 +12196,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:30-20:00",
+          "mon": "10:30-20:00",
+          "tue": "10:30-20:00",
+          "wed": "10:30-20:00",
+          "thu": "10:30-20:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12098,7 +12220,8 @@
       "my_notes": "שדרות הדקל 11, מרכז מסחרי יפת השמש, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZXUFo2_EAhURDHqZv2L0qW4"
     },
     {
       "id": "pizza-shemesh-beit-shemesh",
@@ -12116,16 +12239,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:30-23:00",
+          "mon": "11:30-23:00",
+          "tue": "11:30-23:00",
+          "wed": "11:30-23:00",
+          "thu": "11:30-23:00",
+          "fri": "09:00-14:00",
+          "sat": "18:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12140,7 +12263,8 @@
       "my_notes": "דרך יצחק רבין 15, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ4ZsUll_EAhURCvrgCD4VEww"
     },
     {
       "id": "beit-shemesh-9d0702",
@@ -12158,16 +12282,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:30",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "closed",
+          "sat": "20:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12182,7 +12306,8 @@
       "my_notes": "מורדי הגטאות 11, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJg92cBxfFAhURe_EYuSE3fns"
     },
     {
       "id": "beit-shemesh-b7509a",
@@ -12200,16 +12325,16 @@
       "dairy_meat": "חלבי + פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:00-23:00",
+          "mon": "07:00-23:00",
+          "tue": "07:00-23:00",
+          "wed": "07:00-23:00",
+          "thu": "07:00-23:00",
+          "fri": "07:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12224,7 +12349,8 @@
       "my_notes": "מורדי הגטאות 6, בית שמש, 9903906",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ5UtfgGfFAhURQrlYjavpIXo"
     },
     {
       "id": "rozilyo-beit-shemesh",
@@ -12242,16 +12368,16 @@
       "dairy_meat": "חלבי + פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "10:30-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12266,7 +12392,8 @@
       "my_notes": "שדרות הדקל 12, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJT3NbUlZCaYIR3W_tH026DKI"
     },
     {
       "id": "nechama-bakery-beit-shemesh",
@@ -12284,16 +12411,16 @@
       "dairy_meat": "חלבי + פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:00-00:00",
+          "mon": "06:00-00:00",
+          "tue": "06:00-00:00",
+          "wed": "06:00-00:00",
+          "thu": "06:00-15:00",
+          "fri": "closed",
+          "sat": "20:30-02:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12308,7 +12435,8 @@
       "my_notes": "נחל זוהר 4, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1YyqnZvDAhURKWwtqLbF0zY"
     },
     {
       "id": "chalat-habayit-beit-shemesh",
@@ -12326,16 +12454,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:00-21:45",
+          "mon": "06:00-21:45",
+          "tue": "06:00-21:45",
+          "wed": "06:00-21:45",
+          "thu": "06:00-21:45",
+          "fri": "06:00-14:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12350,7 +12478,8 @@
       "my_notes": "נחל ניצנים 3, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJUbpvlpvDAhURnpcETBrYCNM"
     },
     {
       "id": "beit-shemesh-41ced4",
@@ -12368,16 +12497,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-23:00",
+          "mon": "08:00-23:00",
+          "tue": "08:00-23:00",
+          "wed": "08:00-23:00",
+          "thu": "08:00-23:00",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12392,7 +12521,8 @@
       "my_notes": "נחל ניצנים 16, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJG3-AmZvDAhURtGdqm7iczuY"
     },
     {
       "id": "new-deli-beit-shemesh",
@@ -12410,16 +12540,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12434,7 +12564,8 @@
       "my_notes": "שדרות נחל הקישון, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJTRwCIX_DAhUR9qtU8F04Wp8"
     },
     {
       "id": "falafel-bar-shalom-beit-shemesh",
@@ -12452,16 +12583,16 @@
       "dairy_meat": "פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-22:00",
+          "mon": "10:00-22:00",
+          "tue": "10:00-22:00",
+          "wed": "10:00-22:00",
+          "thu": "10:00-22:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12476,7 +12607,8 @@
       "my_notes": "ריב\"ל 1, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJS-WKGoDDAhURabf2-GiWrq0"
     },
     {
       "id": "beit-shemesh-423a09",
@@ -12494,16 +12626,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-22:00",
+          "mon": "08:00-22:00",
+          "tue": "08:00-22:00",
+          "wed": "08:00-22:00",
+          "thu": "08:00-22:00",
+          "fri": "08:00-13:00",
+          "sat": "19:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12518,7 +12650,8 @@
       "my_notes": "נחל זוהר 12, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJSQlrgZvDAhURb2J3Der088Y"
     },
     {
       "id": "meshulashim-beit-shemesh",
@@ -12536,16 +12669,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:30-23:00",
+          "mon": "10:30-23:00",
+          "tue": "10:30-23:00",
+          "wed": "10:30-23:00",
+          "thu": "10:30-23:00",
+          "fri": "10:30-14:30",
+          "sat": "19:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12560,7 +12693,8 @@
       "my_notes": "רמת, Nachal HaKishon Ave 48, Bet Shemesh",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJVZ-YWbDDAhURaRFMByLGoKg"
     },
     {
       "id": "tashkent-beit-shemesh",
@@ -12578,16 +12712,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-17:00",
+          "mon": "10:00-20:00",
+          "tue": "10:00-20:00",
+          "wed": "10:00-20:00",
+          "thu": "10:00-20:00",
+          "fri": "08:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12602,7 +12736,8 @@
       "my_notes": "מורדי הגטאות 15, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJb-TbdCvFAhURMVU4Zdf_Ldg"
     },
     {
       "id": "baguette-hakastel-mevaseret",
@@ -12620,16 +12755,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-00:00",
+          "mon": "10:00-00:00",
+          "tue": "10:00-00:00",
+          "wed": "10:00-00:00",
+          "thu": "10:00-00:00",
+          "fri": "closed",
+          "sat": "18:30-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12644,7 +12779,8 @@
       "my_notes": "רחבת העצמאות 1, מבשרת ציון, 90805",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ4fhcZyrXAhUR8aI_COdtzRA"
     },
     {
       "id": "ninos-pizza-kfar-etzion",
@@ -12662,16 +12798,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-22:00",
+          "mon": "12:00-22:00",
+          "tue": "12:00-22:00",
+          "wed": "12:00-22:00",
+          "thu": "12:00-23:00",
+          "fri": "10:00-13:30",
+          "sat": "19:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12686,7 +12822,8 @@
       "my_notes": "Unnamed Road, Kfar Ezion",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJA1dexxrdAhURZ6K7iINbr8s"
     },
     {
       "id": "japan-japan-gush-etzion",
@@ -12704,16 +12841,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "10:00-14:00",
+          "sat": "18:30-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12728,7 +12865,8 @@
       "my_notes": "גוש עציון קניון הרים",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJRWGOF4HeAhUR2WXTj5kQ3H0"
     },
     {
       "id": "chalat-habayit-hashiva",
@@ -12746,16 +12884,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "closed",
+          "sat": "20:00-14:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12770,7 +12908,8 @@
       "my_notes": "השבעה 8, בית שמש, 9902452",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJh_IQVs_FAhURw2NRAiMOBb4"
     },
     {
       "id": "kapao-beit-shemesh",
@@ -12788,16 +12927,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-23:00",
+          "mon": "12:00-23:00",
+          "tue": "12:00-23:00",
+          "wed": "12:00-23:00",
+          "thu": "12:00-00:00",
+          "fri": "closed",
+          "sat": "19:00-00:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12812,7 +12951,8 @@
       "my_notes": "שדרות יגאל אלון 6, בית שמש",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJGbVCa1rEAhURI17DCF_ntGw"
     },
     {
       "id": "burgeroad-srigim",
@@ -12830,16 +12970,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "13:00-23:00",
+          "mon": "09:00-17:00",
+          "tue": "13:00-23:00",
+          "wed": "13:00-23:00",
+          "thu": "13:00-00:00",
+          "fri": "closed",
+          "sat": "19:30-22:30"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12854,7 +12994,8 @@
       "my_notes": "אשכולות 1, שריגים-לי און, 9983500 Near the Emek HaEla hikes.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZ4FI09bBAhURsMEMS33XmMA"
     },
     {
       "id": "rechov-yerushalmi-ein-hemed",
@@ -12872,16 +13013,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-16:00",
+          "mon": "09:00-16:00, 18:00-22:30",
+          "tue": "09:00-16:00, 18:00-22:30",
+          "wed": "09:00-16:00, 18:00-22:30",
+          "thu": "09:00-16:00, 18:00-23:00",
+          "fri": "08:00-13:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12896,7 +13037,8 @@
       "my_notes": "יער עין חמד, בית נקופה In the Ein Hemed forest – pairs with Ein Hemed National Park.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJi_hdfR3RAhURSql82GEk9VM"
     },
     {
       "id": "pinati-kfar-etzion",
@@ -12922,8 +13064,8 @@
           "fri": "08:00-14:30",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12939,7 +13081,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJr4chqTXdAhURycnftKDQkHk"
     },
     {
       "id": "lechem-talmi-kfar-etzion",
@@ -12965,8 +13108,8 @@
           "fri": "07:30-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -12982,7 +13125,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ3ZpNT5jdAhUR_o865jL9h0o"
     },
     {
       "id": "talcake-tekoa",
@@ -13008,8 +13152,8 @@
           "fri": "06:30-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13025,7 +13169,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJt15nO00nAxURVrYpDLtbfOA"
     },
     {
       "id": "lechmasha-tekoa",
@@ -13051,8 +13196,8 @@
           "fri": "07:00-14:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13068,7 +13213,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJjY5pTxbfAhURYSrtJTHyKtA"
     },
     {
       "id": "madeleine-kfar-etzion",
@@ -13094,8 +13240,8 @@
           "fri": "07:00-12:00",
           "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "Google Maps via the Claude extension (30 Nov 2026)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13111,7 +13257,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJoeOljBPdAhUR1EJn27-UgJc"
     },
     {
       "id": "meshek-48-rosh-tzurim",
@@ -13154,7 +13301,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJRcVjV6HfAhURpN5-5iQs6Ik"
     },
     {
       "id": "bar-bara-kfar-etzion",
@@ -13172,16 +13320,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "19:30-01:00",
+          "mon": "19:30-01:00",
+          "tue": "19:30-01:00",
+          "wed": "19:30-01:00",
+          "thu": "19:30-02:00",
+          "fri": "closed",
+          "sat": "21:30-02:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13197,7 +13345,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJd2kdjJ_dAhURMs7c1poYIvQ"
     },
     {
       "id": "jusri-kfar-etzion",
@@ -13215,16 +13364,16 @@
       "dairy_meat": "חלבי",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-21:00",
+          "mon": "09:00-21:00",
+          "tue": "09:00-21:00",
+          "wed": "09:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "08:30-14:00",
+          "sat": "18:30-21:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13240,7 +13389,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJg7A6HovdAhURfd8xkuapjaw"
     },
     {
       "id": "tziona-kfar-etzion",
@@ -13258,16 +13408,16 @@
       "dairy_meat": "בשרי · פרווה",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-21:00",
+          "mon": "09:00-21:00",
+          "tue": "09:00-21:00",
+          "wed": "09:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "08:30-14:00",
+          "sat": "18:30-21:00"
         },
-        "status": "unconfirmed",
-        "notes": "Hours not checked."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -13283,7 +13433,8 @@
       "visited": false,
       "inpa": false,
       "kashrut_valid_until": "2026-12-31",
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJg7A6HovdAhURfd8xkuapjaw"
     },
     {
       "id": "ct-d02982eb",
@@ -13324,7 +13475,8 @@
       "my_notes": "Address: משק לוי, בית גמליאל. About 28 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJkb_kaq27AhUR7vor3Hq8-Fw"
     },
     {
       "id": "ct-4d6c4d6b",
@@ -13365,7 +13517,8 @@
       "my_notes": "Address: מושב ברכיה משק 89. About 36 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJo3P5DcibAhURL5QKZmscYiM"
     },
     {
       "id": "ct-df3459f4",
@@ -13406,7 +13559,8 @@
       "my_notes": "Address: ליד מגדל המים, מושב מבקיעים. About 41 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJEYY8BOOdAhURLQWhbiCK-ug"
     },
     {
       "id": "ct-f7723d11",
@@ -13447,7 +13601,8 @@
       "my_notes": "Address: תיירות ים המלח. About 43 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJgRBiS3cxAxURXT_cdrV7mW4"
     },
     {
       "id": "ct-50af3bf0",
@@ -13488,7 +13643,8 @@
       "my_notes": "Address: נתיב העשרה. About 45 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJbU832y6dAhURXF2_hp2m0Ik"
     },
     {
       "id": "ct-a00c3340",
@@ -13529,7 +13685,8 @@
       "my_notes": "Address: קיבוץ שפיים. About 58 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJhSKGjb9HHRURA1HfH5sn5c4"
     },
     {
       "id": "ct-8dcdf87e",
@@ -13570,7 +13727,8 @@
       "my_notes": "Address: שבעת המינים 54 מושב סתריה. About 24 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJKW1zO5a3AhUREc322kk6p90"
     },
     {
       "id": "ct-4dad43c8",
@@ -13611,7 +13769,8 @@
       "my_notes": "Address: חניון האיילים שערי תקווה. About 45 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ934Syy87HRURTR7jlNj50_s"
     },
     {
       "id": "ct-b8f33d78",
@@ -13652,7 +13811,9 @@
       "my_notes": "Address: מושב סגולה. About 20 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJk0dg3vKVAhURRfi7d7TMRwY",
+      "temp_closed": "2026-12-01"
     },
     {
       "id": "ct-32e5f357",
@@ -13816,7 +13977,8 @@
       "my_notes": "Address: שובה. About 51 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJbT3kFwd_AhURarC_p0uv0Dk"
     },
     {
       "id": "ct-1737688e",
@@ -13898,7 +14060,8 @@
       "my_notes": "Address: משק 10, מושב תקומה. About 49 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJOf8yy5k5HRURjkqjSKCFkNQ"
     },
     {
       "id": "ct-4df56c95",
@@ -13980,7 +14143,8 @@
       "my_notes": "Address: הרימון 104 בן זכאי. About 29 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJSU9a4za7AhURRzEfbJjvpFw"
     },
     {
       "id": "ct-731753d8",
@@ -14062,7 +14226,8 @@
       "my_notes": "Address: שלולית החורף עין צורים. About 26 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ96meWxiXAhURrjaQaj63VxU"
     },
     {
       "id": "ct-be089606",
@@ -14103,7 +14268,8 @@
       "my_notes": "Address: חרמון 13 נחלים. About 39 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJT1EOh9c1HRURRgRbZDBX7cE"
     },
     {
       "id": "ct-a05d1af4",
@@ -14144,7 +14310,8 @@
       "my_notes": "Address: אנדרטת החץ השחור. About 47 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJvwYaSwCBAhURrWQiAj8rcl8"
     },
     {
       "id": "ct-64fa3375",
@@ -14185,7 +14352,8 @@
       "my_notes": "Address: לוטוס, מושב נבטים. About 56 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJA_2FPQBdAhURP4Cdc9XCLYc"
     },
     {
       "id": "ct-4d268253",
@@ -14226,7 +14394,8 @@
       "my_notes": "Address: משעול העפרוני, אבן שמואל. About 26 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZVjEmiyRAhURTwKZqBIp3z4"
     },
     {
       "id": "ct-0b5ba632",
@@ -14308,7 +14477,8 @@
       "my_notes": "Address: גן חושים, מושב מזור. About 38 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJUUSCKoE1HRURXW0w0o1R4e8"
     },
     {
       "id": "ct-8bd4e0a4",
@@ -14431,7 +14601,8 @@
       "my_notes": "Address: קיבוץ עלומים. About 54 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZc_uWWZ_AhURMURnUWrXLOQ"
     },
     {
       "id": "ct-57600835",
@@ -14472,7 +14643,9 @@
       "my_notes": "Address: הכרמים 26, כפר אחים. About 23 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJtfHLF-C9AhUR-aIyA90pxv8",
+      "temp_closed": "2026-12-01"
     },
     {
       "id": "ct-2d6128bc",
@@ -14554,7 +14727,8 @@
       "my_notes": "Address: הסחלב 1 , מושב שחר. About 27 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ9bGoduuRAhURDkphXgvDDvM"
     },
     {
       "id": "ct-41046c5a",
@@ -14595,7 +14769,8 @@
       "my_notes": "Address: הרימון 73 כפר הריף. About 19 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJUSxvTSe_AhURGb2wzcw71bc"
     },
     {
       "id": "ct-462f4234",
@@ -14636,7 +14811,8 @@
       "my_notes": "Address: גני טל גת גדעון. About 20 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJNYZIL0u_AhURTji3Oy7pqPY"
     },
     {
       "id": "ct-43024454",
@@ -14677,7 +14853,8 @@
       "my_notes": "Address: הברוש 20 מושב מגשימים. About 38 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJO2ABjTE1HRURtRDtUYqaZ1k"
     },
     {
       "id": "ct-3ee0bb6a",
@@ -14718,7 +14895,8 @@
       "my_notes": "Address: אחוזם 9. About 27 km from RBS.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJseauHJ6TAhURIjOySEq0K8E"
     },
     {
       "id": "ct-12a990d2",
@@ -14777,16 +14955,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -14800,7 +14978,8 @@
       "my_notes": "50, בקוע",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJE5AkOCfGAhUR5ZGyDLnMymc"
     },
     {
       "id": "bishik-mishmar-ayalon",
@@ -14818,16 +14997,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "19:00-23:30",
+          "wed": "19:00-23:30",
+          "thu": "19:00-23:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Fri & Sat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -14841,7 +15020,8 @@
       "my_notes": "האלון 26, משמר איילון",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJobKAfzPJAhURh20VRzsu2Kk"
     },
     {
       "id": "carmi-burger-azaria",
@@ -14859,16 +15039,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "18:00-23:00",
+          "mon": "18:00-23:00",
+          "tue": "18:00-23:00",
+          "wed": "18:00-23:00",
+          "thu": "18:00-23:00",
+          "fri": "closed",
+          "sat": "18:00-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Saturday evening only, after Shabbat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -14882,7 +15062,8 @@
       "my_notes": "המייסדים 78, עזריה, 97992",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ7UdHJgDJAhUR0jUIdNG-Ayg"
     },
     {
       "id": "green-restaurant-petahia",
@@ -14900,16 +15081,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-15:30",
+          "mon": "09:00-15:30",
+          "tue": "09:00-15:30",
+          "wed": "09:00-15:30",
+          "thu": "09:00-15:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Fri & Sat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -14923,7 +15104,8 @@
       "my_notes": "השקד 60, פתחיה",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ9UuktkfIAhUREPi7Yl8_H2E"
     },
     {
       "id": "coffee-cart-beit-ezra",
@@ -14941,16 +15123,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "08:30-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Saturday (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -14964,7 +15146,8 @@
       "my_notes": "משק 68, בית עזרא",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJLUsjSACZAhURanQelZYCgw0"
     },
     {
       "id": "kfarit-batabun-berechya",
@@ -14982,16 +15165,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-23:00",
+          "mon": "12:00-23:00",
+          "tue": "12:00-23:00",
+          "wed": "12:00-23:00",
+          "thu": "12:00-23:30",
+          "fri": "closed",
+          "sat": "19:30-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Saturday evening only, after Shabbat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15005,7 +15188,8 @@
       "my_notes": "רחוב חבצלת השרון, ברכיה, 79852",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJKfUIDtubAhURKdqHXhqgVNw"
     },
     {
       "id": "last-chance-almog",
@@ -15023,16 +15207,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:00-19:30",
+          "mon": "10:00-21:00",
+          "tue": "10:00-21:00",
+          "wed": "10:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "08:30-17:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15046,7 +15230,8 @@
       "my_notes": "כביש מס 1, אלמוג",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJS_zBNNbXAhURriUJxrITskQ"
     },
     {
       "id": "burgersbar-almog",
@@ -15064,16 +15249,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-20:00",
+          "mon": "12:00-20:00",
+          "tue": "12:00-20:00",
+          "wed": "12:00-20:00",
+          "thu": "12:00-20:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Fri & Sat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15087,7 +15272,8 @@
       "my_notes": "צומת אלמוג, אלמוג",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJeWGkG1czAxUR_EdGsMuZXwk"
     },
     {
       "id": "lachisha-cart-karmei-katif",
@@ -15105,16 +15291,16 @@
       "dairy_meat": "dairy (chalav Yisrael per a review)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-14:00",
+          "mon": "09:00-14:00",
+          "tue": "09:00-14:00",
+          "wed": "closed",
+          "thu": "09:00-14:00",
+          "fri": "08:30-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Fri & Sat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15128,7 +15314,8 @@
       "my_notes": "השריג, כרמי קטיף",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJNe9eqLrtAhURoRJ5ig8SQqw"
     },
     {
       "id": "atza-sushi-tzur-hadassah",
@@ -15146,16 +15333,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:30-23:00",
+          "mon": "11:30-23:00",
+          "tue": "11:30-23:00",
+          "wed": "11:30-23:00",
+          "thu": "11:30-23:30",
+          "fri": "closed",
+          "sat": "18:00-23:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15169,7 +15356,8 @@
       "my_notes": "דרור 2, צור הדסה, 9987500. About 0.8 km from: Mount Kitron – Tzur Hadassa.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJmVDc9KPbAhURHGTt3Oin2UY"
     },
     {
       "id": "salento-cafe-odim",
@@ -15187,16 +15375,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-15:00",
+          "mon": "08:00-15:00",
+          "tue": "08:00-15:00",
+          "wed": "08:00-15:00",
+          "thu": "08:00-15:00",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15210,7 +15398,8 @@
       "my_notes": "כשר בהשגחת הרבנות, Harimon St 1, Udim. About 1.0 km from: Nahal Poleg and Poleg Beach Trail.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ3bnL_ItBHRURsYzxZgMnsw8"
     },
     {
       "id": "sea-cafe-gaash",
@@ -15228,16 +15417,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "06:30-22:00",
+          "mon": "06:30-22:00",
+          "tue": "06:30-22:00",
+          "wed": "06:30-22:00",
+          "thu": "06:30-22:00",
+          "fri": "08:00-14:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15251,7 +15440,8 @@
       "my_notes": "רחוב געש 1, געש, 60990. About 1.1 km from: Ga’ash Beach Coastal Trail.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ8T8J1BBHHRUR0tJdpE_GSPw"
     },
     {
       "id": "bens-food-truck-shaarei-avraham",
@@ -15269,16 +15459,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "09:00-14:00",
+          "fri": "00:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15292,7 +15482,8 @@
       "my_notes": "צומת, שערי אברהם. Near Tel Tzafit and the Kfar Menahem / Tal Shahar area.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJaaLJD56_AhURkrTwo_VydsM"
     },
     {
       "id": "lucky-ben-ein-rafa",
@@ -15310,16 +15501,16 @@
       "dairy_meat": "meat (from food photos)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-20:30",
+          "mon": "11:00-20:30",
+          "tue": "11:00-20:30",
+          "wed": "11:00-20:30",
+          "thu": "11:00-20:30",
+          "fri": "10:00-16:30",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 11:00–20:30 | יום שני: 11:00–20:30 | יום שלישי: 11:00–20:30 | יום רביעי: 11:00–20:30 | יום חמישי: 11:00–20:30 | יום שישי: 10:00–16:30 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15333,7 +15524,8 @@
       "my_notes": "המעיין, עין ראפה, 90890. About 0.1 km from: Ein Rafah Bike Trail Hike.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJmewgKFXRAhURJP22bQHvyqc"
     },
     {
       "id": "malkat-hamemulaim-ein-naquba",
@@ -15351,16 +15543,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-17:00",
+          "mon": "08:00-17:00",
+          "tue": "08:00-17:00",
+          "wed": "08:00-17:00",
+          "thu": "08:00-17:00",
+          "fri": "08:00-17:00",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 8:00–17:00 | יום שני: 8:00–17:00 | יום שלישי: 8:00–17:00 | יום רביעי: 8:00–17:00 | יום חמישי: 8:00–17:00 | יום שישי: 8:00–17:00 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15374,7 +15566,8 @@
       "my_notes": "הדקלים 7, עין נקובא. About 0.3 km from: Ein Rafah Bike Trail Hike.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJA5X5x3fRAhURBrkQy1SNI9E"
     },
     {
       "id": "big-apple-pizza-harim-mall",
@@ -15392,16 +15585,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "10:30-23:00",
+          "mon": "10:30-23:00",
+          "tue": "10:30-23:00",
+          "wed": "10:30-23:00",
+          "thu": "10:30-23:00",
+          "fri": "10:30-14:00",
+          "sat": "19:00-00:00"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 10:30–23:00 | יום שני: 10:30–23:00 | יום שלישי: 10:30–23:00 | יום רביעי: 10:30–23:00 | יום חמישי: 10:30–23:00 | יום שישי: 10:30–14:00 | יום שבת: 19:00–0:00"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15415,7 +15608,8 @@
       "my_notes": "Harim Mall Complex, Junction. About 0.6 km from: Herodion – A Trail Through Time.",
       "visited": false,
       "inpa": false,
-      "setting": "mall"
+      "setting": "mall",
+      "google_place_id": "ChIJT0n__z8nAxURwDJr-gawJYw"
     },
     {
       "id": "roza-gush-etzion",
@@ -15433,16 +15627,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:30-22:00",
+          "mon": "12:30-22:00",
+          "tue": "12:30-22:00",
+          "wed": "12:30-22:00",
+          "thu": "12:30-22:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 12:30–22:00 | יום שני: 12:30–22:00 | יום שלישי: 12:30–22:00 | יום רביעי: 12:30–22:00 | יום חמישי: 12:30–22:30 | יום שישי: סגור | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15456,7 +15650,8 @@
       "my_notes": "צומת. About 0.6 km from: Herodion – A Trail Through Time.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJzX_tGoHeAhURQKPLHmSB4fc"
     },
     {
       "id": "ranch-house-ein-bokek",
@@ -15474,16 +15669,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "18:30-22:00",
+          "mon": "18:30-22:00",
+          "tue": "18:30-22:00",
+          "wed": "18:30-22:00",
+          "thu": "18:30-22:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 18:30–22:00 | יום שני: 18:30–22:00 | יום שלישי: 18:30–22:00 | יום רביעי: 18:30–22:00 | יום חמישי: 18:30–22:00 | יום שישי: סגור | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15497,7 +15692,8 @@
       "my_notes": "עין בוקק. About 0.9 km from: The Dead Sea 1/4 Mile Salt Walkway.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJxbOwPlqpAxURP_jfwwKULfQ"
     },
     {
       "id": "nura-kiryat-anavim",
@@ -15515,16 +15711,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-23:00",
+          "mon": "12:00-23:00",
+          "tue": "12:00-23:00",
+          "wed": "12:00-23:00",
+          "thu": "12:00-23:00",
+          "fri": "09:00-14:00",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 12:00–23:00 | יום שני: 12:00–23:00 | יום שלישי: 12:00–23:00 | יום רביעי: 12:00–23:00 | יום חמישי: 12:00–23:00 | יום שישי: 9:00–14:00 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15538,7 +15734,8 @@
       "my_notes": "מתחם הרפת הישנה, קרית ענבים, 9083300. About 1.6 km from: Ein Hemed National Park (Aqua Bella).",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJyQW7c_bRAhURu_Tpfj2-kLg"
     },
     {
       "id": "masaeat-kfar-uria",
@@ -15556,16 +15753,16 @@
       "dairy_meat": "meat (burgers)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "10:00-14:30",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: סגור | יום שני: סגור | יום שלישי: סגור | יום רביעי: סגור | יום חמישי: סגור | יום שישי: 10:00–14:30 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15579,7 +15776,8 @@
       "my_notes": "כפר אוריה. About 1.6 km from: Red Poppies on Burma Road.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJT6RH6XTGAhURjspNVP3OVS8"
     },
     {
       "id": "chirik-soups-grill",
@@ -15597,16 +15795,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-21:30",
+          "mon": "11:00-21:30",
+          "tue": "11:00-21:30",
+          "wed": "11:00-21:30",
+          "thu": "11:00-21:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 11:00–21:30 | יום שני: 11:00–21:30 | יום שלישי: 11:00–21:30 | יום רביעי: 11:00–21:30 | יום חמישי: 11:00–21:30 | יום שישי: סגור | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15620,7 +15818,8 @@
       "my_notes": "מתחם סונול, Sderot Shlomo HaMelech 1, Rosh Haayin. About 1.6 km from: Family Fun at Tel Afek.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJUZR6l6w3HRUReUcUz8FZbII"
     },
     {
       "id": "new-deli-shoeva",
@@ -15638,16 +15837,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-00:00",
+          "mon": "11:00-00:00",
+          "tue": "11:00-00:00",
+          "wed": "11:00-00:00",
+          "thu": "11:00-00:00",
+          "fri": "11:00-15:00",
+          "sat": "18:00-00:00"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 11:00–0:00 | יום שני: 11:00–0:00 | יום שלישי: 11:00–0:00 | יום רביעי: 11:00–0:00 | יום חמישי: 11:00–0:00 | יום שישי: 11:00–15:00 | יום שבת: 18:00–0:00"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15661,7 +15860,8 @@
       "my_notes": "תחנת דלק, שואבה. About 2.6 km from: Einot Boker Loop.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ_waWaGfQAhURButEbFvud5s"
     },
     {
       "id": "pizza-bella-tzalfon",
@@ -15679,16 +15879,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "17:00-23:00",
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "closed",
+          "sat": "19:00-00:30"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 17:00–23:00 | יום שני: 17:00–23:00 | יום שלישי: 17:00–23:00 | יום רביעי: 17:00–23:00 | יום חמישי: 17:00–23:00 | יום שישי: סגור | יום שבת: 19:00–0:30"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15702,7 +15902,8 @@
       "my_notes": "הגפן 79, צלפון, 0099750. About 3.3 km from: Cyclamen Hill – Tal Shahar.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJjYwPBK3HAhURIN3VKj8WCqY"
     },
     {
       "id": "starving-beit-oved",
@@ -15720,16 +15921,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-23:00",
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "11:30-16:00",
+          "sat": "20:00-00:00"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 11:00–23:00 | יום שני: 11:00–23:00 | יום שלישי: 11:00–23:00 | יום רביעי: 11:00–23:00 | יום חמישי: 11:00–23:00 | יום שישי: 11:30–16:00 | יום שבת: 20:00–0:00"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15743,7 +15944,8 @@
       "my_notes": "סונול, בית עובד, 7680000. About 4.7 km from: The Sorek Estuary at Palmahim.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ5xSzazSxAhUR64KqFzxV1yI"
     },
     {
       "id": "falafel-baribua-beit-oved",
@@ -15761,16 +15963,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-21:00",
+          "mon": "09:00-21:00",
+          "tue": "09:00-21:00",
+          "wed": "09:00-21:00",
+          "thu": "09:00-21:00",
+          "fri": "09:00-14:30",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 9:00–21:00 | יום שני: 9:00–21:00 | יום שלישי: 9:00–21:00 | יום רביעי: 9:00–21:00 | יום חמישי: 9:00–21:00 | יום שישי: 9:00–14:30 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15784,7 +15986,8 @@
       "my_notes": "תחנת דלק סונול, בית עובד. About 4.7 km from: The Sorek Estuary at Palmahim.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJxZtxQiyxAhURS04ZYtw1Ixg"
     },
     {
       "id": "ct-60a428e5",
@@ -15802,16 +16005,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "08:00-12:00",
+          "sat": "closed"
         },
-        "status": "owner_stated",
-        "notes": "Fridays only (per Instagram)"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/caffella.il",
@@ -15826,7 +16029,8 @@
       "my_notes": "Address: קיבוץ כרמים.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJR0w2indfAhURcd7RYQYA4Tw"
     },
     {
       "id": "ct-640a44b6",
@@ -15844,16 +16048,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-20:00",
+          "mon": "08:00-20:00",
+          "tue": "08:00-20:00",
+          "wed": "08:00-20:00",
+          "thu": "08:00-20:00",
+          "fri": "08:00-15:00",
+          "sat": "closed"
         },
-        "status": "owner_stated",
-        "notes": "Sun–Fri (per Instagram)"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/sus_cafe_farm",
@@ -15868,7 +16072,8 @@
       "my_notes": "Address: שבעת המינים 1, שדי חמד.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ24IXPEA5HRURUXqsLaUGsY8"
     },
     {
       "id": "ct-07af613e",
@@ -15886,16 +16091,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-17:00",
+          "mon": "08:00-17:00",
+          "tue": "08:00-17:00",
+          "wed": "08:00-17:00",
+          "thu": "08:00-17:00",
+          "fri": "08:00-14:30",
+          "sat": "closed"
         },
-        "status": "owner_stated",
-        "notes": "Sun–Fri (per Instagram)"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": "https://www.instagram.com/mikacoffee_",
@@ -15910,7 +16115,8 @@
       "my_notes": "Address: משתלת ירוק ישראלי, השרף 6 רמת השרון.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJK5kojgZJHRURZ1OlO7TrX7Q"
     },
     {
       "id": "hatzer-ein-kerem",
@@ -15928,16 +16134,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "12:00-23:00",
+          "mon": "12:00-23:00",
+          "tue": "12:00-23:00",
+          "wed": "12:00-23:00",
+          "thu": "12:00-23:00",
+          "fri": "09:30-13:00",
+          "sat": "19:30-22:30"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15951,7 +16157,8 @@
       "my_notes": "מדרגות הרומאים, ירושלים, 9574534",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJv6G4DiDXAhUR34Z9Ysc2Y_U"
     },
     {
       "id": "ishlechem-taoz",
@@ -15969,16 +16176,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "08:00-18:00",
+          "tue": "08:00-18:00",
+          "wed": "08:00-18:00",
+          "thu": "08:00-18:00",
+          "fri": "08:00-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -15992,7 +16199,8 @@
       "my_notes": "משק מס' 31, Ta'oz",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJa67cBIvFAhUR5yeLrOkJFrU"
     },
     {
       "id": "itta-ein-kerem",
@@ -16010,16 +16218,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-16:00",
+          "mon": "09:00-16:00",
+          "tue": "09:00-16:00",
+          "wed": "09:00-16:00",
+          "thu": "09:00-16:00",
+          "fri": "08:30-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16033,7 +16241,8 @@
       "my_notes": "מבוא השער 1, ירושלים",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJuWTj06TXAhURBk9Hp6MKcb0"
     },
     {
       "id": "cafe-luna-ein-kerem",
@@ -16051,16 +16260,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-15:00",
+          "mon": "08:00-15:00",
+          "tue": "08:00-15:00",
+          "wed": "08:00-15:00",
+          "thu": "08:00-15:00",
+          "fri": "08:00-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16074,7 +16283,8 @@
       "my_notes": "עין כרם 51, ירושלים, 9574721",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJtZIJO13XAhUR2aRghDaCAcg"
     },
     {
       "id": "pauza-even-shmuel",
@@ -16092,16 +16302,16 @@
       "dairy_meat": "dairy (chalav Yisrael per a review)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "closed",
+          "fri": "08:00-13:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16115,7 +16325,8 @@
       "my_notes": "דרך הפרחים 237, אבן שמואל",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJKTwKAQCRAhUR9E0izfKPQnM"
     },
     {
       "id": "pizza-bakikar-aluma",
@@ -16133,16 +16344,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "14:00-23:00",
+          "mon": "14:00-23:00",
+          "tue": "14:00-23:00",
+          "wed": "14:00-23:00",
+          "thu": "14:00-23:00",
+          "fri": "closed",
+          "sat": "20:00-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Saturday night only, after Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16156,7 +16367,8 @@
       "my_notes": "אלומה 1, אלומה",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJu6dJkcKXAhURTw97IoiYEHQ"
     },
     {
       "id": "hamiflatzet-ein-kerem",
@@ -16174,16 +16386,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "17:00-23:30",
+          "tue": "17:00-23:30",
+          "wed": "17:00-23:30",
+          "thu": "17:00-23:30",
+          "fri": "closed",
+          "sat": "21:00-23:30"
         },
-        "status": "unconfirmed",
-        "notes": "Saturday night only, after Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16197,7 +16409,8 @@
       "my_notes": "צ'ילה 8, ירושלים",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJLTG4HQDXAhURdKlh5FSqJZE"
     },
     {
       "id": "haagala-ayanot",
@@ -16215,16 +16428,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "07:45-18:30",
+          "mon": "07:45-18:30",
+          "tue": "07:45-18:30",
+          "wed": "07:45-22:00",
+          "thu": "07:45-22:00",
+          "fri": "08:00-16:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16238,7 +16451,8 @@
       "my_notes": "עיינות",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJn69r2HexAhURRgNJWeQSagk"
     },
     {
       "id": "tzabas-cholent-ein-kerem",
@@ -16256,16 +16470,16 @@
       "dairy_meat": "meat (cholent)",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "13:30-01:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16279,7 +16493,8 @@
       "my_notes": "ברזיל 2, ירושלים",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ50VzedfXAhURsVrP930BHgc"
     },
     {
       "id": "falafel-yeda-bnei-reem",
@@ -16297,16 +16512,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "11:00-16:30",
+          "tue": "11:00-16:30",
+          "wed": "11:00-16:30",
+          "thu": "11:00-16:30",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat (Google)."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16320,7 +16535,8 @@
       "my_notes": "צומת ראם/מסמיה, בני רא\"ם",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ1UsY_3C_AhURgaTZzMSgsss"
     },
     {
       "id": "new-deli-tzur-hadassah",
@@ -16338,16 +16554,16 @@
       "dairy_meat": "meat",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "11:00-22:30",
+          "mon": "11:00-22:30",
+          "tue": "11:00-22:30",
+          "wed": "11:00-22:30",
+          "thu": "11:00-23:00",
+          "fri": "closed",
+          "sat": "19:30-23:00"
         },
-        "status": "unconfirmed",
-        "notes": "Saturday night only, after Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16361,7 +16577,8 @@
       "my_notes": "רכסים 15, צור הדסה, 9987500",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ2VYFg07bAhURLOC5si9RFgI"
     },
     {
       "id": "derech-hagefen-beit-zayit",
@@ -16379,16 +16596,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-23:00",
+          "mon": "08:00-23:00",
+          "tue": "08:00-23:00",
+          "wed": "08:00-23:00",
+          "thu": "08:00-23:00",
+          "fri": "08:00-13:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16402,7 +16619,8 @@
       "my_notes": "דרך הגפן 1, בית זית",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZ8tttg_XAhUR8BNlFC8eyyQ"
     },
     {
       "id": "orchid-greenhouse-cafe-maale-hahamisha",
@@ -16420,16 +16638,16 @@
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:30-16:00",
+          "mon": "08:30-16:00",
+          "tue": "08:30-16:00",
+          "wed": "08:30-16:00",
+          "thu": "08:30-16:00",
+          "fri": "08:30-14:00",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16443,7 +16661,8 @@
       "my_notes": "חממת הסחלבים, מעלה החמישה, 9083500",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJoyc8QiPRAhUR9deuzT5VI4g"
     },
     {
       "id": "cafe-barza-motza-illit",
@@ -16461,16 +16680,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "08:00-16:00",
+          "mon": "08:00-17:00",
+          "tue": "08:00-18:00",
+          "wed": "08:00-18:00",
+          "thu": "08:00-18:30",
+          "fri": "08:00-16:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": ""
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16484,7 +16703,8 @@
       "my_notes": "לודוויג בלום, מוצא עילית",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJhexgH6rXAhURbr1CInLq4ac"
     },
     {
       "id": "cafe-moreshet-motza-illit",
@@ -16502,16 +16722,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-20:00",
+          "mon": "09:00-20:00",
+          "tue": "09:00-20:00",
+          "wed": "09:00-20:00",
+          "thu": "09:00-20:00",
+          "fri": "09:00-14:30",
+          "sat": "closed"
         },
-        "status": "unconfirmed",
-        "notes": "Closed Shabbat."
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16525,7 +16745,8 @@
       "my_notes": "ארזה‬‎ 1, מוצא עילית, 9082000",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ2Wx8jC_XAhUR2ac5Rj8AZU4"
     },
     {
       "id": "chontys-beit-meir",
@@ -16543,16 +16764,16 @@
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "closed",
+          "mon": "closed",
+          "tue": "closed",
+          "wed": "closed",
+          "thu": "19:00-02:00",
+          "fri": "closed",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: סגור | יום שני: סגור | יום שלישי: סגור | יום רביעי: סגור | יום חמישי: 19:00–2:00 | יום שישי: סגור | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16566,7 +16787,8 @@
       "my_notes": "58, Beit Meir. About 0.4 km from: Masarek Park Sunset Trail.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJl1Szy9vPAhURP-w_do9nwzQ"
     },
     {
       "id": "vanilla-baking-mevo-beitar",
@@ -16584,16 +16806,16 @@
       "dairy_meat": "dairy & parve",
       "hours": {
         "by_day": {
-          "sun": null,
-          "mon": null,
-          "tue": null,
-          "wed": null,
-          "thu": null,
-          "fri": null,
-          "sat": null
+          "sun": "09:00-17:00",
+          "mon": "09:00-17:00",
+          "tue": "09:00-17:00",
+          "wed": "09:00-17:00",
+          "thu": "09:00-18:00",
+          "fri": "09:00-14:00",
+          "sat": "closed"
         },
-        "status": "third_party",
-        "notes": "יום ראשון: 9:00–17:00 | יום שני: 9:00–17:00 | יום שלישי: 9:00–17:00 | יום רביעי: 9:00–17:00 | יום חמישי: 9:00–18:00 | יום שישי: 9:00–14:00 | יום שבת: סגור"
+        "status": "google",
+        "notes": "From Google Maps (checked 2026-12-01)."
       },
       "seasonal_notes": "",
       "instagram": null,
@@ -16607,7 +16829,8 @@
       "my_notes": "המייסדים 224, מבוא ביתר, 9987800. About 0.3 km from: Loop Trail at Mount Refaim.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJj5bM2rLbAhURr0cREBli_gs"
     },
     {
       "id": "ct-1a7b1d24",
@@ -16648,7 +16871,8 @@
       "my_notes": "Address: הושעיה. About 119 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ3bRdPmFLHBUR3mh9l8jdud4"
     },
     {
       "id": "ct-9570d238",
@@ -16689,7 +16913,8 @@
       "my_notes": "Address: קיבוץ עין הנצי״ב. About 97 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJc90ZGWJfHBURLjbNRUflZQs"
     },
     {
       "id": "ct-53b93733",
@@ -16730,7 +16955,8 @@
       "my_notes": "Address: ביכורה. About 94 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJPwsi_WBfHBUR8QRD-JPbJEI"
     },
     {
       "id": "ct-33230d65",
@@ -16771,7 +16997,8 @@
       "my_notes": "Address: ש.ב אורבך 10 קרית טבעון. About 112 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJi3-ncNWvHRUR_RthmhYu5Hc"
     },
     {
       "id": "ct-dda36bbe",
@@ -16812,7 +17039,8 @@
       "my_notes": "Address: חרושת 1 פרדס חנה. About 85 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ8cwkyTsPHRURkzye0JZjfE4"
     },
     {
       "id": "ct-d681bb50",
@@ -16894,7 +17122,8 @@
       "my_notes": "Address: פרחי הבר, מעלה גלבוע. About 94 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJZ9nxMQBZHBUR-8-bMgekF3I"
     },
     {
       "id": "ct-f155d163",
@@ -16935,7 +17164,8 @@
       "my_notes": "Address: המגשימים 2 חיבת ציון. About 76 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ-75kYXMTHRURSUsqgsEexXs"
     },
     {
       "id": "ct-7baa5fff",
@@ -16976,7 +17206,8 @@
       "my_notes": "Address: הזריחה קיבוץ דברת. About 109 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJz6wMaABPHBURFA72bw-Z_i0"
     },
     {
       "id": "ct-40afb54b",
@@ -17017,7 +17248,8 @@
       "my_notes": "Address: דרך השדות, שדה יעקב. About 110 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJD0kuJACtHRURIX0qV2WGFcs"
     },
     {
       "id": "ct-8d903ba0",
@@ -17058,7 +17290,8 @@
       "my_notes": "Address: שדי תרומות, משק 9. About 93 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJhWnfdQD1HBURST0AYF6KdYY"
     },
     {
       "id": "ct-c0404d00",
@@ -17099,7 +17332,8 @@
       "my_notes": "Address: משאבי שדה. About 81 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJM2aarfMVAhURvNA5h9S3w2Q"
     },
     {
       "id": "ct-0d954588",
@@ -17140,7 +17374,8 @@
       "my_notes": "Address: כפר פינס, רחוב הסליק. About 85 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJJTKSIgAPHRURglbgwf3LVhM"
     },
     {
       "id": "ct-67ae25d0",
@@ -17181,7 +17416,8 @@
       "my_notes": "Address: מושב שדי אברהם. About 83 km from RBS – a longer day trip.",
       "visited": false,
       "inpa": false,
-      "setting": "regular"
+      "setting": "regular",
+      "google_place_id": "ChIJ3-34cACN_RQRPFJSUPRwjyg"
     },
     {
       "id": "hith-mystery-and-magic-at-hurvat-loya",

@@ -460,6 +460,29 @@ for _u in json.loads((ROOT / "data/sources/updates.json").read_text(encoding="ut
         _p["kashrut_note"] = ((_p.get("kashrut_note") or "") + " " + _u["note"]).strip()
         _p["last_checked"] = "2026-12-01"
 
+# Monthly refresh results (scripts/monthly_refresh.py): Google ids, status/hours, registry expiry dates.
+def _src(n, d):
+    f = ROOT / "data/sources" / n
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else d
+_gids, _glive, _reg = _src("google_ids.json", {}), _src("google_live.json", {}), _src("registry_live.json", {})
+_closed = []
+for _p in list(PLACES):
+    if _gids.get(_p["id"]): _p["google_place_id"] = _gids[_p["id"]]
+    _l = _glive.get(_p["id"])
+    if _l:
+        if _l["status"] == "CLOSED_PERMANENTLY":
+            _closed.append(_p["name_en"]); PLACES.remove(_p); continue
+        if _l["status"] == "CLOSED_TEMPORARILY": _p["temp_closed"] = _l["checked"]
+        _h = _p.get("hours") or {}
+        if _l.get("hours") and (_h.get("status") in (None, "unconfirmed", "third_party", "google") or not any((_h.get("by_day") or {}).values())):
+            _p["hours"] = {"by_day": _l["hours"], "status": "google", "notes": f"From Google Maps (checked {_l['checked']})."}
+    _r = _reg.get(_p["id"])
+    if _r:
+        if _r.get("valid"): _p["kashrut_valid_until"] = _r["valid"]
+        if not _r.get("official"):
+            _p["kashrut_note"] = (_p.get("kashrut_note") or "") + f" ⚠️ Not found in the official registry on {_r['checked']}."
+if _closed: print("hidden (permanently closed on Google):", ", ".join(_closed))
+
 # Sites run by the Israel Nature and Parks Authority (רשות הטבע והגנים) get the 🏞️ icon in the app.
 INPA_IDS = {"ein-hemed", "soreq-cave", "beit-guvrin", "nebi-samuel", "herodion", "tel-lachish"}
 for _p in PLACES:

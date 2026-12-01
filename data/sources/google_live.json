@@ -1,0 +1,2697 @@
+{
+ "mamo-machsiya": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-19:00",
+   "mon": "08:00-19:00",
+   "tue": "08:00-19:00",
+   "wed": "08:00-19:00",
+   "thu": "08:00-19:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "meshek-segal": {
+  "status": "CLOSED_TEMPORARILY",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "cafe-la-maya": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "09:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "babustan-kfar-uria": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "katerina": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00",
+   "mon": "08:00-14:00",
+   "tue": "08:00-14:00",
+   "wed": "08:00-14:00",
+   "thu": "08:00-14:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ella-valley-coffee": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-16:00",
+   "mon": "08:00-16:00",
+   "tue": "08:00-16:00",
+   "wed": "08:00-16:00",
+   "thu": "08:00-16:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-nachshon": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "09:00-14:30",
+   "thu": "09:00-14:30",
+   "fri": "08:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "galita-tzuba": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-17:00",
+   "mon": "09:00-17:00",
+   "tue": "09:00-17:00",
+   "wed": "09:00-17:00",
+   "thu": "09:00-17:00",
+   "fri": "08:00-15:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "siftach-efrat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-19:00",
+   "mon": "07:00-19:00",
+   "tue": "07:00-19:00",
+   "wed": "07:00-19:00",
+   "thu": "07:00-23:56",
+   "fri": "07:00-14:00",
+   "sat": "19:00-23:55"
+  },
+  "checked": "2026-12-01"
+ },
+ "pastatria-har-herzl": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-22:00",
+   "mon": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00",
+   "thu": "08:00-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "tanto-shilat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-19:00",
+   "mon": "08:00-19:00",
+   "tue": "08:00-19:00",
+   "wed": "08:00-19:00",
+   "thu": "08:00-19:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "mona-cafe": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:00-13:30",
+   "tue": "08:00-13:30",
+   "wed": "08:00-13:30",
+   "thu": "08:00-13:30",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-nelly": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "08:00-13:30",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "napolitanit-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-20:00",
+   "mon": "10:00-20:00",
+   "tue": "10:00-20:00",
+   "wed": "10:00-20:00",
+   "thu": "10:00-23:00",
+   "fri": "08:30-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "himalaya-sde-boaz": {
+  "status": "CLOSED_TEMPORARILY",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "yani-rosh-tzurim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:00-15:00",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lachmasha-tekoa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-21:00",
+   "mon": "08:00-21:00",
+   "tue": "08:00-21:00",
+   "wed": "08:00-21:00",
+   "thu": "08:00-21:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-rimon-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-22:30",
+   "mon": "08:30-22:30",
+   "tue": "08:30-22:30",
+   "wed": "08:30-22:30",
+   "thu": "08:30-22:30",
+   "fri": "08:00-14:00",
+   "sat": "21:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-greg-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-22:30",
+   "mon": "08:30-22:30",
+   "tue": "08:30-22:30",
+   "wed": "08:30-22:30",
+   "thu": "08:30-22:30",
+   "fri": "08:00-14:00",
+   "sat": "20:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "aroma-big-fashion-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cofix-bar-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "holy-bagel-rbs": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-19:30",
+   "mon": "07:30-19:30",
+   "tue": "07:30-19:30",
+   "wed": "07:30-19:30",
+   "thu": "07:30-19:30",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "waffle-bar-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:30-23:00",
+   "mon": "10:30-23:00",
+   "tue": "10:30-23:00",
+   "wed": "10:30-23:00",
+   "thu": "10:30-23:00",
+   "fri": "10:30-23:00",
+   "sat": "18:30-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "drive-cafe-shoresh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "05:00-19:00",
+   "mon": "05:00-19:00",
+   "tue": "05:00-19:00",
+   "wed": "05:00-19:00",
+   "thu": "05:00-19:00",
+   "fri": "06:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-greg-gush-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:30-21:45",
+   "mon": "09:30-21:45",
+   "tue": "09:30-21:45",
+   "wed": "09:30-21:45",
+   "thu": "09:30-21:45",
+   "fri": "09:00-12:40",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "katzefet-gush-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-22:00",
+   "mon": "08:30-22:00",
+   "tue": "08:30-22:00",
+   "wed": "08:30-22:00",
+   "thu": "08:30-22:00",
+   "fri": "08:30-13:30",
+   "sat": "18:00-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "gush-etzion-winery-restaurant": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "fri": "09:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "hummus-haaretz-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-21:00",
+   "mon": "10:00-21:00",
+   "tue": "10:00-21:00",
+   "wed": "10:00-21:00",
+   "thu": "10:00-21:00",
+   "fri": "08:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "shalom-falafel-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-20:30",
+   "mon": "11:00-20:30",
+   "tue": "11:00-20:30",
+   "wed": "11:00-20:30",
+   "thu": "11:00-20:30",
+   "fri": "10:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cofix-rbs-a": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "fri": "07:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "golda-big-fashion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-23:00",
+   "mon": "09:00-23:00",
+   "tue": "09:00-23:00",
+   "wed": "09:00-23:00",
+   "thu": "09:00-23:00",
+   "fri": "09:00-14:00",
+   "sat": "18:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "bagel-cafe-efrat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "scoop-cafe-efrat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-21:00",
+   "mon": "11:00-21:00",
+   "tue": "11:00-21:00",
+   "wed": "11:00-21:00",
+   "thu": "11:00-22:00",
+   "fri": "10:00-14:00",
+   "sat": "19:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "katzefet-efrat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "fri": "09:00-13:30",
+   "sat": "18:30-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "b-fresh-harel-mall": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "09:30-15:00",
+   "sat": "21:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "luciana-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-23:00",
+   "mon": "10:00-23:00",
+   "tue": "10:00-23:00",
+   "wed": "10:00-23:00",
+   "thu": "10:00-00:00",
+   "fri": "09:00-14:30",
+   "sat": "20:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "teller-bakery-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-21:00",
+   "mon": "08:00-21:00",
+   "tue": "08:00-21:00",
+   "wed": "08:00-21:00",
+   "thu": "08:00-21:00",
+   "fri": "07:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "roladin-harel-mall": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "fri": "07:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "roladin-rami-levy-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "aroma-azrieli-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "fri": "07:00-15:00",
+   "sat": "19:30-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "biga-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-22:00",
+   "mon": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00",
+   "thu": "08:00-22:00",
+   "fri": "08:00-15:00",
+   "sat": "18:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "bagel-cafe-azrieli-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-20:30",
+   "mon": "08:00-20:30",
+   "tue": "09:00-20:30",
+   "wed": "08:00-20:30",
+   "thu": "08:00-20:30",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "jacobs-modiin": {
+  "status": "OPERATIONAL",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "deja-vu-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-22:00",
+   "mon": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00",
+   "thu": "08:00-22:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "mocha-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "closed",
+   "sat": "21:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-nof-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:30-21:00",
+   "mon": "06:30-21:00",
+   "tue": "06:30-21:00",
+   "wed": "06:30-21:00",
+   "thu": "06:30-21:00",
+   "fri": "06:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "english-cake-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:30-21:00",
+   "mon": "06:30-21:00",
+   "tue": "06:30-21:00",
+   "wed": "06:30-21:00",
+   "thu": "06:30-21:00",
+   "fri": "06:00-15:30",
+   "sat": "19:30-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "ana-bakery-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00",
+   "thu": "07:00-21:30",
+   "fri": "07:00-15:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "bleecker-bakery-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:15-22:00",
+   "mon": "08:15-22:00",
+   "tue": "08:15-22:00",
+   "wed": "08:15-22:00",
+   "thu": "08:15-22:00",
+   "fri": "08:00-13:00",
+   "sat": "19:00-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "halechem-shel-tomer-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-19:00",
+   "mon": "08:00-19:00",
+   "tue": "08:00-19:00",
+   "wed": "08:00-19:00",
+   "thu": "08:00-19:00",
+   "fri": "08:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "perlin-cake-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "pralines-yishpro-modiin": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-17:00",
+   "mon": "08:30-17:00",
+   "tue": "08:30-17:00",
+   "wed": "08:30-17:00",
+   "thu": "08:30-17:00",
+   "fri": "09:30-12:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "maafeh-habayit-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "fri": "06:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "waffle-bar-efrat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00",
+   "thu": "09:00-23:00",
+   "fri": "09:00-14:00",
+   "sat": "20:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "agrocafe-srigim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-17:00",
+   "mon": "08:00-17:00",
+   "tue": "08:00-17:00",
+   "wed": "08:00-17:00",
+   "thu": "08:00-17:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-bamishtala-nes-harim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-17:00",
+   "mon": "08:00-17:00",
+   "tue": "08:00-17:00",
+   "wed": "08:00-17:00",
+   "thu": "08:00-17:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "geppetto-bar-giora": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "siftach-san-simon": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-16:00",
+   "mon": "08:00-16:00",
+   "tue": "08:00-16:00",
+   "wed": "08:00-16:00",
+   "thu": "08:00-16:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "chava-baela-tzafririm": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "17:00-22:30",
+   "tue": "17:00-22:30",
+   "wed": "17:00-23:00",
+   "thu": "17:00-23:30",
+   "fri": "09:00-16:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-eretz-agur": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-15:00",
+   "mon": "08:00-15:00",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lali-cafe-mevo-beitar": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-19:00",
+   "mon": "07:30-19:00",
+   "tue": "07:30-19:00",
+   "wed": "07:30-19:00",
+   "thu": "07:30-19:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-sparrow-tal-shahar": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:30-14:30",
+   "tue": "08:30-14:30",
+   "wed": "08:30-14:30",
+   "thu": "08:30-14:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lalush-bakery-shilat": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "fri": "07:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ikea-eshtaol": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:30-19:00",
+   "mon": "09:30-19:00",
+   "tue": "09:30-19:00",
+   "wed": "09:30-19:00",
+   "thu": "09:30-20:00",
+   "fri": "08:30-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "motzale-motza-illit": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-16:00",
+   "mon": "08:00-16:00",
+   "tue": "08:00-16:00",
+   "wed": "08:00-16:00",
+   "thu": "08:00-16:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "harim-bakery-kiryat-anavim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-16:00",
+   "mon": "08:00-16:00",
+   "tue": "08:00-16:00",
+   "wed": "08:00-16:00",
+   "thu": "08:00-16:00",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "english-cake-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "08:00-15:30",
+   "sat": "19:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "mifgash-hashech-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "01:00-17:30",
+   "sat": "20:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "david-laor-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-18:00",
+   "mon": "07:30-18:00",
+   "tue": "07:30-18:00",
+   "wed": "07:30-18:00",
+   "thu": "07:30-18:00",
+   "fri": "07:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "hummous-eliyahu-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "08:30-16:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "mevaseret-e083af": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-18:00",
+   "mon": "10:00-18:30",
+   "tue": "10:00-18:00",
+   "wed": "10:00-19:00",
+   "thu": "10:00-19:00",
+   "fri": "08:00-15:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "hapizzeria-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:30-23:30",
+   "mon": "11:30-23:30",
+   "tue": "11:30-23:30",
+   "wed": "11:30-23:30",
+   "thu": "11:30-00:00",
+   "fri": "11:00-16:00",
+   "sat": "17:00-01:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "burger-market-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-00:00",
+   "mon": "11:00-00:00",
+   "tue": "11:00-00:00",
+   "wed": "11:00-00:00",
+   "thu": "11:00-00:00",
+   "fri": "closed",
+   "sat": "18:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "prego-pizza-mevasseret-zion-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "11:00-15:30",
+   "sat": "19:30-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "bleeker-s-bakery-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "fri": "08:00-13:00",
+   "sat": "18:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-aa9628": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:00-00:00",
+   "mon": "06:00-00:00",
+   "tue": "06:00-00:00",
+   "wed": "06:00-00:00",
+   "thu": "closed",
+   "fri": "06:00-15:00",
+   "sat": "19:30-01:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-f605c8": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:00",
+   "mon": "11:00-22:00",
+   "tue": "11:00-22:00",
+   "wed": "11:00-22:00",
+   "thu": "11:00-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-d645de": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-19:30",
+   "mon": "07:00-19:30",
+   "tue": "07:00-19:30",
+   "wed": "07:00-19:30",
+   "thu": "07:00-19:30",
+   "fri": "07:00-16:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-9f83ea": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ne-eman-bakery-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:00-22:00",
+   "mon": "06:00-22:00",
+   "tue": "06:00-22:00",
+   "wed": "06:00-22:00",
+   "thu": "06:00-22:00",
+   "fri": "06:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ruben-bet-shemesh-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-22:45",
+   "mon": "12:00-22:45",
+   "tue": "12:00-22:45",
+   "wed": "12:00-22:45",
+   "thu": "12:00-23:45",
+   "fri": "closed",
+   "sat": "20:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "halo-teiman-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:30-23:45",
+   "mon": "11:30-23:45",
+   "tue": "11:30-23:45",
+   "wed": "11:30-23:45",
+   "thu": "11:30-23:45",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "japan-japan-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:30",
+   "mon": "11:00-23:30",
+   "tue": "11:00-23:30",
+   "wed": "11:00-23:30",
+   "thu": "11:00-23:30",
+   "fri": "11:00-14:00",
+   "sat": "18:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "tom-s-place-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "11:00-16:00",
+   "fri": "06:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "just-meat-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:30",
+   "mon": "11:00-22:30",
+   "tue": "11:00-22:30",
+   "wed": "11:00-22:30",
+   "thu": "11:00-22:30",
+   "fri": "10:30-14:30",
+   "sat": "17:30-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-55d3a3": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "17:00-01:00",
+   "mon": "17:00-01:00",
+   "tue": "17:00-01:00",
+   "wed": "17:00-01:00",
+   "thu": "17:00-01:00",
+   "fri": "closed",
+   "sat": "20:00-01:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "110-burger-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:30-23:00",
+   "mon": "11:30-23:00",
+   "tue": "11:30-23:00",
+   "wed": "11:30-23:00",
+   "thu": "11:30-23:00",
+   "fri": "11:00-15:00",
+   "sat": "19:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-c9d667": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-23:00",
+   "mon": "09:00-23:00",
+   "tue": "09:00-23:00",
+   "wed": "09:00-23:00",
+   "thu": "09:00-23:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "mexicani-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-00:00",
+   "mon": "11:00-00:00",
+   "tue": "11:00-00:00",
+   "wed": "11:00-00:00",
+   "thu": "11:00-00:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "mesubin-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "18:00-23:00",
+   "mon": "18:00-23:00",
+   "tue": "18:00-23:00",
+   "wed": "18:00-23:00",
+   "thu": "18:00-23:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-3eb0f6": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-a3f9c8": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:30",
+   "mon": "11:00-23:30",
+   "tue": "11:00-23:30",
+   "wed": "11:00-23:30",
+   "thu": "11:00-23:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-2f5e68": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:30",
+   "mon": "11:00-22:30",
+   "tue": "11:00-22:30",
+   "wed": "11:00-22:30",
+   "thu": "11:00-23:00",
+   "fri": "11:00-14:00",
+   "sat": "18:30-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-ea5651": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:00",
+   "mon": "11:00-22:00",
+   "tue": "11:00-22:00",
+   "wed": "11:00-22:00",
+   "thu": "11:00-22:00",
+   "fri": "10:30-15:00",
+   "sat": "18:15-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "big-apple-pizza-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:00",
+   "mon": "11:00-22:00",
+   "tue": "11:00-22:00",
+   "wed": "11:00-22:00",
+   "thu": "11:00-22:00",
+   "fri": "11:00-14:00",
+   "sat": "18:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "chalav-u-devash-pizza-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-20:30",
+   "mon": "10:00-20:30",
+   "tue": "10:00-20:30",
+   "wed": "10:00-20:30",
+   "thu": "10:00-20:30",
+   "fri": "10:00-14:00",
+   "sat": "17:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-de9782": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "18:00-01:00",
+   "mon": "18:00-01:00",
+   "tue": "18:00-01:00",
+   "wed": "18:00-01:00",
+   "thu": "18:00-02:30",
+   "fri": "closed",
+   "sat": "18:30-02:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-7bef0d": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:30-22:30",
+   "mon": "10:30-22:30",
+   "tue": "10:30-22:30",
+   "wed": "10:30-22:30",
+   "thu": "10:00-23:00",
+   "fri": "closed",
+   "sat": "18:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-83494c": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-00b5aa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:30-20:00",
+   "mon": "10:30-20:00",
+   "tue": "10:30-20:00",
+   "wed": "10:30-20:00",
+   "thu": "10:30-20:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "pizza-shemesh-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:30-23:00",
+   "mon": "11:30-23:00",
+   "tue": "11:30-23:00",
+   "wed": "11:30-23:00",
+   "thu": "11:30-23:00",
+   "fri": "09:00-14:00",
+   "sat": "18:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-9d0702": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:30",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "closed",
+   "sat": "20:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-b7509a": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-23:00",
+   "mon": "07:00-23:00",
+   "tue": "07:00-23:00",
+   "wed": "07:00-23:00",
+   "thu": "07:00-23:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "rozilyo-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "10:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "nechama-bakery-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:00-00:00",
+   "mon": "06:00-00:00",
+   "tue": "06:00-00:00",
+   "wed": "06:00-00:00",
+   "thu": "06:00-15:00",
+   "fri": "closed",
+   "sat": "20:30-02:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "chalat-habayit-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:00-21:45",
+   "mon": "06:00-21:45",
+   "tue": "06:00-21:45",
+   "wed": "06:00-21:45",
+   "thu": "06:00-21:45",
+   "fri": "06:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-41ced4": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "new-deli-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "falafel-bar-shalom-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "beit-shemesh-423a09": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-22:00",
+   "mon": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00",
+   "thu": "08:00-22:00",
+   "fri": "08:00-13:00",
+   "sat": "19:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "meshulashim-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:30-23:00",
+   "mon": "10:30-23:00",
+   "tue": "10:30-23:00",
+   "wed": "10:30-23:00",
+   "thu": "10:30-23:00",
+   "fri": "10:30-14:30",
+   "sat": "19:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "tashkent-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-17:00",
+   "mon": "10:00-20:00",
+   "tue": "10:00-20:00",
+   "wed": "10:00-20:00",
+   "thu": "10:00-20:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "baguette-hakastel-mevaseret": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-00:00",
+   "mon": "10:00-00:00",
+   "tue": "10:00-00:00",
+   "wed": "10:00-00:00",
+   "thu": "10:00-00:00",
+   "fri": "closed",
+   "sat": "18:30-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "ninos-pizza-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-22:00",
+   "mon": "12:00-22:00",
+   "tue": "12:00-22:00",
+   "wed": "12:00-22:00",
+   "thu": "12:00-23:00",
+   "fri": "10:00-13:30",
+   "sat": "19:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "japan-japan-gush-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "10:00-14:00",
+   "sat": "18:30-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "chalat-habayit-hashiva": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "closed",
+   "sat": "20:00-14:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "kapao-beit-shemesh": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-23:00",
+   "mon": "12:00-23:00",
+   "tue": "12:00-23:00",
+   "wed": "12:00-23:00",
+   "thu": "12:00-00:00",
+   "fri": "closed",
+   "sat": "19:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "burgeroad-srigim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "13:00-23:00",
+   "mon": "09:00-17:00",
+   "tue": "13:00-23:00",
+   "wed": "13:00-23:00",
+   "thu": "13:00-00:00",
+   "fri": "closed",
+   "sat": "19:30-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "rechov-yerushalmi-ein-hemed": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-16:00",
+   "mon": "09:00-16:00, 18:00-22:30",
+   "tue": "09:00-16:00, 18:00-22:30",
+   "wed": "09:00-16:00, 18:00-22:30",
+   "thu": "09:00-16:00, 18:00-23:00",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "pinati-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "fri": "08:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lechem-talmi-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-19:00",
+   "mon": "07:30-19:00",
+   "tue": "07:30-19:00",
+   "wed": "07:30-19:00",
+   "thu": "07:30-19:00",
+   "fri": "07:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "talcake-tekoa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "fri": "06:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lechmasha-tekoa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "fri": "07:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "madeleine-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-19:00",
+   "mon": "07:00-19:00",
+   "tue": "07:00-19:00",
+   "wed": "07:00-19:00",
+   "thu": "07:00-19:00",
+   "fri": "07:00-12:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "meshek-48-rosh-tzurim": {
+  "status": "OPERATIONAL",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "bar-bara-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "19:30-01:00",
+   "mon": "19:30-01:00",
+   "tue": "19:30-01:00",
+   "wed": "19:30-01:00",
+   "thu": "19:30-02:00",
+   "fri": "closed",
+   "sat": "21:30-02:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "jusri-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "08:30-14:00",
+   "sat": "18:30-21:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "tziona-kfar-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "08:30-14:00",
+   "sat": "18:30-21:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-d02982eb": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-4d6c4d6b": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "09:00-15:00",
+   "tue": "09:00-15:00",
+   "wed": "09:00-15:00",
+   "thu": "09:00-15:00",
+   "fri": "08:30-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-df3459f4": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "09:00-15:00",
+   "thu": "09:00-15:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-f7723d11": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-16:30",
+   "mon": "09:00-16:30",
+   "tue": "09:00-16:30",
+   "wed": "09:00-16:30",
+   "thu": "09:00-16:30",
+   "fri": "09:00-16:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-50af3bf0": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "09:00-15:00",
+   "tue": "09:00-15:00",
+   "wed": "09:00-15:00",
+   "thu": "09:00-15:00",
+   "fri": "08:30-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-a00c3340": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-20:00",
+   "mon": "08:00-20:00",
+   "tue": "08:00-20:00",
+   "wed": "08:00-20:00",
+   "thu": "08:00-21:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-8dcdf87e": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-15:00",
+   "mon": "08:30-15:00",
+   "tue": "08:30-14:00, 16:30-21:00",
+   "wed": "08:30-15:00",
+   "thu": "08:30-15:00",
+   "fri": "08:30-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-4dad43c8": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00, 17:00-23:00",
+   "mon": "08:00-14:00, 17:00-23:00",
+   "tue": "08:00-14:00, 17:00-23:00",
+   "wed": "08:00-14:00, 17:00-23:00",
+   "thu": "08:00-14:00, 17:00-23:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-b8f33d78": {
+  "status": "CLOSED_TEMPORARILY",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "ct-1c04d425": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:30-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-fd7e8150": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:30-15:00",
+   "tue": "08:30-15:00",
+   "wed": "08:30-15:00",
+   "thu": "08:30-15:00",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-5b440eb2": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-22:00",
+   "mon": "12:00-22:00",
+   "tue": "12:00-22:00",
+   "wed": "12:00-22:00",
+   "thu": "12:00-22:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-3b0a5e3a": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "09:00-14:00",
+   "tue": "09:00-14:00",
+   "wed": "09:00-14:00",
+   "thu": "09:00-14:00",
+   "fri": "09:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-be089606": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-20:00",
+   "mon": "08:00-20:00",
+   "tue": "08:00-20:00",
+   "wed": "08:00-20:00",
+   "thu": "08:00-20:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-a05d1af4": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-13:00",
+   "mon": "08:00-15:00",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-64fa3375": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "16:00-22:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-4d268253": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "09:00-14:00, 17:00-22:00",
+   "thu": "09:00-14:00, 17:00-23:00",
+   "fri": "09:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-a63420c6": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00",
+   "mon": "08:00-14:00",
+   "tue": "08:00-19:00",
+   "wed": "08:00-14:00",
+   "thu": "08:00-19:00",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-82df44eb": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "08:30-13:30",
+   "fri": "08:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-57600835": {
+  "status": "CLOSED_TEMPORARILY",
+  "hours": null,
+  "checked": "2026-12-01"
+ },
+ "ct-e47af218": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:30-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-41046c5a": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "10:00-13:00, 17:00-20:30",
+   "thu": "10:00-13:00, 17:00-20:30",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-462f4234": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-23:00",
+   "mon": "09:00-23:00",
+   "tue": "09:00-23:00",
+   "wed": "09:00-23:00",
+   "thu": "09:00-23:00",
+   "fri": "09:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-43024454": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-19:00",
+   "mon": "07:30-19:00",
+   "tue": "07:30-19:00",
+   "wed": "07:30-19:00",
+   "thu": "07:30-19:00",
+   "fri": "07:30-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-3ee0bb6a": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-14:00",
+   "mon": "09:00-14:00",
+   "tue": "09:00-14:00",
+   "wed": "09:00-14:00",
+   "thu": "09:00-14:00",
+   "fri": "08:30-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "aloni-farm-bekoa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "bishik-mishmar-ayalon": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "19:00-23:30",
+   "wed": "19:00-23:30",
+   "thu": "19:00-23:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "carmi-burger-azaria": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "18:00-23:00",
+   "mon": "18:00-23:00",
+   "tue": "18:00-23:00",
+   "wed": "18:00-23:00",
+   "thu": "18:00-23:00",
+   "fri": "closed",
+   "sat": "18:00-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "green-restaurant-petahia": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-15:30",
+   "mon": "09:00-15:30",
+   "tue": "09:00-15:30",
+   "wed": "09:00-15:30",
+   "thu": "09:00-15:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "coffee-cart-beit-ezra": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "kfarit-batabun-berechya": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-23:00",
+   "mon": "12:00-23:00",
+   "tue": "12:00-23:00",
+   "wed": "12:00-23:00",
+   "thu": "12:00-23:30",
+   "fri": "closed",
+   "sat": "19:30-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "last-chance-almog": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:00-19:30",
+   "mon": "10:00-21:00",
+   "tue": "10:00-21:00",
+   "wed": "10:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "08:30-17:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "burgersbar-almog": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-20:00",
+   "mon": "12:00-20:00",
+   "tue": "12:00-20:00",
+   "wed": "12:00-20:00",
+   "thu": "12:00-20:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lachisha-cart-karmei-katif": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-14:00",
+   "mon": "09:00-14:00",
+   "tue": "09:00-14:00",
+   "wed": "closed",
+   "thu": "09:00-14:00",
+   "fri": "08:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "atza-sushi-tzur-hadassah": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:30-23:00",
+   "mon": "11:30-23:00",
+   "tue": "11:30-23:00",
+   "wed": "11:30-23:00",
+   "thu": "11:30-23:30",
+   "fri": "closed",
+   "sat": "18:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "salento-cafe-odim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-15:00",
+   "mon": "08:00-15:00",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "sea-cafe-gaash": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "06:30-22:00",
+   "mon": "06:30-22:00",
+   "tue": "06:30-22:00",
+   "wed": "06:30-22:00",
+   "thu": "06:30-22:00",
+   "fri": "08:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "bens-food-truck-shaarei-avraham": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "09:00-14:00",
+   "fri": "00:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "lucky-ben-ein-rafa": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-20:30",
+   "mon": "11:00-20:30",
+   "tue": "11:00-20:30",
+   "wed": "11:00-20:30",
+   "thu": "11:00-20:30",
+   "fri": "10:00-16:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "malkat-hamemulaim-ein-naquba": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-17:00",
+   "mon": "08:00-17:00",
+   "tue": "08:00-17:00",
+   "wed": "08:00-17:00",
+   "thu": "08:00-17:00",
+   "fri": "08:00-17:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "big-apple-pizza-harim-mall": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "10:30-23:00",
+   "mon": "10:30-23:00",
+   "tue": "10:30-23:00",
+   "wed": "10:30-23:00",
+   "thu": "10:30-23:00",
+   "fri": "10:30-14:00",
+   "sat": "19:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "roza-gush-etzion": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:30-22:00",
+   "mon": "12:30-22:00",
+   "tue": "12:30-22:00",
+   "wed": "12:30-22:00",
+   "thu": "12:30-22:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ranch-house-ein-bokek": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "18:30-22:00",
+   "mon": "18:30-22:00",
+   "tue": "18:30-22:00",
+   "wed": "18:30-22:00",
+   "thu": "18:30-22:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "nura-kiryat-anavim": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-23:00",
+   "mon": "12:00-23:00",
+   "tue": "12:00-23:00",
+   "wed": "12:00-23:00",
+   "thu": "12:00-23:00",
+   "fri": "09:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "masaeat-kfar-uria": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "10:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "chirik-soups-grill": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-21:30",
+   "mon": "11:00-21:30",
+   "tue": "11:00-21:30",
+   "wed": "11:00-21:30",
+   "thu": "11:00-21:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "new-deli-shoeva": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-00:00",
+   "mon": "11:00-00:00",
+   "tue": "11:00-00:00",
+   "wed": "11:00-00:00",
+   "thu": "11:00-00:00",
+   "fri": "11:00-15:00",
+   "sat": "18:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "pizza-bella-tzalfon": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "17:00-23:00",
+   "mon": "17:00-23:00",
+   "tue": "17:00-23:00",
+   "wed": "17:00-23:00",
+   "thu": "17:00-23:00",
+   "fri": "closed",
+   "sat": "19:00-00:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "starving-beit-oved": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "fri": "11:30-16:00",
+   "sat": "20:00-00:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "falafel-baribua-beit-oved": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "fri": "09:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-60a428e5": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-12:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-640a44b6": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-20:00",
+   "mon": "08:00-20:00",
+   "tue": "08:00-20:00",
+   "wed": "08:00-20:00",
+   "thu": "08:00-20:00",
+   "fri": "08:00-15:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-07af613e": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-17:00",
+   "mon": "08:00-17:00",
+   "tue": "08:00-17:00",
+   "wed": "08:00-17:00",
+   "thu": "08:00-17:00",
+   "fri": "08:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "hatzer-ein-kerem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "12:00-23:00",
+   "mon": "12:00-23:00",
+   "tue": "12:00-23:00",
+   "wed": "12:00-23:00",
+   "thu": "12:00-23:00",
+   "fri": "09:30-13:00",
+   "sat": "19:30-22:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "ishlechem-taoz": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:00-18:00",
+   "tue": "08:00-18:00",
+   "wed": "08:00-18:00",
+   "thu": "08:00-18:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "itta-ein-kerem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-16:00",
+   "mon": "09:00-16:00",
+   "tue": "09:00-16:00",
+   "wed": "09:00-16:00",
+   "thu": "09:00-16:00",
+   "fri": "08:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-luna-ein-kerem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-15:00",
+   "mon": "08:00-15:00",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "pauza-even-shmuel": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "pizza-bakikar-aluma": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "14:00-23:00",
+   "mon": "14:00-23:00",
+   "tue": "14:00-23:00",
+   "wed": "14:00-23:00",
+   "thu": "14:00-23:00",
+   "fri": "closed",
+   "sat": "20:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "hamiflatzet-ein-kerem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "17:00-23:30",
+   "tue": "17:00-23:30",
+   "wed": "17:00-23:30",
+   "thu": "17:00-23:30",
+   "fri": "closed",
+   "sat": "21:00-23:30"
+  },
+  "checked": "2026-12-01"
+ },
+ "haagala-ayanot": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:45-18:30",
+   "mon": "07:45-18:30",
+   "tue": "07:45-18:30",
+   "wed": "07:45-22:00",
+   "thu": "07:45-22:00",
+   "fri": "08:00-16:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "tzabas-cholent-ein-kerem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "13:30-01:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "falafel-yeda-bnei-reem": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "11:00-16:30",
+   "tue": "11:00-16:30",
+   "wed": "11:00-16:30",
+   "thu": "11:00-16:30",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "new-deli-tzur-hadassah": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "11:00-22:30",
+   "mon": "11:00-22:30",
+   "tue": "11:00-22:30",
+   "wed": "11:00-22:30",
+   "thu": "11:00-23:00",
+   "fri": "closed",
+   "sat": "19:30-23:00"
+  },
+  "checked": "2026-12-01"
+ },
+ "derech-hagefen-beit-zayit": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "fri": "08:00-13:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "orchid-greenhouse-cafe-maale-hahamisha": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:30-16:00",
+   "mon": "08:30-16:00",
+   "tue": "08:30-16:00",
+   "wed": "08:30-16:00",
+   "thu": "08:30-16:00",
+   "fri": "08:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-barza-motza-illit": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-16:00",
+   "mon": "08:00-17:00",
+   "tue": "08:00-18:00",
+   "wed": "08:00-18:00",
+   "thu": "08:00-18:30",
+   "fri": "08:00-16:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "cafe-moreshet-motza-illit": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-20:00",
+   "mon": "09:00-20:00",
+   "tue": "09:00-20:00",
+   "wed": "09:00-20:00",
+   "thu": "09:00-20:00",
+   "fri": "09:00-14:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "chontys-beit-meir": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "19:00-02:00",
+   "fri": "closed",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "vanilla-baking-mevo-beitar": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-17:00",
+   "mon": "09:00-17:00",
+   "tue": "09:00-17:00",
+   "wed": "09:00-17:00",
+   "thu": "09:00-18:00",
+   "fri": "09:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-1a7b1d24": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-13:00",
+   "mon": "09:00-13:00",
+   "tue": "09:00-13:00",
+   "wed": "09:00-13:00",
+   "thu": "09:00-13:00",
+   "fri": "09:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-9570d238": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "07:30-13:00",
+   "fri": "07:30-12:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-53b93733": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "08:00-13:30",
+   "thu": "08:00-13:30",
+   "fri": "08:30-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-33230d65": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:30-22:00",
+   "mon": "07:30-22:00",
+   "tue": "07:30-22:00",
+   "wed": "07:30-22:00",
+   "thu": "07:30-22:00",
+   "fri": "07:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-dda36bbe": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "07:00-17:00",
+   "mon": "07:00-17:00",
+   "tue": "07:00-17:00",
+   "wed": "07:00-17:00",
+   "thu": "07:00-19:00",
+   "fri": "07:00-15:30",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-36042cc7": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00",
+   "mon": "08:00-14:00",
+   "tue": "closed",
+   "wed": "08:00-14:00",
+   "thu": "08:00-13:00",
+   "fri": "09:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-f155d163": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00",
+   "mon": "08:00-14:00",
+   "tue": "08:00-14:00",
+   "wed": "08:00-14:00",
+   "thu": "08:00-14:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-7baa5fff": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "08:00-13:00",
+   "tue": "08:00-13:00",
+   "wed": "08:00-13:00",
+   "thu": "08:00-13:00, 18:00-22:00",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-40afb54b": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "09:00-14:00",
+   "mon": "09:00-14:00",
+   "tue": "09:00-14:00",
+   "wed": "09:00-14:00",
+   "thu": "08:00-14:00, 19:00-22:30",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-8d903ba0": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-13:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-c0404d00": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "08:00-14:00",
+   "mon": "08:00-14:00",
+   "tue": "08:00-14:00",
+   "wed": "08:00-14:00",
+   "thu": "08:00-14:00",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-0d954588": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "08:00-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ },
+ "ct-67ae25d0": {
+  "status": "OPERATIONAL",
+  "hours": {
+   "sun": "closed",
+   "mon": "closed",
+   "tue": "closed",
+   "wed": "closed",
+   "thu": "closed",
+   "fri": "09:30-14:00",
+   "sat": "closed"
+  },
+  "checked": "2026-12-01"
+ }
+}
