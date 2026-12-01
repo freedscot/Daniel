@@ -16323,6 +16323,211 @@
       "setting": "regular"
     },
     {
+      "id": "new-deli-tzur-hadassah",
+      "type": "restaurant",
+      "name_he": "ניו-דלי צור הדסה",
+      "name_en": "New Deli (Tzur Hadassah)",
+      "lat": 31.71313,
+      "lng": 35.09912,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Own website footer: 'כשר בשרי'; menu photo (Dec 2021): 'כל המוצרים בחזקת בשרי'; review (8 yrs): 'delicious and kosher food'. (Claude extension check, 1 Dec 2026; no certificate photo found.)",
+      "dairy_meat": "meat",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Saturday night only, after Shabbat."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=150396902867329068",
+      "source_urls": [
+        "https://maps.google.com/?cid=150396902867329068"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "רכסים 15, צור הדסה, 9987500",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "derech-hagefen-beit-zayit",
+      "type": "restaurant",
+      "name_he": "דרך הגפן",
+      "name_en": "Derech HaGefen (Beit Zayit)",
+      "lat": 31.78189,
+      "lng": 35.16156,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Own website: 'מטבח שף ים תיכוני כשר'; review (4 yrs): 'best kosher breakfast restaurants'. (Claude extension check, 1 Dec 2026; no certificate photo found.)",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Shabbat."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=2651245993192133616",
+      "source_urls": [
+        "https://maps.google.com/?cid=2651245993192133616"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "דרך הגפן 1, בית זית",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "orchid-greenhouse-cafe-maale-hahamisha",
+      "type": "cafe",
+      "name_he": "קפה חממת הסחלבים",
+      "name_en": "Orchid Greenhouse café (Ma'ale HaHamisha)",
+      "lat": 31.8182,
+      "lng": 35.11336,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "Tzohar (per a review)",
+      "kashrut_level": "other",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (2 yrs): 'a Kosher dairy place with the supervision of Tzohar (self-supervision)'. (Claude extension check, 1 Dec 2026; no certificate photo found.)",
+      "dairy_meat": "dairy",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Shabbat."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=9809778141570193397",
+      "source_urls": [
+        "https://maps.google.com/?cid=9809778141570193397"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "חממת הסחלבים, מעלה החמישה, 9083500",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "cafe-barza-motza-illit",
+      "type": "cafe",
+      "name_he": "קפה בארזה",
+      "name_en": "Cafe Barza (Motza Illit)",
+      "lat": 31.79234,
+      "lng": 35.16377,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google reviews: 'Kosher!!' (1 month ago); 'Fantastic kosher experience' (1 yr ago). (Claude extension check, 1 Dec 2026; no certificate photo found.)",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=12097207850015833454",
+      "source_urls": [
+        "https://maps.google.com/?cid=12097207850015833454"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "לודוויג בלום, מוצא עילית",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "cafe-moreshet-motza-illit",
+      "type": "cafe",
+      "name_he": "קפה מורשת",
+      "name_en": "Cafe Moreshet (Motza Illit)",
+      "lat": 31.79554,
+      "lng": 35.15327,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Jerusalem hills",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (3 weeks ago): 'strictly kosher!'. (Claude extension check, 1 Dec 2026; no certificate photo found.)",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Shabbat."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=5648921579367278553",
+      "source_urls": [
+        "https://maps.google.com/?cid=5648921579367278553"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "ארזה‬‎ 1, מוצא עילית, 9082000",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
       "id": "hith-mystery-and-magic-at-hurvat-loya",
       "type": "hike",
       "name_he": "Mystery and Magic at Hurvat Beit Loya",
