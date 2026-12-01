@@ -7938,5 +7938,83 @@
   "seasonal_notes": "",
   "my_notes": "ארזה‬‎ 1, מוצא עילית, 9082000",
   "visited": false
+ },
+ {
+  "id": "chontys-beit-meir",
+  "type": "cafe",
+  "name_he": "צ'ונטיס",
+  "name_en": "Chonty's (Beit Meir)",
+  "lat": 31.79679,
+  "lng": 35.03787,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Jerusalem hills",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (2 weeks ago): 'זה מקום כשר… כל המוצרים בד\"ץ' (the place is kosher, all products Badatz) – products, not necessarily a certificate for the place. Read via the Places API on 1 Dec 2026; certificate not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: סגור | יום שני: סגור | יום שלישי: סגור | יום רביעי: סגור | יום חמישי: 19:00–2:00 | יום שישי: סגור | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=3801996376292715583",
+  "source_urls": [
+   "https://maps.google.com/?cid=3801996376292715583"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "58, Beit Meir. About 0.4 km from: Masarek Park Sunset Trail.",
+  "visited": false
+ },
+ {
+  "id": "vanilla-baking-mevo-beitar",
+  "type": "cafe",
+  "name_he": "ונילה אפייה ביתית",
+  "name_en": "Vanilla home bakery (Mevo Beitar)",
+  "lat": 31.72211,
+  "lng": 35.10373,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Jerusalem hills",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (1 month ago) praising its catering: 'טעים, כשר'. The owner's menu labels items חלבי / פרווה. Read via the Places API on 1 Dec 2026; certificate not seen.",
+  "dairy_meat": "dairy & parve",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 9:00–17:00 | יום שני: 9:00–17:00 | יום שלישי: 9:00–17:00 | יום רביעי: 9:00–17:00 | יום חמישי: 9:00–18:00 | יום שישי: 9:00–14:00 | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=864236038284986287",
+  "source_urls": [
+   "https://maps.google.com/?cid=864236038284986287"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "המייסדים 224, מבוא ביתר, 9987800. About 0.3 km from: Loop Trail at Mount Refaim.",
+  "visited": false
  }
 ]
