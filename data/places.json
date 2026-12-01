@@ -14762,6 +14762,375 @@
       "setting": "regular"
     },
     {
+      "id": "aloni-farm-bekoa",
+      "type": "cafe",
+      "name_he": "משק אלוני",
+      "name_en": "Aloni Farm (Beko'a)",
+      "lat": 31.82603,
+      "lng": 34.92286,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Shfela / Lachish",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (6 months ago): 'The place is strictly kosher'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=7479015226356175333",
+      "source_urls": [
+        "https://maps.google.com/?cid=7479015226356175333"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "50, בקוע",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "bishik-mishmar-ayalon",
+      "type": "restaurant",
+      "name_he": "בישיק המבשלה",
+      "name_en": "Bishik (Mishmar Ayalon)",
+      "lat": 31.87423,
+      "lng": 34.94762,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Central Israel",
+      "kashrut_body": "Badatz Machpud (per reviews)",
+      "kashrut_level": "badatz",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google reviews: 2 yrs ago 'kosher at the Mahfoud level'; 4 yrs ago 'kosher according to Rabbi Mahfod… only the goose liver… only rabbinic'; 8 yrs ago 'kosher and therefore not open on Shabbat'. Not seen on a certificate. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "meat",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Fri & Sat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=12238582819509857671",
+      "source_urls": [
+        "https://maps.google.com/?cid=12238582819509857671"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "האלון 26, משמר איילון",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "carmi-burger-azaria",
+      "type": "food_truck",
+      "name_he": "כרמי בורגר",
+      "name_en": "Carmi Burger food truck (Azaria)",
+      "lat": 31.89565,
+      "lng": 34.90704,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Central Israel",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (1 yr ago): 'a meaty food truck that is kosher'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "meat",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Saturday evening only, after Shabbat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=2883357993251386834",
+      "source_urls": [
+        "https://maps.google.com/?cid=2883357993251386834"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "המייסדים 78, עזריה, 97992",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "green-restaurant-petahia",
+      "type": "restaurant",
+      "name_he": "המסעדה הירוקה",
+      "name_en": "The Green Restaurant (Petahia)",
+      "lat": 31.86508,
+      "lng": 34.88446,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Central Israel",
+      "kashrut_body": "not stated (reviewer saw a certificate)",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google reviews: 3 yrs ago '(and with a kosher certificate)'; 4 yrs ago 'a big sign and a note that it's kosher'. Issuer not known. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Fri & Sat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=6998382024867969040",
+      "source_urls": [
+        "https://maps.google.com/?cid=6998382024867969040"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "השקד 60, פתחיה",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "coffee-cart-beit-ezra",
+      "type": "cart",
+      "name_he": "עגלת קפה בר במושב",
+      "name_en": "Coffee cart bar (Moshav Beit Ezra)",
+      "lat": 31.7395,
+      "lng": 34.66574,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Coast (south)",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (3 months ago): 'Kosher place'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Saturday (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=973624790212310122",
+      "source_urls": [
+        "https://maps.google.com/?cid=973624790212310122"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "משק 68, בית עזרא",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "kfarit-batabun-berechya",
+      "type": "restaurant",
+      "name_he": "כפרית בטאבון",
+      "name_en": "Kfarit BaTabun (Berechya)",
+      "lat": 31.66911,
+      "lng": 34.62634,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Coast (south)",
+      "kashrut_body": "Mehadrin (issuer not named)",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google reviews: 4 yrs ago 'Kosher Mehadrin.'; 9 months ago 'strictly kosher'; 5 yrs ago 'kosher dairy food'. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "dairy",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Saturday evening only, after Shabbat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=15876490621503396393",
+      "source_urls": [
+        "https://maps.google.com/?cid=15876490621503396393"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "רחוב חבצלת השרון, ברכיה, 79852",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "last-chance-almog",
+      "type": "restaurant",
+      "name_he": "לאסט צ'אנס",
+      "name_en": "Last Chance (Almog, Dead Sea)",
+      "lat": 31.80169,
+      "lng": 35.45936,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Dead Sea / Judean desert",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google reviews: 1 yr ago 'The place is kosher'; 5 yrs ago 'the only kosher restaurant that we found', and several more. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": ""
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=4950040598981191086",
+      "source_urls": [
+        "https://maps.google.com/?cid=4950040598981191086"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "כביש מס 1, אלמוג",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "burgersbar-almog",
+      "type": "restaurant",
+      "name_he": "בורגרס בר אלמוג",
+      "name_en": "BurgersBar (Almog junction)",
+      "lat": 31.80071,
+      "lng": 35.45316,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Dead Sea / Judean desert",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "The business's own Google Maps name includes 'המבורגר כשר'. No reviews yet. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "meat",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Fri & Sat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=675427569243670524",
+      "source_urls": [
+        "https://maps.google.com/?cid=675427569243670524"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "צומת אלמוג, אלמוג",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "lachisha-cart-karmei-katif",
+      "type": "cart",
+      "name_he": "עגלת קפה לכישה",
+      "name_en": "Lachisha coffee cart (Karmei Katif)",
+      "lat": 31.53914,
+      "lng": 34.90843,
+      "coords_confidence": "exact (Google Places sweep)",
+      "area": "Shfela / Lachish",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "third_party",
+      "kashrut_note": "Google review (1 yr ago): 'not least – kosher (even Halav Israel)'. Website lachisha.co.il not checked. Source: Claude extension review check, 1 Dec 2026 (reviews only; certificate photos not checked).",
+      "dairy_meat": "dairy",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "unconfirmed",
+        "notes": "Closed Fri & Sat (Google)."
+      },
+      "seasonal_notes": "",
+      "instagram": null,
+      "website": null,
+      "phone": null,
+      "google_maps_url": "https://maps.google.com/?cid=12412503380943508129",
+      "source_urls": [
+        "https://maps.google.com/?cid=12412503380943508129"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "השריג, כרמי קטיף",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
       "id": "hith-mystery-and-magic-at-hurvat-loya",
       "type": "hike",
       "name_he": "Mystery and Magic at Hurvat Beit Loya",
