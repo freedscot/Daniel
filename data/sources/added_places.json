@@ -7353,5 +7353,317 @@
   "seasonal_notes": "",
   "my_notes": "Address: משתלת ירוק ישראלי, השרף 6 רמת השרון.",
   "visited": false
+ },
+ {
+  "id": "hatzer-ein-kerem",
+  "type": "restaurant",
+  "name_he": "חצר עין כרם",
+  "name_en": "HaTzer Ein Kerem",
+  "lat": 31.76659,
+  "lng": 35.16347,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Jerusalem (Ein Kerem)",
+  "kashrut_body": "בד\"ץ חתם סופר (Badatz Chatam Sofer)",
+  "kashrut_level": "badatz",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Own website FAQ: 'הכשרות שלנו בד\"ץ חתם סופר', mashgiach Rav Binyamin. Reviews (3–4 yrs): 'kosher dairy restaurant'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": ""
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=17682036791965484767",
+  "source_urls": [
+   "https://maps.google.com/?cid=17682036791965484767"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "מדרגות הרומאים, ירושלים, 9574534",
+  "visited": false
+ },
+ {
+  "id": "ishlechem-taoz",
+  "type": "cafe",
+  "name_he": "אישלחם",
+  "name_en": "Ishlechem bakery (Ta'oz)",
+  "lat": 31.80533,
+  "lng": 34.97716,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Beit Shemesh / Mateh Yehuda",
+  "kashrut_body": "רבנות אזורית מטה יהודה (Mateh Yehuda regional rabbinate)",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Own website: 'הכשרה בהשגחת הרבנות האזורית מטה יהודה'. Mehadrin not stated. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Closed Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=13048627869579421671",
+  "source_urls": [
+   "https://maps.google.com/?cid=13048627869579421671"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "משק מס' 31, Ta'oz",
+  "visited": false
+ },
+ {
+  "id": "itta-ein-kerem",
+  "type": "cafe",
+  "name_he": "איתא – בית קפה וחנות",
+  "name_en": "Itta café & shop (Ein Kerem)",
+  "lat": 31.76729,
+  "lng": 35.16239,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Jerusalem (Ein Kerem)",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Maps name says 'כשר'; website: 'קפה | חנות | קהילה כשר'. Review (3 yrs): 'A kosher cafe… limited but strict menu'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Closed Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=13650703643539099398",
+  "source_urls": [
+   "https://maps.google.com/?cid=13650703643539099398"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "מבוא השער 1, ירושלים",
+  "visited": false
+ },
+ {
+  "id": "cafe-luna-ein-kerem",
+  "type": "cafe",
+  "name_he": "קפה לונה",
+  "name_en": "Cafe Luna (Ein Kerem)",
+  "lat": 31.76773,
+  "lng": 35.16222,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Jerusalem (Ein Kerem)",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google reviews: 'kosher with certificate' (1 month ago); 'a kosher place in Ein Kerem' (1 yr ago). (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Closed Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=14411943453223068889",
+  "source_urls": [
+   "https://maps.google.com/?cid=14411943453223068889"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "עין כרם 51, ירושלים, 9574721",
+  "visited": false
+ },
+ {
+  "id": "pauza-even-shmuel",
+  "type": "cafe",
+  "name_he": "פאוזה",
+  "name_en": "Pauza (Even Shmuel)",
+  "lat": 31.57388,
+  "lng": 34.76572,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Shfela / Lachish",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (8 months ago): 'kosher of Halav Israel'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "dairy (chalav Yisrael per a review)",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Closed Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=8305358935811050996",
+  "source_urls": [
+   "https://maps.google.com/?cid=8305358935811050996"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "דרך הפרחים 237, אבן שמואל",
+  "visited": false
+ },
+ {
+  "id": "pizza-bakikar-aluma",
+  "type": "restaurant",
+  "name_he": "פיצה בכיכר בד\"ץ",
+  "name_en": "Pizza BaKikar Badatz (Aluma)",
+  "lat": 31.65107,
+  "lng": 34.74316,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Shfela / Lachish",
+  "kashrut_body": "Badatz – Kiryat Gat Haredi rabbis (per a review)",
+  "kashrut_level": "badatz",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "'בד\"ץ' is in its own name. Review (1 yr): 'kosher, Glatt, by the rabbis of the Kiryat Gat rabbis [Gur, Slonim, Belza, Boyan]'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Saturday night only, after Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=8363352218488475471",
+  "source_urls": [
+   "https://maps.google.com/?cid=8363352218488475471"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "אלומה 1, אלומה",
+  "visited": false
+ },
+ {
+  "id": "hamiflatzet-ein-kerem",
+  "type": "food_truck",
+  "name_he": "המפלצת – עגלה של מחמצת",
+  "name_en": "HaMiflatzet sourdough pizza cart (Ein Kerem)",
+  "lat": 31.76022,
+  "lng": 35.17065,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Jerusalem (Ein Kerem)",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (6 months ago): 'delicious, kosher'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Saturday night only, after Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=10458952991223425396",
+  "source_urls": [
+   "https://maps.google.com/?cid=10458952991223425396"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "צ'ילה 8, ירושלים",
+  "visited": false
+ },
+ {
+  "id": "haagala-ayanot",
+  "type": "cart",
+  "name_he": "העגלה – עגלת קפה במושב עיינות",
+  "name_en": "HaAgala coffee cart (Moshav Ayanot)",
+  "lat": 31.91466,
+  "lng": 34.77007,
+  "coords_confidence": "exact (Google Places sweep)",
+  "area": "Coast (south)",
+  "kashrut_body": "not stated (certificate expected)",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (7 months ago): 'It is kosher now too, but very soon they will receive a certificate'. (Claude extension check, 1 Dec 2026; certificate photo not checked.)",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "unconfirmed",
+   "notes": "Closed Shabbat."
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=678375465832481606",
+  "source_urls": [
+   "https://maps.google.com/?cid=678375465832481606"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "עיינות",
+  "visited": false
  }
 ]
