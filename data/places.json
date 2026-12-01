@@ -134,10 +134,10 @@
       "lng": 34.91356,
       "coords_confidence": "exact (CoffeeTrail pin)",
       "area": "Shfela / Nahal Sorek",
-      "kashrut_body": "Local rabbanut",
+      "kashrut_body": "Mehadrin (issuer not named)",
       "kashrut_level": "unconfirmed",
-      "kashrut_status": "third_party",
-      "kashrut_note": "Only Easy.co.il says 'כשר רבנות מקומית'; CoffeeTrail listing unverified, no kashrut shown.",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Only Easy.co.il says 'כשר רבנות מקומית'; CoffeeTrail listing unverified, no kashrut shown. 1 Dec 2026: its own Instagram bio says 'עגלת קפה כשרה למהדרין'. No certificate photo found.",
       "dairy_meat": "unconfirmed",
       "hours": {
         "by_day": {
@@ -161,7 +161,7 @@
         "https://coffeetrail.co.il/coffeecart/cafe-la-maya/",
         "https://easy.co.il/page/10138992"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-01",
       "my_notes": "",
       "visited": false,
       "inpa": false,
@@ -756,7 +756,7 @@
       "kashrut_body": "Regional rabbanut (Gezer regional council) – disputed",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "unconfirmed",
-      "kashrut_note": "Sources conflict: CoffeeTrail (owner-verified) and ModiinApp say a regional rabbanut certificate (Gezer). A Google Maps visitor update from about a year ago says 'ללא תעודת כשרות. חלבי בלבד. סגור בשבת.' Check on site. 1 Dec 2026: CONFLICT – its Instagram bio says 'כשר - מועצה אזורית גזר', but a visitor update on Maps (1 yr ago) says 'ללא תעודת כשרות, חלבי בלבד'. No certificate photo.",
+      "kashrut_note": "Sources conflict: CoffeeTrail (owner-verified) and ModiinApp say a regional rabbanut certificate (Gezer). A Google Maps visitor update from about a year ago says 'ללא תעודת כשרות. חלבי בלבד. סגור בשבת.' Check on site. 1 Dec 2026: CONFLICT – its Instagram bio says 'כשר - מועצה אזורית גזר', but a visitor update on Maps (1 yr ago) says 'ללא תעודת כשרות, חלבי בלבד'. No certificate photo. 1 Dec 2026 Instagram: bio 'כשר - מועצה אזורית גזר', posts tagged #עגלתקפהכשרה, open Mon–Fri; no certificate photo in highlights or recent posts.",
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
@@ -1365,7 +1365,7 @@
       "kashrut_body": "not stated",
       "kashrut_level": "unconfirmed",
       "kashrut_status": "unconfirmed",
-      "kashrut_note": "Neither Etzion Tourism nor CoffeeTrail shows a hechsher. AI research found 'כשר למהדרין' (Easy) and 'מהדרין גוש עציון' (ChatGPT) – not checked. 1 Dec 2026: the Claude extension couldn't find this listing on Google Maps – it may have closed.",
+      "kashrut_note": "Neither Etzion Tourism nor CoffeeTrail shows a hechsher. AI research found 'כשר למהדרין' (Easy) and 'מהדרין גוש עציון' (ChatGPT) – not checked. 1 Dec 2026: the Claude extension couldn't find this listing on Google Maps – it may have closed. 1 Dec 2026: Instagram still active (last post 3 Oct 2026); no kashrut claim found there.",
       "dairy_meat": "dairy (pastries, pizza, per description)",
       "hours": {
         "by_day": {
@@ -9905,7 +9905,7 @@
       "kashrut_body": "Badatz Beit Yosef (map author thinks so)",
       "kashrut_level": "badatz",
       "kashrut_status": "user_reported",
-      "kashrut_note": "The map's author thinks it is Badatz Beit Yosef but isn't certain (30 Nov 2026). Not in the Ministry registry: Tzur Hadassah falls under the Mateh Yehuda rabbanut, which doesn't publish its list. Check the certificate on the wall. 1 Dec 2026: no certificate in the first Google Maps photos; no website.",
+      "kashrut_note": "The map's author thinks it is Badatz Beit Yosef but isn't certain (30 Nov 2026). Not in the Ministry registry: Tzur Hadassah falls under the Mateh Yehuda rabbanut, which doesn't publish its list. Check the certificate on the wall. 1 Dec 2026: no certificate in the first Google Maps photos; no website. 1 Dec 2026: its Instagram (geppettopizza) uses '#כשר' in several posts; no issuer named. Hours on Instagram: Sun–Thu 9–22, Fri from 08:00.",
       "dairy_meat": "dairy (pizza, pasta)",
       "hours": {
         "by_day": {
@@ -15782,6 +15782,132 @@
       ],
       "last_checked": "2026-12-01",
       "my_notes": "תחנת דלק סונול, בית עובד. About 4.7 km from: The Sorek Estuary at Palmahim.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "ct-60a428e5",
+      "type": "cart",
+      "name_he": "קפאלה",
+      "name_en": "קפאלה",
+      "lat": 31.33061,
+      "lng": 34.91747,
+      "coords_confidence": "exact (CoffeeTrail pin)",
+      "area": "Northern Negev",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Its own Instagram bio (@caffella.il) says 'כשר' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "owner_stated",
+        "notes": "Fridays only (per Instagram)"
+      },
+      "seasonal_notes": "",
+      "instagram": "https://www.instagram.com/caffella.il",
+      "website": null,
+      "phone": "0508870166",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%90%D7%9C%D7%94%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%9B%D7%A8%D7%9E%D7%99%D7%9D",
+      "source_urls": [
+        "https://coffeetrail.co.il/coffeecart/caffella/",
+        "https://www.instagram.com/caffella.il"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "Address: קיבוץ כרמים.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "ct-640a44b6",
+      "type": "cart",
+      "name_he": "סוסקפה",
+      "name_en": "סוסקפה",
+      "lat": 32.15757,
+      "lng": 34.94549,
+      "coords_confidence": "exact (CoffeeTrail pin)",
+      "area": "Central Israel",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Its own Instagram bio (@sus_cafe_farm) says 'כשר' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "owner_stated",
+        "notes": "Sun–Fri (per Instagram)"
+      },
+      "seasonal_notes": "",
+      "instagram": "https://www.instagram.com/sus_cafe_farm",
+      "website": null,
+      "phone": "0772325560",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%A1%D7%A7%D7%A4%D7%94%20%D7%A9%D7%91%D7%A2%D7%AA%20%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%9D%201%2C%20%D7%A9%D7%93%D7%99%20%D7%97%D7%9E%D7%93",
+      "source_urls": [
+        "https://coffeetrail.co.il/coffeecart/suscafe/",
+        "https://www.instagram.com/sus_cafe_farm"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "Address: שבעת המינים 1, שדי חמד.",
+      "visited": false,
+      "inpa": false,
+      "setting": "regular"
+    },
+    {
+      "id": "ct-07af613e",
+      "type": "cart",
+      "name_he": "מיקא",
+      "name_en": "מיקא",
+      "lat": 32.13892,
+      "lng": 34.82613,
+      "coords_confidence": "exact (CoffeeTrail pin)",
+      "area": "Sharon / coast",
+      "kashrut_body": "not stated",
+      "kashrut_level": "unconfirmed",
+      "kashrut_status": "owner_stated",
+      "kashrut_note": "Its own Instagram bio (@mikacoffee_) says 'כשר עם תעודה' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+      "dairy_meat": "unconfirmed",
+      "hours": {
+        "by_day": {
+          "sun": null,
+          "mon": null,
+          "tue": null,
+          "wed": null,
+          "thu": null,
+          "fri": null,
+          "sat": null
+        },
+        "status": "owner_stated",
+        "notes": "Sun–Fri (per Instagram)"
+      },
+      "seasonal_notes": "",
+      "instagram": "https://www.instagram.com/mikacoffee_",
+      "website": null,
+      "phone": "0539484704",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%A7%D7%90%20%D7%9E%D7%A9%D7%AA%D7%9C%D7%AA%20%D7%99%D7%A8%D7%95%D7%A7%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%2C%20%D7%94%D7%A9%D7%A8%D7%A3%206%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%A9%D7%A8%D7%95%D7%9F",
+      "source_urls": [
+        "https://coffeetrail.co.il/coffeecart/mika/",
+        "https://www.instagram.com/mikacoffee_"
+      ],
+      "last_checked": "2026-12-01",
+      "my_notes": "Address: משתלת ירוק ישראלי, השרף 6 רמת השרון.",
       "visited": false,
       "inpa": false,
       "setting": "regular"

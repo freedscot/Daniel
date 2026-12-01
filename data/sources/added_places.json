@@ -7233,5 +7233,125 @@
   "seasonal_notes": "",
   "my_notes": "תחנת דלק סונול, בית עובד. About 4.7 km from: The Sorek Estuary at Palmahim.",
   "visited": false
+ },
+ {
+  "id": "ct-60a428e5",
+  "type": "cart",
+  "name_he": "קפאלה",
+  "name_en": "קפאלה",
+  "lat": 31.33061,
+  "lng": 34.91747,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Northern Negev",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Instagram bio (@caffella.il) says 'כשר' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "owner_stated",
+   "notes": "Fridays only (per Instagram)"
+  },
+  "instagram": "https://www.instagram.com/caffella.il",
+  "website": null,
+  "phone": "0508870166",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%90%D7%9C%D7%94%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%9B%D7%A8%D7%9E%D7%99%D7%9D",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/caffella/",
+   "https://www.instagram.com/caffella.il"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: קיבוץ כרמים.",
+  "visited": false
+ },
+ {
+  "id": "ct-640a44b6",
+  "type": "cart",
+  "name_he": "סוסקפה",
+  "name_en": "סוסקפה",
+  "lat": 32.15757,
+  "lng": 34.94549,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Central Israel",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Instagram bio (@sus_cafe_farm) says 'כשר' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "owner_stated",
+   "notes": "Sun–Fri (per Instagram)"
+  },
+  "instagram": "https://www.instagram.com/sus_cafe_farm",
+  "website": null,
+  "phone": "0772325560",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%A1%D7%A7%D7%A4%D7%94%20%D7%A9%D7%91%D7%A2%D7%AA%20%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%9D%201%2C%20%D7%A9%D7%93%D7%99%20%D7%97%D7%9E%D7%93",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/suscafe/",
+   "https://www.instagram.com/sus_cafe_farm"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: שבעת המינים 1, שדי חמד.",
+  "visited": false
+ },
+ {
+  "id": "ct-07af613e",
+  "type": "cart",
+  "name_he": "מיקא",
+  "name_en": "מיקא",
+  "lat": 32.13892,
+  "lng": 34.82613,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Sharon / coast",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Instagram bio (@mikacoffee_) says 'כשר עם תעודה' (checked 1 Dec 2026). Issuer not named; no certificate photo found.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "owner_stated",
+   "notes": "Sun–Fri (per Instagram)"
+  },
+  "instagram": "https://www.instagram.com/mikacoffee_",
+  "website": null,
+  "phone": "0539484704",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%A7%D7%90%20%D7%9E%D7%A9%D7%AA%D7%9C%D7%AA%20%D7%99%D7%A8%D7%95%D7%A7%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%2C%20%D7%94%D7%A9%D7%A8%D7%A3%206%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%A9%D7%A8%D7%95%D7%9F",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/mika/",
+   "https://www.instagram.com/mikacoffee_"
+  ],
+  "last_checked": "2026-12-01",
+  "seasonal_notes": "",
+  "my_notes": "Address: משתלת ירוק ישראלי, השרף 6 רמת השרון.",
+  "visited": false
  }
 ]
