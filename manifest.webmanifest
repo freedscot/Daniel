@@ -58,5 +58,6 @@
       "form_factor": "narrow",
       "label": "Plan a hike + coffee day"
     }
-  ]
+  ],
+  "orientation": "portrait"
 }
