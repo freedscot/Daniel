@@ -600,7 +600,7 @@
   // ---------- about ----------
   const ABOUT = {
     en: `<h3>Coffee &amp; Tiyul</h3>
-      <p>A map of kosher coffee carts, cafés and food trucks, and the hikes and springs around them – Jerusalem hills, Beit Shemesh, the Elah Valley, Gush Etzion and the Modiin area. Open a hike to see kosher stops within about 15 minutes' drive, or a café to see the hikes near it.</p>
+      <p>A map of kosher coffee carts, cafés and food trucks, and the hikes and springs around them – from Beit Shemesh, the Jerusalem hills, the Elah Valley and Gush Etzion out to the Shfela, the Dead Sea, the Negev and the Carmel. Open a hike to see kosher stops within about 15 minutes' drive, or a café to see the hikes near it.</p>
       <div class="warnbox"><b>Kashrut:</b> this map shows what each source says about a place's hechsher, with the date it was checked. Certificates change and expire – <b>always check the certificate on site.</b></div>
       <h4>How sure is each hechsher?</h4>
       <ul><li><b>Certificate photographed on site</b> – copied from a photo of the certificate, with its expiry date.</li>
@@ -611,7 +611,8 @@
       <p>CoffeeTrail, the places' own sites, the kosher registry via kasher.info, Etzion Tourism, the Nature &amp; Parks Authority, KKL, Hiking the Holyland, ModiinApp and GoKosher, plus visits. Thanks to all of them. Maps: Google Maps / © OpenStreetMap contributors. Drive times: OSRM.</p>
       <h4>Your privacy</h4>
       <p>"I've been here" and your notes are saved only on your phone. Your location is used only on your phone for "Near me" and drive times (sent to the routing service, not stored).</p>
-      <p>Missing a place or found a mistake? Use <b>➕ Suggest a place</b> at the bottom of the list.</p>`,
+      <p>Missing a place or found a mistake? Use <b>➕ Suggest a place</b> at the bottom of the list.</p>
+      <p class="note"><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a> – no account, no ads, no tracking.</p>`,
     he: `<h3>טיול וקפה</h3>
       <p>מפה של עגלות קפה, בתי קפה ופודטראקים כשרים, והמסלולים והמעיינות שסביבם – הרי ירושלים, בית שמש, עמק האלה, גוש עציון ואזור מודיעין. פותחים מסלול ורואים עצירות כשרות עד כ-15 דקות נסיעה, או בית קפה ורואים מסלולים לידו.</p>
       <div class="warnbox"><b>כשרות:</b> המפה מציגה מה כל מקור אומר על הכשרות של המקום, עם תאריך הבדיקה. תעודות משתנות ופגות – <b>תמיד לבדוק את התעודה במקום.</b></div>
@@ -624,7 +625,8 @@
       <p>CoffeeTrail, אתרי המקומות עצמם, מאגר הכשרות דרך kasher.info, תיירות גוש עציון, רשות הטבע והגנים, קק"ל, Hiking the Holyland, ModiinApp ו-GoKosher, וגם ביקורים. תודה לכולם. מפות: Google Maps / © OpenStreetMap. זמני נסיעה: OSRM.</p>
       <h4>פרטיות</h4>
       <p>"ביקרתי כאן" וההערות שלכם נשמרים רק בטלפון שלכם. המיקום משמש רק בטלפון עבור "קרוב אליי" וזמני נסיעה (נשלח לשירות הניווט, לא נשמר).</p>
-      <p>חסר מקום או מצאתם טעות? <b>➕ הצעת מקום</b> בתחתית הרשימה.</p>`,
+      <p>חסר מקום או מצאתם טעות? <b>➕ הצעת מקום</b> בתחתית הרשימה.</p>
+      <p class="note"><a href="privacy.html" target="_blank" rel="noopener">מדיניות פרטיות</a> – בלי הרשמה, בלי פרסומות, בלי מעקב.</p>`,
   };
   function openAbout() {
     $("#aboutBody").innerHTML = ABOUT[S.lang] || ABOUT.en;

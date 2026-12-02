@@ -1,7 +1,7 @@
 {
   "name": "Coffee & Tiyul – kosher coffee and hikes",
   "short_name": "Coffee & Tiyul",
-  "description": "Kosher coffee carts, food trucks and hikes near Ramat Bet Shemesh",
+  "description": "Kosher coffee carts, cafés and food trucks, and the hikes around them – plan a hike + coffee day near Beit Shemesh, Jerusalem hills and beyond.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -33,5 +33,30 @@
       "text": "share_text",
       "url": "share_url"
     }
-  }
+  },
+  "id": "./",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "travel",
+    "food",
+    "lifestyle",
+    "navigation"
+  ],
+  "screenshots": [
+    {
+      "src": "store/screenshot-1-map.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Map of kosher stops and hikes"
+    },
+    {
+      "src": "store/screenshot-3-plan.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Plan a hike + coffee day"
+    }
+  ]
 }
