@@ -300,14 +300,14 @@
       "type": "cart",
       "name_he": "קפה רחל - חוות צהלה",
       "name_en": "Cafe Rachel (Zahala Farm)",
-      "lat": 31.847,
-      "lng": 35.031,
-      "coords_confidence": "approx",
-      "area": "Modiin area",
+      "lat": 31.8543,
+      "lng": 35.0309,
+      "coords_confidence": "exact (Google: חוות צהלה, Mevo Horon – the café is at the farm)",
+      "area": "Latrun / Ayalon valley",
       "kashrut_body": "Rabbanut & regional religious council Mateh Binyamin",
       "kashrut_level": "rabbanut_regular",
       "kashrut_status": "owner_stated",
-      "kashrut_note": "Own site: 'כשר חלבי, בהשגחת הרבנות והמועצה הדתית האזורית מטה בנימין'.",
+      "kashrut_note": "Own site: 'כשר חלבי, בהשגחת הרבנות והמועצה הדתית האזורית מטה בנימין'. 8 Dec 2026: Google doesn't list the café separately; pin moved to Zahala Farm (Mevo Horon) on Google Maps.",
       "dairy_meat": "dairy",
       "hours": {
         "by_day": {
@@ -330,7 +330,7 @@
       "source_urls": [
         "https://zahalafarm.co.il/cafe-rachel/"
       ],
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-01",
       "my_notes": "Horse farm, 7 min from Modiin.",
       "visited": false,
       "inpa": false,
