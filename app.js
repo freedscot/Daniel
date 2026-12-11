@@ -371,7 +371,7 @@
       S.me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
       if (meMarker) meMarker.remove();
       meMarker = L.marker([S.me.lat, S.me.lng], { icon: L.divIcon({ className: "", html: '<div class="me-dot"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }), interactive: false }).addTo(map);
-      map.setView([S.me.lat, S.me.lng], 11);
+      map.setView([S.me.lat, S.me.lng], 14); // close enough that nearby pins show on their own, not merged into clusters
       S.drive = {}; syncQuick(); render();
       const near = S.places.slice().sort((a, b) => km(S.me, pt(a)) - km(S.me, pt(b))).slice(0, 60);
       const d = await driveTimes(S.me, near);
