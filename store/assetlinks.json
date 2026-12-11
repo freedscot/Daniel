@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.freedscot.coffeetiyul",
+    "sha256_cert_fingerprints": [
+      "57:7E:7C:FA:ED:82:F5:99:E4:F0:3E:A5:98:AD:B1:8F:95:AF:B4:0C:00:1E:02:42:E7:83:17:89:5B:65:60:DC"
+    ]
+  }
+}]
