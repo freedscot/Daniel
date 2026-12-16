@@ -5,8 +5,8 @@ EN: Coffee & Tiyul – Kosher Hikes
 HE: טיול וקפה – טיולים וקפה כשר
 
 ## Short description (max 80)
-EN: Kosher coffee carts, cafés & food trucks next to Israel's hikes – plan your day
-HE: עגלות קפה, בתי קפה ופודטראקים כשרים ליד מסלולי טיול – תכננו את היום
+EN: Kosher coffee carts, cafés & food trucks next to Israel's hikes — plan your day
+HE: עגלות קפה, בתי קפה ופודטראקים כשרים ליד מסלולי טיול — תכננו את היום
 
 ## Full description (max 4000)
 ### English
