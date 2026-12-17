@@ -391,5 +391,185 @@
  "hith-oranit-cave-ein-kedem": {},
  "hith-ramon-crater-mount-ardon": {
   "name_he": "הר ארדון – מכתש רמון"
+ },
+ "hith-ramon-crater-nekarot-horseshoe-loop": {
+  "name_he": "מכתש רמון"
+ },
+ "hith-shen-ramon-loop-trail": {
+  "name_he": "פארק לאומי צבעי רמון"
+ },
+ "hith-israel-trail-4-a-beautiful-adventure-at-nahal-dish": {
+  "lat": 32.85805,
+  "lng": 35.26201,
+  "what": "חניון אוטובוסים",
+  "name_he": "שביל ישראל – נחל דישון"
+ },
+ "hith-mount-arbel-hike-through-history": {
+  "name_he": "מבצר ארבל"
+ },
+ "hith-nahal-amud-riverside-loop-trail": {
+  "name_he": "שמורת טבע נחל עמוד"
+ },
+ "hith-meditations-in-the-desert-rahamim-cistern-trail": {},
+ "hith-israel-trail-section-8-lower-nahal-amud": {},
+ "hith-ein-aniam-and-the-hidden-waterfall": {
+  "lat": 32.8729,
+  "lng": 35.55132,
+  "what": "חניון מפל איוב",
+  "name_he": "עין איוב"
+ },
+ "hith-nahal-yehiam-to-klil-hidden-beauty": {
+  "lat": 32.98522,
+  "lng": 35.19038,
+  "what": "חניית אוטובוסים",
+  "name_he": "\"אי שם בכליל\" - צימר"
+ },
+ "hith-farood-falls-catch-them-if-you-can": {
+  "lat": 32.93523,
+  "lng": 35.42807,
+  "what": "Farod River Parking",
+  "name_he": "מפלי פרוד"
+ },
+ "hith-yehiam-fortress-national-park": {
+  "name_he": "גן לאומי מבצר יחיעם"
+ },
+ "hith-majrase-water-trail": {
+  "name_he": "שמורת טבע מג'רסה"
+ },
+ "hith-nahal-barak": {
+  "name_he": "נחל ברק"
+ },
+ "hith-winding-streams-and-castles-montfort-to-nahal-kziv": {
+  "name_he": "מצודת מונפורט"
+ },
+ "hith-israel-trail-5-climbing-mount-meron": {
+  "lat": 32.99333,
+  "lng": 35.41453,
+  "what": "חניון שביל הפיסגה הר מירון"
+ },
+ "hith-galilee-beauty-nahal-neria-and-nahal-moran": {},
+ "hith-nahal-el-al-waterfalls-any-way-you-like-em": {
+  "name_he": "נחל אל על"
+ },
+ "hith-crazy-cliffs-and-desert-pools-at-nahal-tahmason": {
+  "name_he": "נחל תחמס"
+ },
+ "hith-gamla-vulture-lookout-trail": {
+  "name_he": "שמורת טבע גמלא"
+ },
+ "hith-maarat-keshet-keshet-cave": {
+  "lat": 33.07724,
+  "lng": 35.19801,
+  "what": "חניון מערת קשת",
+  "name_he": "מערת קשת"
+ },
+ "hith-coastal-trail-to-rosh-hanikra": {
+  "name_he": "טיילת ראש הנקרה"
+ },
+ "hith-yehudiya-falls-hike": {
+  "name_he": "שמורת יער יהודיה - חניון לילה",
+  "lat": 32.9419,
+  "lng": 35.70143,
+  "what": "חניון יהודיה"
+ },
+ "hith-nahal-betzet-and-nahal-serach": {
+  "name_he": "שמורת נחל בצת"
+ },
+ "hith-alma-cave": {},
+ "hith-upper-zavitan-stream-in-the-golan-heights": {
+  "name_he": "נחל זוויתן"
+ },
+ "hith-israel-trail-3-keren-naftali-to-nahal-dishon": {},
+ "hith-hiking-agamon-hahula": {
+  "lat": 33.11107,
+  "lng": 35.58494,
+  "what": "חניה אגמון החולה",
+  "name_he": "אגמון החולה-קק\"ל, פארק טבע וצפרות"
+ },
+ "hith-ein-divsha-water-trail": {
+  "lat": 33.08465,
+  "lng": 35.64129,
+  "what": "Ein Tina Parking"
+ },
+ "hith-orvim-falls-a-wintertime-wonder": {
+  "name_he": "שמורת נחל עורבים"
+ },
+ "hith-mount-bental-in-the-golan-heights": {
+  "lat": 33.12744,
+  "lng": 35.78332,
+  "what": "חניית שמורת הר אביטל",
+  "name_he": "הר בנטל"
+ },
+ "hith-taking-it-easy-at-nahal-snir-accessible-path": {
+  "lat": 33.23209,
+  "lng": 35.62542,
+  "what": "חניית שמורת נחל שניר",
+  "name_he": "שמורת טבע נחל שניר-חצבני"
+ },
+ "hith-lower-hermon-stream-the-other-banias": {
+  "name_he": "שמורת טבע נחל חרמון"
+ },
+ "hith-mount-hermon-to-odem-forest": {
+  "name_he": "יער אודם"
+ },
+ "hith-tel-dan-nature-reserve": {
+  "name_he": "שמורת תל דן"
+ },
+ "hith-israel-trail-first-segment-tel-hai-to-yiftach": {
+  "name_he": "שמורת תל דן"
+ },
+ "hith-saar-falls": {
+  "name_he": "מפל סער"
+ },
+ "hith-hike-to-banias-springs": {
+  "name_he": "מפל הבניאס והשביל התלוי",
+  "lat": 33.23055,
+  "lng": 35.65128,
+  "what": "חניון הבניאס"
+ },
+ "hith-nahal-govta-to-nimrods-fortress": {
+  "lat": 33.25169,
+  "lng": 35.71271,
+  "what": "חניית מבצר נמרוד",
+  "name_he": "מבצר נמרוד"
+ },
+ "hith-park-timna-the-canyons-trail": {
+  "name_he": "פארק תמנע"
+ },
+ "hith-eilats-red-canyon": {
+  "lat": 29.68114,
+  "lng": 34.87551,
+  "what": "חניון הקנין האדום",
+  "name_he": "הקניון האדום"
+ },
+ "hith-eilat-mountains-from-the-hidden-valley-to-shehoret": {
+  "name_he": "הרי אילת"
+ },
+ "hith-amrams-pillars-loop-trail": {
+  "name_he": "עמודי עמרם"
+ },
+ "hith-little-loop-at-the-black-canyon-eilat": {
+  "name_he": "פארק הולנד"
+ },
+ "hith-gilboa-mountain-adventure-through-pastoral-lands": {
+  "name_he": "חוות הרוח מרכז מבקרים מעלה גלבוע"
+ },
+ "hith-mount-tavor-loop-trail": {
+  "name_he": "מצפור הר תבור"
+ },
+ "hith-kochav-hayarden-belvoir-national-park": {
+  "lat": 32.59474,
+  "lng": 35.51951,
+  "what": "חניית כוכב הירדן",
+  "name_he": "גן לאומי כוכב הירדן"
+ },
+ "hith-rare-beauty-nahal-tavor-galilee": {},
+ "hith-minhat-megiddo-and-tel-megiddo": {
+  "name_he": "גן לאומי תל מגידו"
+ },
+ "hith-nahal-hakibbutzim": {
+  "lat": 32.49855,
+  "lng": 35.46179,
+  "what": "חניון נחל הקיבוצים"
  }
 }

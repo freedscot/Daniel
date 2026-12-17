@@ -8955,5 +8955,707 @@
   "seasonal_notes": "",
   "my_notes": "Address: הכרמל 55, בנימינה.",
   "visited": false
+ },
+ {
+  "id": "burger-drive-migdal",
+  "type": "restaurant",
+  "name_he": "בורגר דרייב",
+  "name_en": "Burger Drive (Migdal, by Mount Arbel)",
+  "lat": 32.83916,
+  "lng": 35.5066,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Kinneret",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (לפני 3 חודשים): \"גבוהים יחסית למסעדות ברמה זהה. המזגן קצת חלש שהיינו בצהריים .  מסעדה כשרה ראיתי שמגיעים הרבה דתיים .\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "meat",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 11:00–23:00 | יום שני: 11:00–23:00 | יום שלישי: 11:00–23:00 | יום רביעי: 11:00–23:00 | יום חמישי: 11:00–23:00 | יום שישי: סגור | יום שבת: 18:00–23:00"
+  },
+  "instagram": null,
+  "website": "https://easy.co.il/page/10034653",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=11017982712308607152",
+  "source_urls": [
+   "https://maps.google.com/?cid=11017982712308607152"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "המייסדים 10, מגדל, 14950. About 2.0 km from: The Cliffs of Arbel – Hike Through History.",
+  "visited": false
+ },
+ {
+  "id": "ben-hamelech-migdal",
+  "type": "restaurant",
+  "name_he": "בן המלך",
+  "name_en": "Ben HaMelech (Migdal junction)",
+  "lat": 32.83643,
+  "lng": 35.50989,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Kinneret",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Google name says 'כשר'. Google review (2 weeks ago): \"י ושותפי סיימנו דיון בבית המשפט בטבריה. ביקשנו המלצוצ על מסעדה טעימה וכשרה מתושבי האזור, והדגשנו את נושא הדגים . השותף שלי\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 11:00–22:00 | יום שני: 11:00–22:00 | יום שלישי: 11:00–22:00 | יום רביעי: 11:00–22:00 | יום חמישי: 11:00–22:00 | יום שישי: 11:00–15:00 | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": "https://zapgroup.wixsite.com/website-783",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=17331658536077076111",
+  "source_urls": [
+   "https://maps.google.com/?cid=17331658536077076111"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "צומת, מגדל, 14950. About 1.9 km from: The Cliffs of Arbel – Hike Through History.",
+  "visited": false
+ },
+ {
+  "id": "rakbab-ein-yaakov",
+  "type": "restaurant",
+  "name_he": "רקבב עין יעקב",
+  "name_en": "Rakbab (Ein Yaakov, by Yehiam)",
+  "lat": 33.00714,
+  "lng": 35.23109,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (2 weeks ago): \"קבב טעים איכותי . מקום יפה באמצע הדרך כשר , בעל הבית מעניק שירות וייחס מצויין\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "meat",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: סגור | יום שני: 12:00–17:00 | יום שלישי: 12:00–17:00 | יום רביעי: 12:00–17:00 | יום חמישי: 12:00–17:00 | יום שישי: סגור | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": "https://only-kebab.netlify.app/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=3411971343983672822",
+  "source_urls": [
+   "https://maps.google.com/?cid=3411971343983672822"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "כביש ראשי, עין יעקב, 2513500. About 1.7 km from: Yehiam Fortress National Park.",
+  "visited": false
+ },
+ {
+  "id": "yain-bahar-ein-yaakov",
+  "type": "restaurant",
+  "name_he": "יין בהר",
+  "name_en": "Yain BaHar bar (Ein Yaakov)",
+  "lat": 33.00868,
+  "lng": 35.22614,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (2 weeks ago): \"וכל טעים ( חלבי ) , שירות מצויין , מקום נפלא לימי הולדת אירועים המקום כשר , בהחלט כדאי\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "dairy (per a review)",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: סגור | יום שני: 16:00–18:00 | יום שלישי: 16:00–18:00 | יום רביעי: 16:00–18:00 | יום חמישי: 13:00–0:30 | יום שישי: 11:00–16:00 | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": "https://www.yainbahar.co.il/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=14845977258356496929",
+  "source_urls": [
+   "https://maps.google.com/?cid=14845977258356496929"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "כניסה, עין יעקב. About 1.6 km from: Yehiam Fortress National Park.",
+  "visited": false
+ },
+ {
+  "id": "lapizzale-merom-golan",
+  "type": "restaurant",
+  "name_he": "לפיצה'לה בר",
+  "name_en": "LaPizzale bar (Merom Golan, by Mount Bental)",
+  "lat": 33.13097,
+  "lng": 35.77818,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Golan",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "A reviewer came because they were looking for a pizzeria with a kashrut certificate. Google review (לפני 4 חודשים): \"צאנו כרגע מלה-פיצהל'ה במרום גולן. הגענו כיון שחיפשנו פיצרייה עם תעודת כשרות. מצאנו את עצמינו במקום שהוא מעל פיצרייה. ממש סו\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 17:00–22:00 | יום שני: 17:00–22:00 | יום שלישי: 17:00–22:00 | יום רביעי: 17:00–22:00 | יום חמישי: 17:00–22:00 | יום שישי: סגור | יום שבת: 18:30–22:00"
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=1146133692970274757",
+  "source_urls": [
+   "https://maps.google.com/?cid=1146133692970274757"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "מרום גולן 1243600. About 0.8 km from: Mount Bental in the Golan Heights.",
+  "visited": false
+ },
+ {
+  "id": "oshi-oshi-gan-hatzafon",
+  "type": "restaurant",
+  "name_he": "אושי אושי גן הצפון",
+  "name_en": "Oshi Oshi sushi (Gan HaTzafon)",
+  "lat": 33.22353,
+  "lng": 35.61461,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (לפני 3 שנים): \"ה מאוד טעים. הילדים אכלו מנות ילדים. סושי ממש ברמה גבוהה.למרות שהסניף כשר וגבינת השמנת טבעונית,  לא היה מורגש בכלל. מזל שלא\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 12:00–23:00 | יום שני: 12:00–23:00 | יום שלישי: 12:00–23:00 | יום רביעי: 12:00–23:00 | יום חמישי: 12:00–23:00 | יום שישי: 11:30–14:30 | יום שבת: 18:30–23:30"
+  },
+  "instagram": null,
+  "website": "https://oshioshi.co.il/%D7%92%D7%9F-%D7%94%D7%A6%D7%A4%D7%95%D7%9F/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=2989429071769723053",
+  "source_urls": [
+   "https://maps.google.com/?cid=2989429071769723053"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Gan. About 1.4 km from: Taking it Easy at Nahal Snir.",
+  "visited": false
+ },
+ {
+  "id": "cheese-pizza-gan-hatzafon",
+  "type": "restaurant",
+  "name_he": "צ'יז פיצה גן הצפון",
+  "name_en": "Cheese Pizza (Gan HaTzafon)",
+  "lat": 33.22343,
+  "lng": 35.61497,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (2 months ago): \"מקום נקי פיצה פשוט מצויינת ומושקעת שווה כל שקל והכי חשוב המקום כשר!!!!! אלופים בהצלחה\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 12:00–22:00 | יום שני: 12:00–22:00 | יום שלישי: 12:00–22:00 | יום רביעי: 11:00–22:00 | יום חמישי: 12:00–22:00 | יום שישי: סגור | יום שבת: 19:00–23:30"
+  },
+  "instagram": null,
+  "website": "https://cheesepizza.co.il/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=3305478433189291248",
+  "source_urls": [
+   "https://maps.google.com/?cid=3305478433189291248"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "גן. About 1.3 km from: Taking it Easy at Nahal Snir.",
+  "visited": false
+ },
+ {
+  "id": "pizza-raffaello-nehalim",
+  "type": "restaurant",
+  "name_he": "פיצה רפאלו",
+  "name_en": "Pizza Raffaello (She'ar Yashuv area)",
+  "lat": 33.2277,
+  "lng": 35.64599,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (לפני חודש): \"פיצה כשרה מעולה. הזמנתי מהאתר, והפיצה הייתה מוכנה בזמן המד\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "dairy",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 16:00–23:00 | יום שני: 16:00–23:00 | יום שלישי: 16:00–23:00 | יום רביעי: 16:00–23:00 | יום חמישי: 16:00–23:00 | יום שישי: סגור | יום שבת: 18:30–0:00"
+  },
+  "instagram": null,
+  "website": "https://www.pizza-raffaello.co.il/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=2277785654406154417",
+  "source_urls": [
+   "https://maps.google.com/?cid=2277785654406154417"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "נחלים 15, שאר ישוב. About 0.8 km from: Lower Hermon Stream – the Other Banias!.",
+  "visited": false
+ },
+ {
+  "id": "hashnitzelia-megiddo",
+  "type": "restaurant",
+  "name_he": "השניצליה צומת מגידו",
+  "name_en": "HaSchnitzelia (Megiddo junction)",
+  "lat": 32.57128,
+  "lng": 35.18431,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Carmel / Menashe",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "third_party",
+  "kashrut_note": "Google review (לפני שבוע): \"היה טעים מצוין וכשר\". Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "meat",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: פתוח 24 שעות | יום שני: פתוח 24 שעות | יום שלישי: פתוח 24 שעות | יום רביעי: פתוח 24 שעות | יום חמישי: פתוח 24 שעות | יום שישי: פתוח 24 שעות | יום שבת: פתוח 24 שעות"
+  },
+  "instagram": null,
+  "website": null,
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=8404779305253889563",
+  "source_urls": [
+   "https://maps.google.com/?cid=8404779305253889563"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "תחנת הדלק דלק צומת מגידו. About 1.7 km from: Minhat Megiddo and Tel Megiddo.",
+  "visited": false
+ },
+ {
+  "id": "hamirpeset-haspin",
+  "type": "restaurant",
+  "name_he": "המרפסת – מסעדה בגולן",
+  "name_en": "HaMirpeset (Haspin, Golan)",
+  "lat": 32.84589,
+  "lng": 35.78987,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Golan",
+  "kashrut_body": "Mehadrin (issuer not named)",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Google name says 'כשר למהדרין'. Read via the Places API on 17 Dec 2026; certificate not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 17:00–22:00 | יום שני: 17:00–22:00 | יום שלישי: 17:00–22:00 | יום רביעי: 17:00–22:00 | יום חמישי: 17:00–22:00 | יום שישי: סגור | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": "https://www.shimmys.co.il/%D7%94%D7%9E%D7%A8%D7%A4%D7%A1%D7%AA/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=2498886621732589162",
+  "source_urls": [
+   "https://maps.google.com/?cid=2498886621732589162"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "1 זית, חספין 1292000. About 1.9 km from: Nahal El Al – Waterfalls Any Way You Like ‘Em.",
+  "visited": false
+ },
+ {
+  "id": "prishtik-beit-hillel",
+  "type": "cafe",
+  "name_he": "פרישטיק – בית קפה וקטיף עצמי",
+  "name_en": "Prishtik – café & pick-your-own (Beit Hillel)",
+  "lat": 33.19972,
+  "lng": 35.60195,
+  "coords_confidence": "exact (Google Places)",
+  "area": "Upper Galilee",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "Its own Google name says 'כשר' (17 Dec 2026). Issuer not named; certificate not seen.",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": null,
+    "mon": null,
+    "tue": null,
+    "wed": null,
+    "thu": null,
+    "fri": null,
+    "sat": null
+   },
+   "status": "third_party",
+   "notes": "יום ראשון: 8:30–15:00 | יום שני: 8:30–15:00 | יום שלישי: 8:30–15:00 | יום רביעי: 8:30–15:00 | יום חמישי: 8:30–15:00 | יום שישי: 8:30–15:00 | יום שבת: סגור"
+  },
+  "instagram": null,
+  "website": "https://www.vitrage-resort.co.il/%D7%A4%D7%A8%D7%99%D7%A9%D7%98%D7%99%D7%A7/",
+  "phone": null,
+  "google_maps_url": "https://maps.google.com/?cid=2540258985904899867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "source_urls": [
+   "https://maps.google.com/?cid=2540258985904899867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "HaPardes 32, Beit Hillel – café with pick-your-own fruit in the Hula valley.",
+  "visited": false
+ },
+ {
+  "id": "ct-289dc39b",
+  "type": "cart",
+  "name_he": "קפה לייבו",
+  "name_en": "קפה לייבו",
+  "lat": 33.13226,
+  "lng": 35.69164,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Golan",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "09:30-15:00",
+    "wed": "09:30-15:00",
+    "thu": "09:30-15:00",
+    "fri": "09:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "ביום רבעי 11/11. העגלה נסגרת ב12.00"
+  },
+  "instagram": "https://www.instagram.com/p/DT18EKcjCN1/",
+  "website": null,
+  "phone": "0546614169",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94%20%D7%9C%D7%99%D7%99%D7%91%D7%95%20%D7%A8%D7%9E%D7%AA%20%D7%94%D7%A0%D7%A9%D7%99%D7%90%20%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/cafe-leibo/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: רמת הנשיא טראמפ. About 171 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-71f85b0b",
+  "type": "cart",
+  "name_he": "קפה מוייז",
+  "name_en": "קפה מוייז",
+  "lat": 32.85123,
+  "lng": 35.66369,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Golan",
+  "kashrut_body": "הרבנות המקומית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות המקומית'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-14:00",
+    "mon": "09:00-14:00",
+    "tue": "09:00-14:00",
+    "wed": "09:00-14:00",
+    "thu": "09:00-14:00",
+    "fri": "08:30-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/cafemoize/",
+  "website": null,
+  "phone": "0526221993",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94%20%D7%9E%D7%95%D7%99%D7%99%D7%96%20%D7%9E%D7%AA%D7%97%D7%9D%20%D7%9C%D7%95%D7%9C%20%D7%90%D7%A8%D7%98%20%D7%9E%D7%95%D7%A9%D7%91%20%D7%A8%D7%9E%D7%95%D7%AA",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/cafe-moize/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: מתחם לול ארט מושב רמות. About 141 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-51be3849",
+  "type": "cart",
+  "name_he": "קרני חיטין",
+  "name_en": "קרני חיטין",
+  "lat": 32.71907,
+  "lng": 35.55877,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Kinneret",
+  "kashrut_body": "not stated",
+  "kashrut_level": "unconfirmed",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות מהדרין'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-15:00",
+    "mon": "09:00-15:00",
+    "tue": "09:00-15:00",
+    "wed": "09:00-15:00",
+    "thu": "09:00-15:00",
+    "fri": "09:00-13:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/karney.hitin",
+  "website": null,
+  "phone": "0528064377",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A8%D7%A0%D7%99%20%D7%97%D7%99%D7%98%D7%99%D7%9F%20%D7%94%D7%9E%D7%A9%D7%AA%D7%9C%D7%94%20%D7%A9%D7%9C%20%D7%A0%D7%99%D7%9E%D7%94%2C%20%D7%9E%D7%95%D7%A9%D7%91%D7%94%20%D7%9B%D7%A0%D7%A8%D7%AA",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/karney-hitin/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: המשתלה של נימה, מושבה כנרת. About 124 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-ad84c158",
+  "type": "cart",
+  "name_he": "מאלה",
+  "name_en": "מאלה",
+  "lat": 32.84962,
+  "lng": 35.73985,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Golan",
+  "kashrut_body": "הרבנות האזורית",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של הרבנות האזורית'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-15:00",
+    "mon": "09:00-15:00",
+    "tue": "09:00-15:00",
+    "wed": "09:00-15:00",
+    "thu": "09:00-15:00",
+    "fri": "09:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/malla.coffee",
+  "website": null,
+  "phone": "0548998449",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%9C%D7%94%20%D7%A2%D7%99%D7%9F%20%D7%A7%D7%A9%D7%AA%D7%95%D7%AA%2C%20%D7%A0%D7%98%D7%95%D7%A8",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/malla/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: עין קשתות, נטור. About 145 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-f8d5b924",
+  "type": "cart",
+  "name_he": "מוישה קפה בשדה",
+  "name_en": "מוישה קפה בשדה",
+  "lat": 32.78807,
+  "lng": 35.439,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Lower Galilee",
+  "kashrut_body": "רבנות גליל תחתון",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של רבנות גליל תחתון'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-18:00",
+    "mon": "09:00-18:00",
+    "tue": "09:00-18:00",
+    "wed": "09:00-18:00",
+    "thu": "09:00-21:00",
+    "fri": "09:00-14:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": ""
+  },
+  "instagram": "https://www.instagram.com/moishe_coffee_cart/",
+  "website": null,
+  "phone": "0503231337",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%99%D7%A9%D7%94%20%D7%A7%D7%A4%D7%94%20%D7%91%D7%A9%D7%93%D7%94%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%9C%D7%91%D7%99%D7%90",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/moishe/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: קיבוץ לביא. About 127 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-4e3f6e92",
+  "type": "cart",
+  "name_he": "אושה",
+  "name_en": "אושה",
+  "lat": 32.94777,
+  "lng": 35.08347,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Lower Galilee",
+  "kashrut_body": "רבנות מרום הגליל",
+  "kashrut_level": "rabbanut_regular",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות של רבנות מרום הגליל'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "closed",
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "09:30-14:00",
+    "fri": "09:00-15:00",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "תמיד כדאי לעקוב אחרינו ולהתעדכן באינסטגרם"
+  },
+  "instagram": "https://www.instagram.com/osha.bustanhagalil",
+  "website": null,
+  "phone": "0545678711",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A9%D7%94%20%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%94%D7%90%D7%A7%D7%9C%D7%99%D7%A4%D7%98%D7%95%D7%A1%2013%2C%20%D7%91%D7%95%D7%A1%D7%AA%D7%9F%20%D7%94%D7%92%D7%9C%D7%99%D7%9C",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/osha/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: שדרות האקליפטוס 13, בוסתן הגליל. About 137 km from RBS.",
+  "visited": false
+ },
+ {
+  "id": "ct-bb0b2b51",
+  "type": "cart",
+  "name_he": "שישו קפה",
+  "name_en": "שישו קפה",
+  "lat": 32.7729,
+  "lng": 35.49631,
+  "coords_confidence": "exact (CoffeeTrail pin)",
+  "area": "Kinneret",
+  "kashrut_body": "רבנות הגליל התחתון",
+  "kashrut_level": "rabbanut_mehadrin",
+  "kashrut_status": "owner_stated",
+  "kashrut_note": "CoffeeTrail owner-verified listing: 'העגלה עם תעודת כשרות מהדרין של רבנות הגליל התחתון'. Certificate not seen (checked 17 Dec 2026).",
+  "dairy_meat": "unconfirmed",
+  "hours": {
+   "by_day": {
+    "sun": "09:00-14:00",
+    "mon": "09:00-14:00",
+    "tue": "09:00-14:00",
+    "wed": "09:00-14:00",
+    "thu": "09:00-14:00",
+    "fri": "08:30-13:30",
+    "sat": "closed"
+   },
+   "status": "owner_stated",
+   "notes": "סגורים חמישי ערב חד פעמי לאירוע פרטי"
+  },
+  "instagram": "https://www.instagram.com/meshekavnaim/",
+  "website": null,
+  "phone": "046148787",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%99%D7%A9%D7%95%20%D7%A7%D7%A4%D7%94%20%D7%9E%D7%95%D7%A9%D7%91%20%D7%94%D7%96%D7%95%D7%A8%D7%A2%D7%99%D7%9D",
+  "source_urls": [
+   "https://coffeetrail.co.il/coffeecart/shisho-caffe/"
+  ],
+  "last_checked": "2026-12-17",
+  "seasonal_notes": "",
+  "my_notes": "Address: מושב הזורעים. About 127 km from RBS.",
+  "visited": false
  }
 ]
